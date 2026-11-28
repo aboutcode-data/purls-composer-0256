@@ -1,6 +1,7 @@
 - pkg:composer/verbb/social-share@1.0.0
 - pkg:composer/verbb/social-share@1.0.1
 - pkg:composer/verbb/social-share@1.0.10
+- pkg:composer/verbb/social-share@1.0.11
 - pkg:composer/verbb/social-share@1.0.2
 - pkg:composer/verbb/social-share@1.0.3
 - pkg:composer/verbb/social-share@1.0.4
@@ -21,6 +22,7 @@
 - pkg:composer/verbb/social-share@2.0.16
 - pkg:composer/verbb/social-share@2.0.17
 - pkg:composer/verbb/social-share@2.0.18
+- pkg:composer/verbb/social-share@2.0.19
 - pkg:composer/verbb/social-share@2.0.2
 - pkg:composer/verbb/social-share@2.0.3
 - pkg:composer/verbb/social-share@2.0.4
