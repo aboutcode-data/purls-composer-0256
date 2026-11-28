@@ -77,3 +77,4 @@
 - pkg:composer/zephir/luya-module-admin@5.0.3
 - pkg:composer/zephir/luya-module-admin@5.0.4
 - pkg:composer/zephir/luya-module-admin@5.0.5
+- pkg:composer/zephir/luya-module-admin@5.0.6

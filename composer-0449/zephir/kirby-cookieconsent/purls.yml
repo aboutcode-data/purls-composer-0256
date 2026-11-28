@@ -6,3 +6,5 @@
 - pkg:composer/zephir/kirby-cookieconsent@3.1.0
 - pkg:composer/zephir/kirby-cookieconsent@3.2.0
 - pkg:composer/zephir/kirby-cookieconsent@3.2.1
+- pkg:composer/zephir/kirby-cookieconsent@4.0.0
+- pkg:composer/zephir/kirby-cookieconsent@4.0.1
