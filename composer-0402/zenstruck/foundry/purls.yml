@@ -93,6 +93,7 @@
 - pkg:composer/zenstruck/foundry@v2.14.1
 - pkg:composer/zenstruck/foundry@v2.15.0
 - pkg:composer/zenstruck/foundry@v2.16.0
+- pkg:composer/zenstruck/foundry@v2.17.0
 - pkg:composer/zenstruck/foundry@v2.2.0
 - pkg:composer/zenstruck/foundry@v2.2.1
 - pkg:composer/zenstruck/foundry@v2.2.2

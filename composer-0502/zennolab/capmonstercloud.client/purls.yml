@@ -7,3 +7,6 @@
 - pkg:composer/zennolab/capmonstercloud.client@v1.3.5
 - pkg:composer/zennolab/capmonstercloud.client@v2.0.0
 - pkg:composer/zennolab/capmonstercloud.client@v2.0.1
+- pkg:composer/zennolab/capmonstercloud.client@v2.1.0
+- pkg:composer/zennolab/capmonstercloud.client@v2.1.1
+- pkg:composer/zennolab/capmonstercloud.client@v2.1.2
