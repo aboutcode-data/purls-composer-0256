@@ -17,3 +17,8 @@
 - pkg:composer/yoya/io_isobmff@2.5
 - pkg:composer/yoya/io_isobmff@2.6
 - pkg:composer/yoya/io_isobmff@3.0
+- pkg:composer/yoya/io_isobmff@4.0
+- pkg:composer/yoya/io_isobmff@4.1
+- pkg:composer/yoya/io_isobmff@4.1.1
+- pkg:composer/yoya/io_isobmff@4.1.2
+- pkg:composer/yoya/io_isobmff@4.1.3
