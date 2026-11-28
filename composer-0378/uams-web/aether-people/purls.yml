@@ -10,3 +10,5 @@
 - pkg:composer/uams-web/aether-people@v0.5.2
 - pkg:composer/uams-web/aether-people@v0.5.3
 - pkg:composer/uams-web/aether-people@v0.5.4
+- pkg:composer/uams-web/aether-people@v0.6.0
+- pkg:composer/uams-web/aether-people@v0.6.1
