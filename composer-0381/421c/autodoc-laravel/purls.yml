@@ -23,3 +23,5 @@
 - pkg:composer/421c/autodoc-laravel@v2.2.1
 - pkg:composer/421c/autodoc-laravel@v2.2.2
 - pkg:composer/421c/autodoc-laravel@v2.2.3
+- pkg:composer/421c/autodoc-laravel@v2.3.0
+- pkg:composer/421c/autodoc-laravel@v2.4.0
