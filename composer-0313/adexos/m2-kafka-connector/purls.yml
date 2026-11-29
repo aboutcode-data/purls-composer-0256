@@ -12,3 +12,5 @@
 - pkg:composer/adexos/m2-kafka-connector@v1.0.6
 - pkg:composer/adexos/m2-kafka-connector@v1.0.8
 - pkg:composer/adexos/m2-kafka-connector@v1.0.9
+- pkg:composer/adexos/m2-kafka-connector@v1.1.0
+- pkg:composer/adexos/m2-kafka-connector@v1.2.0
