@@ -41,3 +41,4 @@
 - pkg:composer/vpndetection/laravel@v2.3.4
 - pkg:composer/vpndetection/laravel@v2.3.5
 - pkg:composer/vpndetection/laravel@v2.3.6
+- pkg:composer/vpndetection/laravel@v2.3.7
