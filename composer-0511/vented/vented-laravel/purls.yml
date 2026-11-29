@@ -58,5 +58,6 @@
 - pkg:composer/vented/vented-laravel@v0.68.0
 - pkg:composer/vented/vented-laravel@v0.69.0
 - pkg:composer/vented/vented-laravel@v0.70.0
+- pkg:composer/vented/vented-laravel@v0.71.0
 - pkg:composer/vented/vented-laravel@v0.8.0
 - pkg:composer/vented/vented-laravel@v0.9.0
