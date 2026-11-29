@@ -28,7 +28,9 @@
 - pkg:composer/alibabacloud/intelligentcreation-20240313@2.19.0
 - pkg:composer/alibabacloud/intelligentcreation-20240313@2.19.1
 - pkg:composer/alibabacloud/intelligentcreation-20240313@2.19.2
+- pkg:composer/alibabacloud/intelligentcreation-20240313@2.19.3
 - pkg:composer/alibabacloud/intelligentcreation-20240313@2.2.0
+- pkg:composer/alibabacloud/intelligentcreation-20240313@2.20.0
 - pkg:composer/alibabacloud/intelligentcreation-20240313@2.3.0
 - pkg:composer/alibabacloud/intelligentcreation-20240313@2.4.0
 - pkg:composer/alibabacloud/intelligentcreation-20240313@2.5.0
