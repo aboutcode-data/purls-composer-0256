@@ -36,3 +36,5 @@
 - pkg:composer/alibabacloud/rtc-20180111@5.3.3
 - pkg:composer/alibabacloud/rtc-20180111@5.3.4
 - pkg:composer/alibabacloud/rtc-20180111@5.3.5
+- pkg:composer/alibabacloud/rtc-20180111@5.3.6
+- pkg:composer/alibabacloud/rtc-20180111@5.4.0
