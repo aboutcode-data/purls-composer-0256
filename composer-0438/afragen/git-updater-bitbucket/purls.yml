@@ -39,3 +39,4 @@
 - pkg:composer/afragen/git-updater-bitbucket@2.6.0
 - pkg:composer/afragen/git-updater-bitbucket@2.7.0
 - pkg:composer/afragen/git-updater-bitbucket@2.8.0
+- pkg:composer/afragen/git-updater-bitbucket@2.9.0
