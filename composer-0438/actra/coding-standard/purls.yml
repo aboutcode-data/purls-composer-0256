@@ -46,3 +46,7 @@
 - pkg:composer/actra/coding-standard@v2.3.0
 - pkg:composer/actra/coding-standard@v2.4.0
 - pkg:composer/actra/coding-standard@v2.4.1
+- pkg:composer/actra/coding-standard@v2.5.0
+- pkg:composer/actra/coding-standard@v2.5.1
+- pkg:composer/actra/coding-standard@v2.5.2
+- pkg:composer/actra/coding-standard@v2.6.0
