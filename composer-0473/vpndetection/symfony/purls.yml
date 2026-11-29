@@ -43,3 +43,5 @@
 - pkg:composer/vpndetection/symfony@v2.4.5
 - pkg:composer/vpndetection/symfony@v2.4.6
 - pkg:composer/vpndetection/symfony@v2.4.7
+- pkg:composer/vpndetection/symfony@v3.0.0
+- pkg:composer/vpndetection/symfony@v3.0.1
