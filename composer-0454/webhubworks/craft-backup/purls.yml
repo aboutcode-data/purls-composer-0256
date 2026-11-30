@@ -32,3 +32,5 @@
 - pkg:composer/webhubworks/craft-backup@2.4.0
 - pkg:composer/webhubworks/craft-backup@2.5.0
 - pkg:composer/webhubworks/craft-backup@2.6.0
+- pkg:composer/webhubworks/craft-backup@2.7.0
+- pkg:composer/webhubworks/craft-backup@2.7.1
