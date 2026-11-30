@@ -58,6 +58,7 @@
 - pkg:composer/acquia/content-hub-php@2.7
 - pkg:composer/acquia/content-hub-php@3.0
 - pkg:composer/acquia/content-hub-php@3.1
+- pkg:composer/acquia/content-hub-php@3.10.0
 - pkg:composer/acquia/content-hub-php@3.2
 - pkg:composer/acquia/content-hub-php@3.3
 - pkg:composer/acquia/content-hub-php@3.4
