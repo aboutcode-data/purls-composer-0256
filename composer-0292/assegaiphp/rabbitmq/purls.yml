@@ -3,3 +3,4 @@
 - pkg:composer/assegaiphp/rabbitmq@1.1.0
 - pkg:composer/assegaiphp/rabbitmq@1.1.1
 - pkg:composer/assegaiphp/rabbitmq@1.1.2
+- pkg:composer/assegaiphp/rabbitmq@1.2.0
