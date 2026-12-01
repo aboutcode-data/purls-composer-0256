@@ -12,3 +12,6 @@
 - pkg:composer/askancy/laravel-smart-thumbnails@4.2.0
 - pkg:composer/askancy/laravel-smart-thumbnails@4.3.0
 - pkg:composer/askancy/laravel-smart-thumbnails@5.0
+- pkg:composer/askancy/laravel-smart-thumbnails@5.1.0
+- pkg:composer/askancy/laravel-smart-thumbnails@5.2.0
+- pkg:composer/askancy/laravel-smart-thumbnails@5.2.1
