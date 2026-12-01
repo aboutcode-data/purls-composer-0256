@@ -1,5 +1,6 @@
 - pkg:composer/b13/warmup@2.0.0
 - pkg:composer/b13/warmup@3.0.0
+- pkg:composer/b13/warmup@3.0.1
 - pkg:composer/b13/warmup@v1.0.0
 - pkg:composer/b13/warmup@v1.1.0
 - pkg:composer/b13/warmup@v1.1.1
