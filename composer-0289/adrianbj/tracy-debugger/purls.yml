@@ -354,6 +354,7 @@
 - pkg:composer/adrianbj/tracy-debugger@5.1.12
 - pkg:composer/adrianbj/tracy-debugger@5.1.15
 - pkg:composer/adrianbj/tracy-debugger@5.1.16
+- pkg:composer/adrianbj/tracy-debugger@5.1.17
 - pkg:composer/adrianbj/tracy-debugger@5.1.2
 - pkg:composer/adrianbj/tracy-debugger@5.1.3
 - pkg:composer/adrianbj/tracy-debugger@5.1.4
