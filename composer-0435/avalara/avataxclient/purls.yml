@@ -98,6 +98,7 @@
 - pkg:composer/avalara/avataxclient@26.10.1
 - pkg:composer/avalara/avataxclient@26.10.2
 - pkg:composer/avalara/avataxclient@26.10.3
+- pkg:composer/avalara/avataxclient@26.11.1
 - pkg:composer/avalara/avataxclient@26.2.0
 - pkg:composer/avalara/avataxclient@26.3.2
 - pkg:composer/avalara/avataxclient@26.4.0
