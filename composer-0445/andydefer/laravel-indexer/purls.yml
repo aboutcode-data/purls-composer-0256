@@ -168,6 +168,7 @@
 - pkg:composer/andydefer/laravel-indexer@v0.29.12
 - pkg:composer/andydefer/laravel-indexer@v0.29.120
 - pkg:composer/andydefer/laravel-indexer@v0.29.121
+- pkg:composer/andydefer/laravel-indexer@v0.29.122
 - pkg:composer/andydefer/laravel-indexer@v0.29.13
 - pkg:composer/andydefer/laravel-indexer@v0.29.14
 - pkg:composer/andydefer/laravel-indexer@v0.29.15

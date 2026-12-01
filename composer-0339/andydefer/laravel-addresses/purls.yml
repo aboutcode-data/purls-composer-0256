@@ -118,3 +118,4 @@
 - pkg:composer/andydefer/laravel-addresses@v2.4.2
 - pkg:composer/andydefer/laravel-addresses@v2.4.3
 - pkg:composer/andydefer/laravel-addresses@v2.5.0
+- pkg:composer/andydefer/laravel-addresses@v2.5.1

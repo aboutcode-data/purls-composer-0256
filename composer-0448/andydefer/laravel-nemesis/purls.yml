@@ -231,6 +231,7 @@
 - pkg:composer/andydefer/laravel-nemesis@v1.23.5
 - pkg:composer/andydefer/laravel-nemesis@v1.23.6
 - pkg:composer/andydefer/laravel-nemesis@v1.24.0
+- pkg:composer/andydefer/laravel-nemesis@v1.24.1
 - pkg:composer/andydefer/laravel-nemesis@v1.3.0
 - pkg:composer/andydefer/laravel-nemesis@v1.3.1
 - pkg:composer/andydefer/laravel-nemesis@v1.3.2
