@@ -7,3 +7,5 @@
 - pkg:composer/ardenexal/fhir-metadata@0.6.1
 - pkg:composer/ardenexal/fhir-metadata@0.6.2
 - pkg:composer/ardenexal/fhir-metadata@0.6.3
+- pkg:composer/ardenexal/fhir-metadata@0.7.0
+- pkg:composer/ardenexal/fhir-metadata@0.8.0
