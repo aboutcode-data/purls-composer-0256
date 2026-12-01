@@ -161,6 +161,7 @@
 - pkg:composer/axepress/wp-graphql-stubs@v2.27.0
 - pkg:composer/axepress/wp-graphql-stubs@v2.27.1
 - pkg:composer/axepress/wp-graphql-stubs@v2.28.0
+- pkg:composer/axepress/wp-graphql-stubs@v2.29.0
 - pkg:composer/axepress/wp-graphql-stubs@v2.3.0
 - pkg:composer/axepress/wp-graphql-stubs@v2.3.3
 - pkg:composer/axepress/wp-graphql-stubs@v2.3.6

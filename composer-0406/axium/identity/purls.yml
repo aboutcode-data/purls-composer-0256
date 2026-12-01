@@ -12,3 +12,6 @@
 - pkg:composer/axium/identity@v1.4.6
 - pkg:composer/axium/identity@v1.4.7
 - pkg:composer/axium/identity@v1.4.8
+- pkg:composer/axium/identity@v1.4.9
+- pkg:composer/axium/identity@v1.5.0
+- pkg:composer/axium/identity@v1.5.1
