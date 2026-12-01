@@ -17,6 +17,7 @@
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.13
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.14
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.15
+- pkg:composer/automattic/jetpack-admin-ui@v0.14.16
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.2
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.3
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.4
@@ -25,6 +26,8 @@
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.7
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.8
 - pkg:composer/automattic/jetpack-admin-ui@v0.14.9
+- pkg:composer/automattic/jetpack-admin-ui@v0.15.0
+- pkg:composer/automattic/jetpack-admin-ui@v0.16.0
 - pkg:composer/automattic/jetpack-admin-ui@v0.2.0
 - pkg:composer/automattic/jetpack-admin-ui@v0.2.1
 - pkg:composer/automattic/jetpack-admin-ui@v0.2.10
