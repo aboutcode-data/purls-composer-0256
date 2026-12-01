@@ -33,3 +33,4 @@
 - pkg:composer/adt/error-logger@v3.4
 - pkg:composer/adt/error-logger@v3.4.1
 - pkg:composer/adt/error-logger@v3.4.2
+- pkg:composer/adt/error-logger@v3.4.3
