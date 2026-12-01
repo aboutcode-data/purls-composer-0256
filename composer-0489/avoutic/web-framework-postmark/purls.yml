@@ -2,3 +2,4 @@
 - pkg:composer/avoutic/web-framework-postmark@2.0.0
 - pkg:composer/avoutic/web-framework-postmark@3.0.0
 - pkg:composer/avoutic/web-framework-postmark@3.0.1
+- pkg:composer/avoutic/web-framework-postmark@4.0.0

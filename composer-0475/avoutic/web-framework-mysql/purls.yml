@@ -3,3 +3,4 @@
 - pkg:composer/avoutic/web-framework-mysql@2.0.0
 - pkg:composer/avoutic/web-framework-mysql@3.0.0
 - pkg:composer/avoutic/web-framework-mysql@4.0.0
+- pkg:composer/avoutic/web-framework-mysql@5.0.0
