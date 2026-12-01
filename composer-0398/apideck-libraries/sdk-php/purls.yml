@@ -102,6 +102,15 @@
 - pkg:composer/apideck-libraries/sdk-php@v0.40.0
 - pkg:composer/apideck-libraries/sdk-php@v0.40.1
 - pkg:composer/apideck-libraries/sdk-php@v0.41.0
+- pkg:composer/apideck-libraries/sdk-php@v0.42.0
+- pkg:composer/apideck-libraries/sdk-php@v0.43.0
+- pkg:composer/apideck-libraries/sdk-php@v0.44.0
+- pkg:composer/apideck-libraries/sdk-php@v0.45.0
+- pkg:composer/apideck-libraries/sdk-php@v0.46.0
+- pkg:composer/apideck-libraries/sdk-php@v0.47.0
+- pkg:composer/apideck-libraries/sdk-php@v0.47.1
+- pkg:composer/apideck-libraries/sdk-php@v0.48.0
+- pkg:composer/apideck-libraries/sdk-php@v0.49.0
 - pkg:composer/apideck-libraries/sdk-php@v0.5.0
 - pkg:composer/apideck-libraries/sdk-php@v0.5.1
 - pkg:composer/apideck-libraries/sdk-php@v0.5.2
