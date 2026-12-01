@@ -51,3 +51,4 @@
 - pkg:composer/anthonyedmonds/laravel-form-builder@2.6.2
 - pkg:composer/anthonyedmonds/laravel-form-builder@2.7.0
 - pkg:composer/anthonyedmonds/laravel-form-builder@2.8.0
+- pkg:composer/anthonyedmonds/laravel-form-builder@2.9.0
