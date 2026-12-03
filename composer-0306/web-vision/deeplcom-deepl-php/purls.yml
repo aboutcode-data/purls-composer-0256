@@ -12,3 +12,8 @@
 - pkg:composer/web-vision/deeplcom-deepl-php@1.17.1
 - pkg:composer/web-vision/deeplcom-deepl-php@1.18.0
 - pkg:composer/web-vision/deeplcom-deepl-php@1.19.0
+- pkg:composer/web-vision/deeplcom-deepl-php@1.19.1
+- pkg:composer/web-vision/deeplcom-deepl-php@1.20.0
+- pkg:composer/web-vision/deeplcom-deepl-php@1.20.1
+- pkg:composer/web-vision/deeplcom-deepl-php@1.21.0
+- pkg:composer/web-vision/deeplcom-deepl-php@2.0.0
