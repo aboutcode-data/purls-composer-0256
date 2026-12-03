@@ -138,6 +138,7 @@
 - pkg:composer/az-digital/az_quickstart@2.14.29
 - pkg:composer/az-digital/az_quickstart@2.14.3
 - pkg:composer/az-digital/az_quickstart@2.14.30
+- pkg:composer/az-digital/az_quickstart@2.14.31
 - pkg:composer/az-digital/az_quickstart@2.14.4
 - pkg:composer/az-digital/az_quickstart@2.14.5
 - pkg:composer/az-digital/az_quickstart@2.14.6
@@ -328,6 +329,7 @@
 - pkg:composer/az-digital/az_quickstart@3.5.11
 - pkg:composer/az-digital/az_quickstart@3.5.12
 - pkg:composer/az-digital/az_quickstart@3.5.13
+- pkg:composer/az-digital/az_quickstart@3.5.14
 - pkg:composer/az-digital/az_quickstart@3.5.2
 - pkg:composer/az-digital/az_quickstart@3.5.3
 - pkg:composer/az-digital/az_quickstart@3.5.4
@@ -347,3 +349,4 @@
 - pkg:composer/az-digital/az_quickstart@3.6.3
 - pkg:composer/az-digital/az_quickstart@3.6.4
 - pkg:composer/az-digital/az_quickstart@3.6.5
+- pkg:composer/az-digital/az_quickstart@3.6.6
