@@ -1,2 +1,4 @@
 - pkg:composer/wsystem/einvoice@v0.9.0-beta.1
 - pkg:composer/wsystem/einvoice@v0.9.0-beta.2
+- pkg:composer/wsystem/einvoice@v1.0.0
+- pkg:composer/wsystem/einvoice@v1.0.1
