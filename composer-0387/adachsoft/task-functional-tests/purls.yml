@@ -3,3 +3,4 @@
 - pkg:composer/adachsoft/task-functional-tests@v3.0.0
 - pkg:composer/adachsoft/task-functional-tests@v3.0.0-rc.1
 - pkg:composer/adachsoft/task-functional-tests@v3.0.0-rc.2
+- pkg:composer/adachsoft/task-functional-tests@v3.1.0
