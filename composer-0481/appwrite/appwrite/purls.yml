@@ -80,6 +80,7 @@
 - pkg:composer/appwrite/appwrite@32.7.0
 - pkg:composer/appwrite/appwrite@32.7.1
 - pkg:composer/appwrite/appwrite@32.8.0
+- pkg:composer/appwrite/appwrite@32.9.0
 - pkg:composer/appwrite/appwrite@4.0.0
 - pkg:composer/appwrite/appwrite@4.0.1
 - pkg:composer/appwrite/appwrite@4.1.0
