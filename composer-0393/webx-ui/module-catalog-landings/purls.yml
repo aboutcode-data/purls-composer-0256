@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/module-catalog-landings@v0.101.1
 - pkg:composer/webx-ui/module-catalog-landings@v0.102.0
 - pkg:composer/webx-ui/module-catalog-landings@v0.102.1
+- pkg:composer/webx-ui/module-catalog-landings@v0.103.0
 - pkg:composer/webx-ui/module-catalog-landings@v0.56.0
 - pkg:composer/webx-ui/module-catalog-landings@v0.57.0
 - pkg:composer/webx-ui/module-catalog-landings@v0.58.0
