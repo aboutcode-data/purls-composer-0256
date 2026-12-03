@@ -34,6 +34,8 @@
 - pkg:composer/wexample/symfony-mail-demo@2.0.38
 - pkg:composer/wexample/symfony-mail-demo@2.0.39
 - pkg:composer/wexample/symfony-mail-demo@2.0.4
+- pkg:composer/wexample/symfony-mail-demo@2.0.40
+- pkg:composer/wexample/symfony-mail-demo@2.0.41
 - pkg:composer/wexample/symfony-mail-demo@2.0.5
 - pkg:composer/wexample/symfony-mail-demo@2.0.6
 - pkg:composer/wexample/symfony-mail-demo@2.0.7
