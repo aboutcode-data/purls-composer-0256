@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/payment-liqpay@v0.101.1
 - pkg:composer/webx-ui/payment-liqpay@v0.102.0
 - pkg:composer/webx-ui/payment-liqpay@v0.102.1
+- pkg:composer/webx-ui/payment-liqpay@v0.103.0
 - pkg:composer/webx-ui/payment-liqpay@v0.93.0
 - pkg:composer/webx-ui/payment-liqpay@v0.94.0
 - pkg:composer/webx-ui/payment-liqpay@v0.95.0
