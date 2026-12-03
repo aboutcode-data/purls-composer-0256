@@ -10,3 +10,4 @@
 - pkg:composer/zenstruck/foundry-behat@v2.15.0
 - pkg:composer/zenstruck/foundry-behat@v2.16.0
 - pkg:composer/zenstruck/foundry-behat@v2.17.0
+- pkg:composer/zenstruck/foundry-behat@v2.17.1
