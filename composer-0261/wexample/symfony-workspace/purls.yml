@@ -24,3 +24,6 @@
 - pkg:composer/wexample/symfony-workspace@2.3.4
 - pkg:composer/wexample/symfony-workspace@2.3.5
 - pkg:composer/wexample/symfony-workspace@2.4.0
+- pkg:composer/wexample/symfony-workspace@2.4.1
+- pkg:composer/wexample/symfony-workspace@2.4.2
+- pkg:composer/wexample/symfony-workspace@2.5.0
