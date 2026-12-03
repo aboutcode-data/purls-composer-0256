@@ -46,6 +46,10 @@
 - pkg:composer/voku/agent-map@0.25.2
 - pkg:composer/voku/agent-map@0.25.3
 - pkg:composer/voku/agent-map@0.25.4
+- pkg:composer/voku/agent-map@0.26.0
+- pkg:composer/voku/agent-map@0.26.1
+- pkg:composer/voku/agent-map@0.26.2
+- pkg:composer/voku/agent-map@0.26.3
 - pkg:composer/voku/agent-map@0.3.0
 - pkg:composer/voku/agent-map@0.4.0
 - pkg:composer/voku/agent-map@0.4.1
