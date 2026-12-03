@@ -20,3 +20,6 @@
 - pkg:composer/bee-coded/laravel-efactura@v3.0.0
 - pkg:composer/bee-coded/laravel-efactura@v3.1.0
 - pkg:composer/bee-coded/laravel-efactura@v3.1.1
+- pkg:composer/bee-coded/laravel-efactura@v4.0.0
+- pkg:composer/bee-coded/laravel-efactura@v4.1.0
+- pkg:composer/bee-coded/laravel-efactura@v4.2.0

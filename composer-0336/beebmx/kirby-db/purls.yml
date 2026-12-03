@@ -9,3 +9,6 @@
 - pkg:composer/beebmx/kirby-db@4.0.0
 - pkg:composer/beebmx/kirby-db@4.0.1
 - pkg:composer/beebmx/kirby-db@4.1.0
+- pkg:composer/beebmx/kirby-db@5.0.0
+- pkg:composer/beebmx/kirby-db@5.0.1
+- pkg:composer/beebmx/kirby-db@5.0.2
