@@ -7,6 +7,8 @@
 - pkg:composer/zairakai/laravel-twitch@4.1.8
 - pkg:composer/zairakai/laravel-twitch@4.1.9
 - pkg:composer/zairakai/laravel-twitch@5.0.0
+- pkg:composer/zairakai/laravel-twitch@5.1.0
+- pkg:composer/zairakai/laravel-twitch@5.1.1
 - pkg:composer/zairakai/laravel-twitch@v1.0.0
 - pkg:composer/zairakai/laravel-twitch@v1.0.1
 - pkg:composer/zairakai/laravel-twitch@v2.0.0
