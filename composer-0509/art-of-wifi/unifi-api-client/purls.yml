@@ -111,3 +111,6 @@
 - pkg:composer/art-of-wifi/unifi-api-client@v2.3.0
 - pkg:composer/art-of-wifi/unifi-api-client@v2.3.1
 - pkg:composer/art-of-wifi/unifi-api-client@v2.4.0
+- pkg:composer/art-of-wifi/unifi-api-client@v2.4.1
+- pkg:composer/art-of-wifi/unifi-api-client@v2.4.2
+- pkg:composer/art-of-wifi/unifi-api-client@v2.4.3
