@@ -210,6 +210,9 @@
 - pkg:composer/bentideswell/magento2-wordpress-integration@3.32.6
 - pkg:composer/bentideswell/magento2-wordpress-integration@3.33.0
 - pkg:composer/bentideswell/magento2-wordpress-integration@3.33.1
+- pkg:composer/bentideswell/magento2-wordpress-integration@3.33.2
+- pkg:composer/bentideswell/magento2-wordpress-integration@3.33.3
+- pkg:composer/bentideswell/magento2-wordpress-integration@3.33.4
 - pkg:composer/bentideswell/magento2-wordpress-integration@3.4.0
 - pkg:composer/bentideswell/magento2-wordpress-integration@3.4.1
 - pkg:composer/bentideswell/magento2-wordpress-integration@3.4.2
