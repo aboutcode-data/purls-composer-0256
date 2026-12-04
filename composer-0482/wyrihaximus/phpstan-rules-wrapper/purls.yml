@@ -41,6 +41,7 @@
 - pkg:composer/wyrihaximus/phpstan-rules-wrapper@14.10.0
 - pkg:composer/wyrihaximus/phpstan-rules-wrapper@14.10.1
 - pkg:composer/wyrihaximus/phpstan-rules-wrapper@14.10.2
+- pkg:composer/wyrihaximus/phpstan-rules-wrapper@14.11.0
 - pkg:composer/wyrihaximus/phpstan-rules-wrapper@14.2.0
 - pkg:composer/wyrihaximus/phpstan-rules-wrapper@14.3.0
 - pkg:composer/wyrihaximus/phpstan-rules-wrapper@14.4.0
