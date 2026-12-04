@@ -16,3 +16,4 @@
 - pkg:composer/alifcoder/laravel-rabbitmq@v1.2.4
 - pkg:composer/alifcoder/laravel-rabbitmq@v1.2.5
 - pkg:composer/alifcoder/laravel-rabbitmq@v1.2.6
+- pkg:composer/alifcoder/laravel-rabbitmq@v1.2.7
