@@ -11,6 +11,8 @@
 - pkg:composer/code16/sharp@v10.1.0
 - pkg:composer/code16/sharp@v10.2.0
 - pkg:composer/code16/sharp@v10.2.1
+- pkg:composer/code16/sharp@v10.2.2
+- pkg:composer/code16/sharp@v10.2.3
 - pkg:composer/code16/sharp@v4.0-BETA1
 - pkg:composer/code16/sharp@v4.0-BETA2
 - pkg:composer/code16/sharp@v4.0-BETA3
