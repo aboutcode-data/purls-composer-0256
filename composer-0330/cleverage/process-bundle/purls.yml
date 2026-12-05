@@ -67,3 +67,4 @@
 - pkg:composer/cleverage/process-bundle@v5.7
 - pkg:composer/cleverage/process-bundle@v5.8
 - pkg:composer/cleverage/process-bundle@v5.9
+- pkg:composer/cleverage/process-bundle@v6.0
