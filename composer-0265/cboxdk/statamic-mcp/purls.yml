@@ -48,3 +48,6 @@
 - pkg:composer/cboxdk/statamic-mcp@v3.6.2
 - pkg:composer/cboxdk/statamic-mcp@v3.6.3
 - pkg:composer/cboxdk/statamic-mcp@v3.7.0
+- pkg:composer/cboxdk/statamic-mcp@v4.0.0
+- pkg:composer/cboxdk/statamic-mcp@v4.0.1
+- pkg:composer/cboxdk/statamic-mcp@v4.0.2
