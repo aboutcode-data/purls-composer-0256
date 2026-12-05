@@ -5,3 +5,6 @@
 - pkg:composer/chunkify/chunkify-php@v0.2.2
 - pkg:composer/chunkify/chunkify-php@v0.3.0
 - pkg:composer/chunkify/chunkify-php@v1.0.0
+- pkg:composer/chunkify/chunkify-php@v1.0.1
+- pkg:composer/chunkify/chunkify-php@v1.0.2
+- pkg:composer/chunkify/chunkify-php@v1.0.3
