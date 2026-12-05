@@ -33,3 +33,4 @@
 - pkg:composer/cboxdk/laravel-queue-metrics@v3.5.0
 - pkg:composer/cboxdk/laravel-queue-metrics@v3.5.1
 - pkg:composer/cboxdk/laravel-queue-metrics@v3.5.2
+- pkg:composer/cboxdk/laravel-queue-metrics@v3.5.3
