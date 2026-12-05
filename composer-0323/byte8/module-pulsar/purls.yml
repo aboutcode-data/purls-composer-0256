@@ -7,6 +7,8 @@
 - pkg:composer/byte8/module-pulsar@1.14.0
 - pkg:composer/byte8/module-pulsar@1.15.0
 - pkg:composer/byte8/module-pulsar@1.15.1
+- pkg:composer/byte8/module-pulsar@1.16.0
+- pkg:composer/byte8/module-pulsar@1.16.1
 - pkg:composer/byte8/module-pulsar@1.8.0
 - pkg:composer/byte8/module-pulsar@v1.4.0
 - pkg:composer/byte8/module-pulsar@v1.4.1
