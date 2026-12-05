@@ -41,6 +41,7 @@
 - pkg:composer/commercetools/spec-sdks@11.1.0
 - pkg:composer/commercetools/spec-sdks@11.2.0
 - pkg:composer/commercetools/spec-sdks@11.3.0
+- pkg:composer/commercetools/spec-sdks@11.4.0
 - pkg:composer/commercetools/spec-sdks@2.0.0
 - pkg:composer/commercetools/spec-sdks@2.1.0
 - pkg:composer/commercetools/spec-sdks@2.1.1

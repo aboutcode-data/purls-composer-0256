@@ -41,6 +41,7 @@
 - pkg:composer/commercetools/commercetools-sdk@11.1.0
 - pkg:composer/commercetools/commercetools-sdk@11.2.0
 - pkg:composer/commercetools/commercetools-sdk@11.3.0
+- pkg:composer/commercetools/commercetools-sdk@11.4.0
 - pkg:composer/commercetools/commercetools-sdk@2.0.0
 - pkg:composer/commercetools/commercetools-sdk@2.1.0
 - pkg:composer/commercetools/commercetools-sdk@2.1.1
