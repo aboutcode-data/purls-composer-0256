@@ -122,3 +122,4 @@
 - pkg:composer/bnomei/kirby-janitor@5.4.3
 - pkg:composer/bnomei/kirby-janitor@v5.5.0
 - pkg:composer/bnomei/kirby-janitor@v5.5.1
+- pkg:composer/bnomei/kirby-janitor@v6.0.0

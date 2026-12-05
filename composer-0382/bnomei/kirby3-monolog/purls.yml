@@ -16,3 +16,4 @@
 - pkg:composer/bnomei/kirby3-monolog@3.0.0
 - pkg:composer/bnomei/kirby3-monolog@5.0.0
 - pkg:composer/bnomei/kirby3-monolog@5.0.1
+- pkg:composer/bnomei/kirby3-monolog@6.0.0
