@@ -2,3 +2,4 @@
 - pkg:composer/cainy/billbee-php-sdk@v3.0.0
 - pkg:composer/cainy/billbee-php-sdk@v3.1.2
 - pkg:composer/cainy/billbee-php-sdk@v4.0.0
+- pkg:composer/cainy/billbee-php-sdk@v4.1.0
