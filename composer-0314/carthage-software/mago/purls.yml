@@ -193,6 +193,12 @@
 - pkg:composer/carthage-software/mago@1.60.0
 - pkg:composer/carthage-software/mago@1.60.1
 - pkg:composer/carthage-software/mago@1.60.2
+- pkg:composer/carthage-software/mago@1.61.0
+- pkg:composer/carthage-software/mago@1.62.0
+- pkg:composer/carthage-software/mago@1.63.0
+- pkg:composer/carthage-software/mago@1.63.1
+- pkg:composer/carthage-software/mago@1.63.2
+- pkg:composer/carthage-software/mago@1.64.0
 - pkg:composer/carthage-software/mago@1.7.0
 - pkg:composer/carthage-software/mago@1.8.0
 - pkg:composer/carthage-software/mago@1.9.0

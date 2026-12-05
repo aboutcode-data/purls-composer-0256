@@ -1,3 +1,4 @@
 - pkg:composer/carthage-software/ext-typst@0.1.0
 - pkg:composer/carthage-software/ext-typst@0.2.0
 - pkg:composer/carthage-software/ext-typst@0.4.0
+- pkg:composer/carthage-software/ext-typst@0.5.0
