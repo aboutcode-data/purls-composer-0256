@@ -2229,6 +2229,7 @@
 - pkg:composer/aws/aws-sdk-php@3.410.0
 - pkg:composer/aws/aws-sdk-php@3.411.0
 - pkg:composer/aws/aws-sdk-php@3.411.1
+- pkg:composer/aws/aws-sdk-php@3.412.0
 - pkg:composer/aws/aws-sdk-php@3.42.0
 - pkg:composer/aws/aws-sdk-php@3.43.0
 - pkg:composer/aws/aws-sdk-php@3.44.0
