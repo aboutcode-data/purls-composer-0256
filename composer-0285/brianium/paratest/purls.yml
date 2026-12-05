@@ -163,6 +163,8 @@
 - pkg:composer/brianium/paratest@v7.3.0
 - pkg:composer/brianium/paratest@v7.3.1
 - pkg:composer/brianium/paratest@v7.3.2
+- pkg:composer/brianium/paratest@v7.30.0
+- pkg:composer/brianium/paratest@v7.31.0
 - pkg:composer/brianium/paratest@v7.4.0
 - pkg:composer/brianium/paratest@v7.4.1
 - pkg:composer/brianium/paratest@v7.4.2
