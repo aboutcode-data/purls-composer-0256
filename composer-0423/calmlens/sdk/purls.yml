@@ -41,3 +41,6 @@
 - pkg:composer/calmlens/sdk@v0.41.0
 - pkg:composer/calmlens/sdk@v0.42.0
 - pkg:composer/calmlens/sdk@v0.43.0
+- pkg:composer/calmlens/sdk@v0.44.0
+- pkg:composer/calmlens/sdk@v0.45.0
+- pkg:composer/calmlens/sdk@v0.46.0
