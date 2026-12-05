@@ -29,6 +29,7 @@
 - pkg:composer/bytic/omnipay-common@3.0.21
 - pkg:composer/bytic/omnipay-common@3.0.22
 - pkg:composer/bytic/omnipay-common@3.0.23
+- pkg:composer/bytic/omnipay-common@3.0.24
 - pkg:composer/bytic/omnipay-common@3.0.3
 - pkg:composer/bytic/omnipay-common@3.0.4
 - pkg:composer/bytic/omnipay-common@3.0.5
