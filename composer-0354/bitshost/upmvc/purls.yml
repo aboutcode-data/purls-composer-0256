@@ -1,5 +1,8 @@
 - pkg:composer/bitshost/upmvc@2.5.0
 - pkg:composer/bitshost/upmvc@2.6.0
+- pkg:composer/bitshost/upmvc@2.6.1
+- pkg:composer/bitshost/upmvc@2.7.0
+- pkg:composer/bitshost/upmvc@2.7.1
 - pkg:composer/bitshost/upmvc@v1.0.1
 - pkg:composer/bitshost/upmvc@v1.0.2
 - pkg:composer/bitshost/upmvc@v1.0.3
@@ -9,3 +12,5 @@
 - pkg:composer/bitshost/upmvc@v2.0.0
 - pkg:composer/bitshost/upmvc@v2.1.0
 - pkg:composer/bitshost/upmvc@v2.4.0
+- pkg:composer/bitshost/upmvc@v2.8.0
+- pkg:composer/bitshost/upmvc@v2.8.1
