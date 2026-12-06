@@ -17,3 +17,5 @@
 - pkg:composer/devgiants/docker-wordpress@3.6.4
 - pkg:composer/devgiants/docker-wordpress@3.6.5
 - pkg:composer/devgiants/docker-wordpress@3.6.6
+- pkg:composer/devgiants/docker-wordpress@3.7.0
+- pkg:composer/devgiants/docker-wordpress@3.7.1
