@@ -46,7 +46,13 @@
 - pkg:composer/dashed/dashed-ecommerce-bol@v4.15.1
 - pkg:composer/dashed/dashed-ecommerce-bol@v4.16.0
 - pkg:composer/dashed/dashed-ecommerce-bol@v4.17.0
+- pkg:composer/dashed/dashed-ecommerce-bol@v4.18.0
+- pkg:composer/dashed/dashed-ecommerce-bol@v4.19.0
 - pkg:composer/dashed/dashed-ecommerce-bol@v4.2.0
+- pkg:composer/dashed/dashed-ecommerce-bol@v4.20.0
+- pkg:composer/dashed/dashed-ecommerce-bol@v4.21.0
+- pkg:composer/dashed/dashed-ecommerce-bol@v4.22.0
+- pkg:composer/dashed/dashed-ecommerce-bol@v4.22.1
 - pkg:composer/dashed/dashed-ecommerce-bol@v4.3.0
 - pkg:composer/dashed/dashed-ecommerce-bol@v4.4.0
 - pkg:composer/dashed/dashed-ecommerce-bol@v4.4.1
