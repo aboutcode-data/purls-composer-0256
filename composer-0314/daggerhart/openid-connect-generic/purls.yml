@@ -8,6 +8,9 @@
 - pkg:composer/daggerhart/openid-connect-generic@3.11.2
 - pkg:composer/daggerhart/openid-connect-generic@3.11.3
 - pkg:composer/daggerhart/openid-connect-generic@3.11.4
+- pkg:composer/daggerhart/openid-connect-generic@3.11.5
+- pkg:composer/daggerhart/openid-connect-generic@3.11.6
+- pkg:composer/daggerhart/openid-connect-generic@3.11.7
 - pkg:composer/daggerhart/openid-connect-generic@3.4.0
 - pkg:composer/daggerhart/openid-connect-generic@3.4.1
 - pkg:composer/daggerhart/openid-connect-generic@3.5.0
