@@ -138,6 +138,7 @@
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@0.0.261102
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@0.0.261104
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@0.0.261110
+- pkg:composer/criteo/criteo-api-retailmedia-sdk@0.0.261124
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2021.07.0.220426
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2021.07.0.220520
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2021.07.0.220624
@@ -641,6 +642,7 @@
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.01.0.261102
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.01.0.261104
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.01.0.261110
+- pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.01.0.261124
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.07.0.260623
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.07.0.260624
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.07.0.260629
@@ -664,6 +666,7 @@
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.07.0.261102
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.07.0.261104
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.07.0.261110
+- pkg:composer/criteo/criteo-api-retailmedia-sdk@2026.07.0.261124
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2027.01.0.260730
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2027.01.0.260811
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2027.01.0.260817
@@ -682,3 +685,4 @@
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2027.01.0.261102
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2027.01.0.261104
 - pkg:composer/criteo/criteo-api-retailmedia-sdk@2027.01.0.261110
+- pkg:composer/criteo/criteo-api-retailmedia-sdk@2027.01.0.261124
