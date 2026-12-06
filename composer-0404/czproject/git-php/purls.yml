@@ -42,3 +42,4 @@
 - pkg:composer/czproject/git-php@v4.4.0
 - pkg:composer/czproject/git-php@v4.5.0
 - pkg:composer/czproject/git-php@v4.6.0
+- pkg:composer/czproject/git-php@v4.7.0
