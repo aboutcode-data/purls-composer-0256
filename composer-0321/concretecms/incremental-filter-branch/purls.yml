@@ -6,3 +6,4 @@
 - pkg:composer/concretecms/incremental-filter-branch@2.1.0
 - pkg:composer/concretecms/incremental-filter-branch@2.2.0
 - pkg:composer/concretecms/incremental-filter-branch@2.2.1
+- pkg:composer/concretecms/incremental-filter-branch@2.2.2
