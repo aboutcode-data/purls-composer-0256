@@ -32,6 +32,7 @@
 - pkg:composer/contributte/translation@v1.1.0
 - pkg:composer/contributte/translation@v2.0.0
 - pkg:composer/contributte/translation@v2.0.1
+- pkg:composer/contributte/translation@v2.0.10
 - pkg:composer/contributte/translation@v2.0.2
 - pkg:composer/contributte/translation@v2.0.3
 - pkg:composer/contributte/translation@v2.0.4
