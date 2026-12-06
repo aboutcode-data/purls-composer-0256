@@ -7,3 +7,6 @@
 - pkg:composer/danilovl/open-telemetry-bundle@v0.0.7
 - pkg:composer/danilovl/open-telemetry-bundle@v0.0.8
 - pkg:composer/danilovl/open-telemetry-bundle@v1.0.0
+- pkg:composer/danilovl/open-telemetry-bundle@v1.0.1
+- pkg:composer/danilovl/open-telemetry-bundle@v1.0.2
+- pkg:composer/danilovl/open-telemetry-bundle@v1.0.3
