@@ -18,3 +18,5 @@
 - pkg:composer/concrete5/composer@v1.3.0
 - pkg:composer/concrete5/composer@v1.4.0
 - pkg:composer/concrete5/composer@v1.5.0
+- pkg:composer/concrete5/composer@v1.5.1
+- pkg:composer/concrete5/composer@v1.5.2
