@@ -5,6 +5,8 @@
 - pkg:composer/cairophp/stubs@v0.12.1
 - pkg:composer/cairophp/stubs@v0.13.0
 - pkg:composer/cairophp/stubs@v0.13.1
+- pkg:composer/cairophp/stubs@v0.13.2
+- pkg:composer/cairophp/stubs@v0.13.3
 - pkg:composer/cairophp/stubs@v0.2.0
 - pkg:composer/cairophp/stubs@v0.3.0
 - pkg:composer/cairophp/stubs@v0.4.0
