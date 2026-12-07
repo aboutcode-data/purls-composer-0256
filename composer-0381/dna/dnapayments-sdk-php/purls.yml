@@ -14,4 +14,6 @@
 - pkg:composer/dna/dnapayments-sdk-php@2.1.2
 - pkg:composer/dna/dnapayments-sdk-php@2.2.0
 - pkg:composer/dna/dnapayments-sdk-php@2.2.1
+- pkg:composer/dna/dnapayments-sdk-php@2.2.2
+- pkg:composer/dna/dnapayments-sdk-php@2.2.3
 - pkg:composer/dna/dnapayments-sdk-php@v1.0.0

@@ -27,5 +27,6 @@
 - pkg:composer/dna/magento-2@1.6.3
 - pkg:composer/dna/magento-2@1.6.4
 - pkg:composer/dna/magento-2@1.6.4-beta
+- pkg:composer/dna/magento-2@1.6.5
 - pkg:composer/dna/magento-2@v1.0.0
 - pkg:composer/dna/magento-2@v1.0.1
