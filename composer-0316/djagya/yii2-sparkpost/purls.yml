@@ -10,3 +10,4 @@
 - pkg:composer/djagya/yii2-sparkpost@0.3
 - pkg:composer/djagya/yii2-sparkpost@0.4
 - pkg:composer/djagya/yii2-sparkpost@0.4.2
+- pkg:composer/djagya/yii2-sparkpost@1.0.0
