@@ -39,5 +39,7 @@
 - pkg:composer/dmk/mkmailer@v11.0.0
 - pkg:composer/dmk/mkmailer@v11.0.1
 - pkg:composer/dmk/mkmailer@v11.0.2
+- pkg:composer/dmk/mkmailer@v11.1.0
+- pkg:composer/dmk/mkmailer@v11.1.1
 - pkg:composer/dmk/mkmailer@v13.0.0
 - pkg:composer/dmk/mkmailer@v3.0.5
