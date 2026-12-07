@@ -106,6 +106,7 @@
 - pkg:composer/digitoimistodude/air-helper@3.2.2
 - pkg:composer/digitoimistodude/air-helper@3.2.20
 - pkg:composer/digitoimistodude/air-helper@3.2.21
+- pkg:composer/digitoimistodude/air-helper@3.2.22
 - pkg:composer/digitoimistodude/air-helper@3.2.3
 - pkg:composer/digitoimistodude/air-helper@3.2.4
 - pkg:composer/digitoimistodude/air-helper@3.2.5
@@ -113,5 +114,6 @@
 - pkg:composer/digitoimistodude/air-helper@3.2.7
 - pkg:composer/digitoimistodude/air-helper@3.2.8
 - pkg:composer/digitoimistodude/air-helper@3.2.9
+- pkg:composer/digitoimistodude/air-helper@4.0.0
 - pkg:composer/digitoimistodude/air-helper@v1.0.0
 - pkg:composer/digitoimistodude/air-helper@v1.0.1
