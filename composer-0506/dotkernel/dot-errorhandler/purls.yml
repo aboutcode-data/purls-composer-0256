@@ -23,6 +23,8 @@
 - pkg:composer/dotkernel/dot-errorhandler@4.4.1
 - pkg:composer/dotkernel/dot-errorhandler@4.4.2
 - pkg:composer/dotkernel/dot-errorhandler@5.0.0
+- pkg:composer/dotkernel/dot-errorhandler@5.1.0
+- pkg:composer/dotkernel/dot-errorhandler@6.0.0
 - pkg:composer/dotkernel/dot-errorhandler@v1.0.0
 - pkg:composer/dotkernel/dot-errorhandler@v1.0.1
 - pkg:composer/dotkernel/dot-errorhandler@v2.0.0

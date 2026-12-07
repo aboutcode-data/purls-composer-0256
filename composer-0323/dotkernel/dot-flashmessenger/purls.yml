@@ -15,6 +15,7 @@
 - pkg:composer/dotkernel/dot-flashmessenger@3.6.0
 - pkg:composer/dotkernel/dot-flashmessenger@3.6.1
 - pkg:composer/dotkernel/dot-flashmessenger@3.7.0
+- pkg:composer/dotkernel/dot-flashmessenger@4.0.0
 - pkg:composer/dotkernel/dot-flashmessenger@v1.0.0
 - pkg:composer/dotkernel/dot-flashmessenger@v2.0.0
 - pkg:composer/dotkernel/dot-flashmessenger@v3.0

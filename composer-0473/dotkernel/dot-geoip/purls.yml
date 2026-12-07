@@ -7,6 +7,7 @@
 - pkg:composer/dotkernel/dot-geoip@3.10.0
 - pkg:composer/dotkernel/dot-geoip@3.10.1
 - pkg:composer/dotkernel/dot-geoip@3.11.0
+- pkg:composer/dotkernel/dot-geoip@3.12.0
 - pkg:composer/dotkernel/dot-geoip@3.2
 - pkg:composer/dotkernel/dot-geoip@3.3
 - pkg:composer/dotkernel/dot-geoip@3.3.1
