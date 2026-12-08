@@ -1,3 +1,4 @@
 - pkg:composer/delta-qa/vision@v0.0.1-beta1
 - pkg:composer/delta-qa/vision@v0.0.1-beta2
 - pkg:composer/delta-qa/vision@v0.0.1-beta5
+- pkg:composer/delta-qa/vision@v0.0.1-rc1
