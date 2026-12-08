@@ -27,3 +27,4 @@
 - pkg:composer/elegantly/laravel-stripe@v2.6.1
 - pkg:composer/elegantly/laravel-stripe@v2.7.0
 - pkg:composer/elegantly/laravel-stripe@v2.7.1
+- pkg:composer/elegantly/laravel-stripe@v2.8.0
