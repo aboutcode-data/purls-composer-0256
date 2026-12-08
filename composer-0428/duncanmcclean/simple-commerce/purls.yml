@@ -359,3 +359,6 @@
 - pkg:composer/duncanmcclean/simple-commerce@v8.1.0
 - pkg:composer/duncanmcclean/simple-commerce@v8.1.1
 - pkg:composer/duncanmcclean/simple-commerce@v8.1.2
+- pkg:composer/duncanmcclean/simple-commerce@v8.2.0
+- pkg:composer/duncanmcclean/simple-commerce@v8.2.1
+- pkg:composer/duncanmcclean/simple-commerce@v8.2.2
