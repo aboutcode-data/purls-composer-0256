@@ -26,3 +26,5 @@
 - pkg:composer/easyswoole/queue@4.8.9
 - pkg:composer/easyswoole/queue@5.0.1
 - pkg:composer/easyswoole/queue@5.0.2
+- pkg:composer/easyswoole/queue@5.0.3
+- pkg:composer/easyswoole/queue@5.0.4
