@@ -73,3 +73,5 @@
 - pkg:composer/dukecity/command-scheduler-bundle@v6.0.7
 - pkg:composer/dukecity/command-scheduler-bundle@v6.0.8
 - pkg:composer/dukecity/command-scheduler-bundle@v6.0.9
+- pkg:composer/dukecity/command-scheduler-bundle@v7.0.0beta
+- pkg:composer/dukecity/command-scheduler-bundle@v7.0.0beta2
