@@ -35,6 +35,7 @@
 - pkg:composer/drosalys-web/object-extensions@v1.16.0
 - pkg:composer/drosalys-web/object-extensions@v1.16.1
 - pkg:composer/drosalys-web/object-extensions@v1.16.2
+- pkg:composer/drosalys-web/object-extensions@v1.17.0
 - pkg:composer/drosalys-web/object-extensions@v1.2.0
 - pkg:composer/drosalys-web/object-extensions@v1.3.0
 - pkg:composer/drosalys-web/object-extensions@v1.4.0
