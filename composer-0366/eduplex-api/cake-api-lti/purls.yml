@@ -56,3 +56,4 @@
 - pkg:composer/eduplex-api/cake-api-lti@0.2.8
 - pkg:composer/eduplex-api/cake-api-lti@0.2.9
 - pkg:composer/eduplex-api/cake-api-lti@0.3.0
+- pkg:composer/eduplex-api/cake-api-lti@0.3.1
