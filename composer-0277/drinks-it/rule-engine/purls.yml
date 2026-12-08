@@ -33,3 +33,6 @@
 - pkg:composer/drinks-it/rule-engine@2.0.1
 - pkg:composer/drinks-it/rule-engine@2.0.2
 - pkg:composer/drinks-it/rule-engine@2.1.0
+- pkg:composer/drinks-it/rule-engine@3.0.0
+- pkg:composer/drinks-it/rule-engine@4.0.0
+- pkg:composer/drinks-it/rule-engine@4.0.1

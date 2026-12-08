@@ -68,6 +68,8 @@
 - pkg:composer/drink-it/esb-client@2.31
 - pkg:composer/drink-it/esb-client@2.32
 - pkg:composer/drink-it/esb-client@2.33
+- pkg:composer/drink-it/esb-client@2.34
+- pkg:composer/drink-it/esb-client@2.35
 - pkg:composer/drink-it/esb-client@2.4.0
 - pkg:composer/drink-it/esb-client@2.5.0
 - pkg:composer/drink-it/esb-client@2.6.0
