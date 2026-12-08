@@ -39,3 +39,9 @@
 - pkg:composer/dwnload/wp-settings-api@v3.8.1
 - pkg:composer/dwnload/wp-settings-api@v3.8.2
 - pkg:composer/dwnload/wp-settings-api@v3.9.0
+- pkg:composer/dwnload/wp-settings-api@v4.0-RC1
+- pkg:composer/dwnload/wp-settings-api@v4.0-RC2
+- pkg:composer/dwnload/wp-settings-api@v4.0.0
+- pkg:composer/dwnload/wp-settings-api@v4.1.0
+- pkg:composer/dwnload/wp-settings-api@v4.2.0
+- pkg:composer/dwnload/wp-settings-api@v4.2.1
