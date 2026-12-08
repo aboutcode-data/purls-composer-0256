@@ -10,3 +10,4 @@
 - pkg:composer/componenta/cqrs-app@v4.0.1
 - pkg:composer/componenta/cqrs-app@v4.0.2
 - pkg:composer/componenta/cqrs-app@v5.0.0
+- pkg:composer/componenta/cqrs-app@v6.0.0
