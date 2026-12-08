@@ -70,6 +70,9 @@
 - pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.48
 - pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.49
 - pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.5
+- pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.50
+- pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.51
+- pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.52
 - pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.6
 - pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.7
 - pkg:composer/components-web-app/api-components-bundle@2.0.0-alpha.8

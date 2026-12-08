@@ -4,3 +4,4 @@
 - pkg:composer/componenta/websocket-app@v1.0.3
 - pkg:composer/componenta/websocket-app@v1.1.0
 - pkg:composer/componenta/websocket-app@v2.0.0
+- pkg:composer/componenta/websocket-app@v3.0.0
