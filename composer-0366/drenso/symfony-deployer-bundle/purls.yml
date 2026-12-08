@@ -14,3 +14,9 @@
 - pkg:composer/drenso/symfony-deployer-bundle@2.0.0
 - pkg:composer/drenso/symfony-deployer-bundle@2.1.0
 - pkg:composer/drenso/symfony-deployer-bundle@2.2.0
+- pkg:composer/drenso/symfony-deployer-bundle@2.3.2
+- pkg:composer/drenso/symfony-deployer-bundle@2.4.0
+- pkg:composer/drenso/symfony-deployer-bundle@2.5.0
+- pkg:composer/drenso/symfony-deployer-bundle@2.5.1
+- pkg:composer/drenso/symfony-deployer-bundle@2.5.2
+- pkg:composer/drenso/symfony-deployer-bundle@2.5.3
