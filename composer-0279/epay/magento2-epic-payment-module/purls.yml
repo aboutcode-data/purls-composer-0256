@@ -12,3 +12,6 @@
 - pkg:composer/epay/magento2-epic-payment-module@4.0.38
 - pkg:composer/epay/magento2-epic-payment-module@4.0.39
 - pkg:composer/epay/magento2-epic-payment-module@4.0.40
+- pkg:composer/epay/magento2-epic-payment-module@4.0.41
+- pkg:composer/epay/magento2-epic-payment-module@4.0.42
+- pkg:composer/epay/magento2-epic-payment-module@4.0.43
