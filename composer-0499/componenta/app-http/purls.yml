@@ -6,3 +6,5 @@
 - pkg:composer/componenta/app-http@v2.0.1
 - pkg:composer/componenta/app-http@v2.1.0
 - pkg:composer/componenta/app-http@v3.0.0
+- pkg:composer/componenta/app-http@v3.1.0
+- pkg:composer/componenta/app-http@v4.0.0
