@@ -1,2 +1,5 @@
 - pkg:composer/geoengine/agent@1.9.29
 - pkg:composer/geoengine/agent@1.9.31
+- pkg:composer/geoengine/agent@1.9.32
+- pkg:composer/geoengine/agent@1.9.33
+- pkg:composer/geoengine/agent@1.9.36
