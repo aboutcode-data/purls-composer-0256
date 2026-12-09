@@ -288,3 +288,4 @@
 - pkg:composer/headercat/phpstan-extension-ide-helper@2.3.5
 - pkg:composer/headercat/phpstan-extension-ide-helper@2.3.6
 - pkg:composer/headercat/phpstan-extension-ide-helper@2.3.7
+- pkg:composer/headercat/phpstan-extension-ide-helper@2.4.0
