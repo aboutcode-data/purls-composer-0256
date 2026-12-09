@@ -2,3 +2,5 @@
 - pkg:composer/initphp/container@0.3
 - pkg:composer/initphp/container@0.4
 - pkg:composer/initphp/container@1.0.0
+- pkg:composer/initphp/container@2.0.0
+- pkg:composer/initphp/container@2.0.1
