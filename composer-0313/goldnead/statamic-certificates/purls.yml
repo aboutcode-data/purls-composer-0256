@@ -8,3 +8,4 @@
 - pkg:composer/goldnead/statamic-certificates@v0.1.7
 - pkg:composer/goldnead/statamic-certificates@v0.1.8
 - pkg:composer/goldnead/statamic-certificates@v0.1.9
+- pkg:composer/goldnead/statamic-certificates@v0.2.0
