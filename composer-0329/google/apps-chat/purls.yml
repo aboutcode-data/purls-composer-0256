@@ -33,6 +33,7 @@
 - pkg:composer/google/apps-chat@v0.3.0
 - pkg:composer/google/apps-chat@v0.30.0
 - pkg:composer/google/apps-chat@v0.31.0
+- pkg:composer/google/apps-chat@v0.32.0
 - pkg:composer/google/apps-chat@v0.4.0
 - pkg:composer/google/apps-chat@v0.5.0
 - pkg:composer/google/apps-chat@v0.6.0
