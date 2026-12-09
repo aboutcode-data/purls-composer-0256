@@ -118,3 +118,9 @@
 - pkg:composer/innoboxrr/larapack-generator@7.8.0
 - pkg:composer/innoboxrr/larapack-generator@7.9.0
 - pkg:composer/innoboxrr/larapack-generator@8.0.0
+- pkg:composer/innoboxrr/larapack-generator@9.0.0
+- pkg:composer/innoboxrr/larapack-generator@9.1.0
+- pkg:composer/innoboxrr/larapack-generator@9.2.0
+- pkg:composer/innoboxrr/larapack-generator@9.3.0
+- pkg:composer/innoboxrr/larapack-generator@9.3.1
+- pkg:composer/innoboxrr/larapack-generator@9.4.0
