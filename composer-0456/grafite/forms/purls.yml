@@ -269,3 +269,6 @@
 - pkg:composer/grafite/forms@v7.9.2
 - pkg:composer/grafite/forms@v8.0.0
 - pkg:composer/grafite/forms@v8.0.1
+- pkg:composer/grafite/forms@v8.0.2
+- pkg:composer/grafite/forms@v8.1.0
+- pkg:composer/grafite/forms@v8.2.0
