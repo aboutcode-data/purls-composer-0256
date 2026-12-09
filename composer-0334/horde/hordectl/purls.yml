@@ -13,3 +13,4 @@
 - pkg:composer/horde/hordectl@v1.0.0beta1
 - pkg:composer/horde/hordectl@v1.0.0beta2
 - pkg:composer/horde/hordectl@v1.1.0
+- pkg:composer/horde/hordectl@v1.2.0alpha2
