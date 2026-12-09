@@ -3,3 +3,7 @@
 - pkg:composer/initphp/router@1.2.1
 - pkg:composer/initphp/router@2.0.0
 - pkg:composer/initphp/router@2.1.0
+- pkg:composer/initphp/router@3.0.0
+- pkg:composer/initphp/router@4.0.0
+- pkg:composer/initphp/router@5.0.0
+- pkg:composer/initphp/router@6.0.0
