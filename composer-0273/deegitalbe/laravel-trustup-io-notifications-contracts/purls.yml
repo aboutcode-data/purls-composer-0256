@@ -28,6 +28,8 @@
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications-contracts@3.2.0
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications-contracts@3.20.0
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications-contracts@3.21.0
+- pkg:composer/deegitalbe/laravel-trustup-io-notifications-contracts@3.22.0
+- pkg:composer/deegitalbe/laravel-trustup-io-notifications-contracts@3.23.0
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications-contracts@3.3.0
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications-contracts@3.4.0
 - pkg:composer/deegitalbe/laravel-trustup-io-notifications-contracts@3.5.0
