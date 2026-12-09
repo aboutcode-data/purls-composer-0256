@@ -27,3 +27,4 @@
 - pkg:composer/formatz/fz-hosting-contao-bundle@1.5
 - pkg:composer/formatz/fz-hosting-contao-bundle@1.6
 - pkg:composer/formatz/fz-hosting-contao-bundle@2.0.1
+- pkg:composer/formatz/fz-hosting-contao-bundle@2.0.2
