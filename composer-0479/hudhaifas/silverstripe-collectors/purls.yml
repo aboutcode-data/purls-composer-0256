@@ -1,4 +1,5 @@
 - pkg:composer/hudhaifas/silverstripe-collectors@5.1
+- pkg:composer/hudhaifas/silverstripe-collectors@6.0.0
 - pkg:composer/hudhaifas/silverstripe-collectors@v0.1-alpha
 - pkg:composer/hudhaifas/silverstripe-collectors@v1.0
 - pkg:composer/hudhaifas/silverstripe-collectors@v1.1

@@ -19,3 +19,6 @@
 - pkg:composer/hudhaifas/silverstripe-dataobject-manager@5.1.4.8
 - pkg:composer/hudhaifas/silverstripe-dataobject-manager@5.1.4.9
 - pkg:composer/hudhaifas/silverstripe-dataobject-manager@6.0.0
+- pkg:composer/hudhaifas/silverstripe-dataobject-manager@6.0.1
+- pkg:composer/hudhaifas/silverstripe-dataobject-manager@6.0.2
+- pkg:composer/hudhaifas/silverstripe-dataobject-manager@6.0.3
