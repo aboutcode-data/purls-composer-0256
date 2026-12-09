@@ -1,3 +1,4 @@
+- pkg:composer/hhxsv5/laravel-s@V3.7.44
 - pkg:composer/hhxsv5/laravel-s@v1.0.0
 - pkg:composer/hhxsv5/laravel-s@v1.0.1
 - pkg:composer/hhxsv5/laravel-s@v1.0.3
@@ -230,3 +231,4 @@
 - pkg:composer/hhxsv5/laravel-s@v3.8.6
 - pkg:composer/hhxsv5/laravel-s@v3.8.7
 - pkg:composer/hhxsv5/laravel-s@v3.8.8
+- pkg:composer/hhxsv5/laravel-s@v3.8.9
