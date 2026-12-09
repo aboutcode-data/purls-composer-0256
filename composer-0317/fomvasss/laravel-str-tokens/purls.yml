@@ -18,6 +18,7 @@
 - pkg:composer/fomvasss/laravel-str-tokens@1.6.0
 - pkg:composer/fomvasss/laravel-str-tokens@2.0
 - pkg:composer/fomvasss/laravel-str-tokens@2.1.0
+- pkg:composer/fomvasss/laravel-str-tokens@2.10.0
 - pkg:composer/fomvasss/laravel-str-tokens@2.2.0
 - pkg:composer/fomvasss/laravel-str-tokens@2.3.0
 - pkg:composer/fomvasss/laravel-str-tokens@2.4.0
@@ -26,3 +27,4 @@
 - pkg:composer/fomvasss/laravel-str-tokens@2.7.0
 - pkg:composer/fomvasss/laravel-str-tokens@2.8.0
 - pkg:composer/fomvasss/laravel-str-tokens@2.8.1
+- pkg:composer/fomvasss/laravel-str-tokens@2.9.0
