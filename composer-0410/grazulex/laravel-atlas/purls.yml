@@ -20,3 +20,11 @@
 - pkg:composer/grazulex/laravel-atlas@v2.1.4
 - pkg:composer/grazulex/laravel-atlas@v2.2.0
 - pkg:composer/grazulex/laravel-atlas@v2.2.1
+- pkg:composer/grazulex/laravel-atlas@v2.2.2
+- pkg:composer/grazulex/laravel-atlas@v2.3.0
+- pkg:composer/grazulex/laravel-atlas@v2.4.0
+- pkg:composer/grazulex/laravel-atlas@v2.4.1
+- pkg:composer/grazulex/laravel-atlas@v2.5.0
+- pkg:composer/grazulex/laravel-atlas@v2.6.0
+- pkg:composer/grazulex/laravel-atlas@v2.7.0
+- pkg:composer/grazulex/laravel-atlas@v2.8.0

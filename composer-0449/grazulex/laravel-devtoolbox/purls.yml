@@ -3,6 +3,11 @@
 - pkg:composer/grazulex/laravel-devtoolbox@v1.10.0
 - pkg:composer/grazulex/laravel-devtoolbox@v1.11.0
 - pkg:composer/grazulex/laravel-devtoolbox@v1.11.1
+- pkg:composer/grazulex/laravel-devtoolbox@v1.11.2
+- pkg:composer/grazulex/laravel-devtoolbox@v1.12.0
+- pkg:composer/grazulex/laravel-devtoolbox@v1.12.1
+- pkg:composer/grazulex/laravel-devtoolbox@v1.13.0
+- pkg:composer/grazulex/laravel-devtoolbox@v1.13.1
 - pkg:composer/grazulex/laravel-devtoolbox@v1.2.0
 - pkg:composer/grazulex/laravel-devtoolbox@v1.3.0
 - pkg:composer/grazulex/laravel-devtoolbox@v1.3.1
