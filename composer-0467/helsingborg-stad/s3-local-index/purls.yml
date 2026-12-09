@@ -97,3 +97,5 @@
 - pkg:composer/helsingborg-stad/s3-local-index@1.1.9
 - pkg:composer/helsingborg-stad/s3-local-index@1.2.0
 - pkg:composer/helsingborg-stad/s3-local-index@1.2.1
+- pkg:composer/helsingborg-stad/s3-local-index@1.3.2
+- pkg:composer/helsingborg-stad/s3-local-index@1.3.3
