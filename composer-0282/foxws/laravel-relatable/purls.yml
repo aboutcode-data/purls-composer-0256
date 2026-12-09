@@ -4,3 +4,4 @@
 - pkg:composer/foxws/laravel-relatable@v1.0.3
 - pkg:composer/foxws/laravel-relatable@v1.1.0
 - pkg:composer/foxws/laravel-relatable@v2.0.0
+- pkg:composer/foxws/laravel-relatable@v3.0.0
