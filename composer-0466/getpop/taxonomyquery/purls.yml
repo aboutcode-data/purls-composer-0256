@@ -141,6 +141,8 @@
 - pkg:composer/getpop/taxonomyquery@20.0.0
 - pkg:composer/getpop/taxonomyquery@20.0.1
 - pkg:composer/getpop/taxonomyquery@20.0.2
+- pkg:composer/getpop/taxonomyquery@21.0.0
+- pkg:composer/getpop/taxonomyquery@21.1.0
 - pkg:composer/getpop/taxonomyquery@3.0.0
 - pkg:composer/getpop/taxonomyquery@4.0.0
 - pkg:composer/getpop/taxonomyquery@4.0.1
