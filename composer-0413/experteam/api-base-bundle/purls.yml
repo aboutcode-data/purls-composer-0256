@@ -179,3 +179,4 @@
 - pkg:composer/experteam/api-base-bundle@4.3.5
 - pkg:composer/experteam/api-base-bundle@5.0.0
 - pkg:composer/experteam/api-base-bundle@5.0.1
+- pkg:composer/experteam/api-base-bundle@5.0.2
