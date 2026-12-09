@@ -48,6 +48,8 @@
 - pkg:composer/guzzlehttp/psr7@2.13.3
 - pkg:composer/guzzlehttp/psr7@2.13.4
 - pkg:composer/guzzlehttp/psr7@2.13.5
+- pkg:composer/guzzlehttp/psr7@2.13.6
+- pkg:composer/guzzlehttp/psr7@2.13.7
 - pkg:composer/guzzlehttp/psr7@2.2.0
 - pkg:composer/guzzlehttp/psr7@2.2.1
 - pkg:composer/guzzlehttp/psr7@2.2.2
@@ -80,3 +82,6 @@
 - pkg:composer/guzzlehttp/psr7@3.4.0
 - pkg:composer/guzzlehttp/psr7@3.5.0
 - pkg:composer/guzzlehttp/psr7@3.5.1
+- pkg:composer/guzzlehttp/psr7@3.5.2
+- pkg:composer/guzzlehttp/psr7@3.6.0
+- pkg:composer/guzzlehttp/psr7@3.6.1

@@ -93,6 +93,11 @@
 - pkg:composer/guzzlehttp/guzzle@7.16.3
 - pkg:composer/guzzlehttp/guzzle@7.16.4
 - pkg:composer/guzzlehttp/guzzle@7.16.5
+- pkg:composer/guzzlehttp/guzzle@7.17.0
+- pkg:composer/guzzlehttp/guzzle@7.17.1
+- pkg:composer/guzzlehttp/guzzle@7.17.2
+- pkg:composer/guzzlehttp/guzzle@7.17.3
+- pkg:composer/guzzlehttp/guzzle@7.17.4
 - pkg:composer/guzzlehttp/guzzle@7.2.0
 - pkg:composer/guzzlehttp/guzzle@7.3.0
 - pkg:composer/guzzlehttp/guzzle@7.4.0
@@ -132,6 +137,12 @@
 - pkg:composer/guzzlehttp/guzzle@8.5.2
 - pkg:composer/guzzlehttp/guzzle@8.5.3
 - pkg:composer/guzzlehttp/guzzle@8.5.4
+- pkg:composer/guzzlehttp/guzzle@8.5.5
+- pkg:composer/guzzlehttp/guzzle@8.6.0
+- pkg:composer/guzzlehttp/guzzle@8.6.1
+- pkg:composer/guzzlehttp/guzzle@8.6.2
+- pkg:composer/guzzlehttp/guzzle@8.6.3
+- pkg:composer/guzzlehttp/guzzle@8.6.4
 - pkg:composer/guzzlehttp/guzzle@v1.0.3
 - pkg:composer/guzzlehttp/guzzle@v1.0.4
 - pkg:composer/guzzlehttp/guzzle@v2.0.0
