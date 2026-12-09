@@ -221,6 +221,7 @@
 - pkg:composer/demos-europe/demosplan-core@v4.69.0
 - pkg:composer/demos-europe/demosplan-core@v4.69.1
 - pkg:composer/demos-europe/demosplan-core@v4.69.2
+- pkg:composer/demos-europe/demosplan-core@v4.69.3
 - pkg:composer/demos-europe/demosplan-core@v4.7.0
 - pkg:composer/demos-europe/demosplan-core@v4.70.0
 - pkg:composer/demos-europe/demosplan-core@v4.70.1
@@ -228,6 +229,9 @@
 - pkg:composer/demos-europe/demosplan-core@v4.71.0
 - pkg:composer/demos-europe/demosplan-core@v4.72.0
 - pkg:composer/demos-europe/demosplan-core@v4.73.0
+- pkg:composer/demos-europe/demosplan-core@v4.74.0
+- pkg:composer/demos-europe/demosplan-core@v4.75.0
+- pkg:composer/demos-europe/demosplan-core@v4.76.0
 - pkg:composer/demos-europe/demosplan-core@v4.8.0
 - pkg:composer/demos-europe/demosplan-core@v4.9.0
 - pkg:composer/demos-europe/demosplan-core@v4.9.1
