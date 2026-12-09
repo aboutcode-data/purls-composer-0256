@@ -24,5 +24,6 @@
 - pkg:composer/dotkernel/dot-geoip@3.8.0
 - pkg:composer/dotkernel/dot-geoip@3.8.1
 - pkg:composer/dotkernel/dot-geoip@3.9.0
+- pkg:composer/dotkernel/dot-geoip@4.0.0
 - pkg:composer/dotkernel/dot-geoip@v0.1.0
 - pkg:composer/dotkernel/dot-geoip@v0.1.1

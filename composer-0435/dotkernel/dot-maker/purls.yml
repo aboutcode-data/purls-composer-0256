@@ -7,4 +7,5 @@
 - pkg:composer/dotkernel/dot-maker@1.1.0
 - pkg:composer/dotkernel/dot-maker@2.0.0
 - pkg:composer/dotkernel/dot-maker@2.1.0
+- pkg:composer/dotkernel/dot-maker@2.2.0
 - pkg:composer/dotkernel/dot-maker@3.0.0

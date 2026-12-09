@@ -14,5 +14,6 @@
 - pkg:composer/dotkernel/dot-user-agent-sniffer@3.6.0
 - pkg:composer/dotkernel/dot-user-agent-sniffer@3.7.0
 - pkg:composer/dotkernel/dot-user-agent-sniffer@3.8.0
+- pkg:composer/dotkernel/dot-user-agent-sniffer@3.9.0
 - pkg:composer/dotkernel/dot-user-agent-sniffer@v0.1.0
 - pkg:composer/dotkernel/dot-user-agent-sniffer@v0.2.2

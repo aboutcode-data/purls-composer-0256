@@ -22,4 +22,6 @@
 - pkg:composer/dotkernel/dot-controller@4.0.1
 - pkg:composer/dotkernel/dot-controller@4.1.0
 - pkg:composer/dotkernel/dot-controller@4.2.0
+- pkg:composer/dotkernel/dot-controller@4.3.0
+- pkg:composer/dotkernel/dot-controller@5.0.0
 - pkg:composer/dotkernel/dot-controller@v2.0.0
