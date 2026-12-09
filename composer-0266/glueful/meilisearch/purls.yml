@@ -13,3 +13,4 @@
 - pkg:composer/glueful/meilisearch@v1.6.0
 - pkg:composer/glueful/meilisearch@v1.7.0
 - pkg:composer/glueful/meilisearch@v2.0.0
+- pkg:composer/glueful/meilisearch@v2.1.0
