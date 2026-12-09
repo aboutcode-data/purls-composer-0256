@@ -391,6 +391,7 @@
 - pkg:composer/fabpot/php-cs-fixer@v3.95.30
 - pkg:composer/fabpot/php-cs-fixer@v3.95.31
 - pkg:composer/fabpot/php-cs-fixer@v3.95.32
+- pkg:composer/fabpot/php-cs-fixer@v3.95.33
 - pkg:composer/fabpot/php-cs-fixer@v3.95.4
 - pkg:composer/fabpot/php-cs-fixer@v3.95.5
 - pkg:composer/fabpot/php-cs-fixer@v3.95.6
