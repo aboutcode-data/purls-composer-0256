@@ -330,6 +330,9 @@
 - pkg:composer/illuminate/collections@v12.70.2
 - pkg:composer/illuminate/collections@v12.72.0
 - pkg:composer/illuminate/collections@v12.73.0
+- pkg:composer/illuminate/collections@v12.74.0
+- pkg:composer/illuminate/collections@v12.75.0
+- pkg:composer/illuminate/collections@v12.76.0
 - pkg:composer/illuminate/collections@v12.8.0
 - pkg:composer/illuminate/collections@v12.8.1
 - pkg:composer/illuminate/collections@v12.9.0
@@ -381,6 +384,9 @@
 - pkg:composer/illuminate/collections@v13.41.0
 - pkg:composer/illuminate/collections@v13.42.0
 - pkg:composer/illuminate/collections@v13.43.0
+- pkg:composer/illuminate/collections@v13.44.1
+- pkg:composer/illuminate/collections@v13.45.0
+- pkg:composer/illuminate/collections@v13.46.0
 - pkg:composer/illuminate/collections@v13.5.0
 - pkg:composer/illuminate/collections@v13.6.0
 - pkg:composer/illuminate/collections@v13.7.0
