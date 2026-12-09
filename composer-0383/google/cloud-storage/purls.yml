@@ -129,3 +129,5 @@
 - pkg:composer/google/cloud-storage@v2.6.0
 - pkg:composer/google/cloud-storage@v2.6.1
 - pkg:composer/google/cloud-storage@v2.7.0
+- pkg:composer/google/cloud-storage@v2.7.1
+- pkg:composer/google/cloud-storage@v2.8.0

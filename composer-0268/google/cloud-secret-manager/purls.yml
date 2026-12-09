@@ -62,3 +62,4 @@
 - pkg:composer/google/cloud-secret-manager@v2.5.5
 - pkg:composer/google/cloud-secret-manager@v2.6.0
 - pkg:composer/google/cloud-secret-manager@v2.7.0
+- pkg:composer/google/cloud-secret-manager@v2.8.0
