@@ -74,6 +74,7 @@
 - pkg:composer/extcode/cart@v12.7.0
 - pkg:composer/extcode/cart@v12.7.1
 - pkg:composer/extcode/cart@v12.8.0
+- pkg:composer/extcode/cart@v12.9.0
 - pkg:composer/extcode/cart@v2.0.0
 - pkg:composer/extcode/cart@v2.4.3
 - pkg:composer/extcode/cart@v3.0.0
