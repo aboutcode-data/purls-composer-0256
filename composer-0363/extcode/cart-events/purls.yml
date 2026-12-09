@@ -34,5 +34,7 @@
 - pkg:composer/extcode/cart-events@v5.1.0
 - pkg:composer/extcode/cart-events@v6.0.1
 - pkg:composer/extcode/cart-events@v6.0.2
+- pkg:composer/extcode/cart-events@v6.0.3
 - pkg:composer/extcode/cart-events@v7.0.0
 - pkg:composer/extcode/cart-events@v7.0.1
+- pkg:composer/extcode/cart-events@v7.0.2
