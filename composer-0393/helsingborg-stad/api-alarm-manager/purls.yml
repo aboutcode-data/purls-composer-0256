@@ -80,3 +80,5 @@
 - pkg:composer/helsingborg-stad/api-alarm-manager@2.5.0
 - pkg:composer/helsingborg-stad/api-alarm-manager@2.5.1
 - pkg:composer/helsingborg-stad/api-alarm-manager@2.5.2
+- pkg:composer/helsingborg-stad/api-alarm-manager@2.5.3
+- pkg:composer/helsingborg-stad/api-alarm-manager@2.5.4
