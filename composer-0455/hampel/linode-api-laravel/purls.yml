@@ -3,3 +3,5 @@
 - pkg:composer/hampel/linode-api-laravel@1.1.1
 - pkg:composer/hampel/linode-api-laravel@1.2.0
 - pkg:composer/hampel/linode-api-laravel@1.2.1
+- pkg:composer/hampel/linode-api-laravel@1.3.0
+- pkg:composer/hampel/linode-api-laravel@1.3.1
