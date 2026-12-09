@@ -2,6 +2,9 @@
 - pkg:composer/hardcastle/ledger-direct-sw6@1.10.1
 - pkg:composer/hardcastle/ledger-direct-sw6@1.10.2
 - pkg:composer/hardcastle/ledger-direct-sw6@1.11.0
+- pkg:composer/hardcastle/ledger-direct-sw6@1.11.1
+- pkg:composer/hardcastle/ledger-direct-sw6@1.12.0
+- pkg:composer/hardcastle/ledger-direct-sw6@1.12.1
 - pkg:composer/hardcastle/ledger-direct-sw6@1.4.0
 - pkg:composer/hardcastle/ledger-direct-sw6@1.4.1
 - pkg:composer/hardcastle/ledger-direct-sw6@1.4.2
