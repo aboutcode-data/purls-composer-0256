@@ -36,3 +36,6 @@
 - pkg:composer/hackzilla/password-generator-app@5.0.0
 - pkg:composer/hackzilla/password-generator-app@5.0.1
 - pkg:composer/hackzilla/password-generator-app@6.0.0
+- pkg:composer/hackzilla/password-generator-app@7.0.0
+- pkg:composer/hackzilla/password-generator-app@7.0.1
+- pkg:composer/hackzilla/password-generator-app@7.0.2
