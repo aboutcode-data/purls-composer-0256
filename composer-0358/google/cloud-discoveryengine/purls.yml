@@ -32,6 +32,8 @@
 - pkg:composer/google/cloud-discoveryengine@v1.15.2
 - pkg:composer/google/cloud-discoveryengine@v1.16.0
 - pkg:composer/google/cloud-discoveryengine@v1.17.0
+- pkg:composer/google/cloud-discoveryengine@v1.18.0
+- pkg:composer/google/cloud-discoveryengine@v1.19.0
 - pkg:composer/google/cloud-discoveryengine@v1.2.0
 - pkg:composer/google/cloud-discoveryengine@v1.3.0
 - pkg:composer/google/cloud-discoveryengine@v1.3.1

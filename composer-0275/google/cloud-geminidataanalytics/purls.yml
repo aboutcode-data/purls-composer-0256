@@ -9,6 +9,7 @@
 - pkg:composer/google/cloud-geminidataanalytics@v0.14.1
 - pkg:composer/google/cloud-geminidataanalytics@v0.15.0
 - pkg:composer/google/cloud-geminidataanalytics@v0.16.0
+- pkg:composer/google/cloud-geminidataanalytics@v0.17.0
 - pkg:composer/google/cloud-geminidataanalytics@v0.2.0
 - pkg:composer/google/cloud-geminidataanalytics@v0.3.0
 - pkg:composer/google/cloud-geminidataanalytics@v0.3.1
