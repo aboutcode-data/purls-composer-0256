@@ -1,3 +1,7 @@
 - pkg:composer/flarum/deck@v2.0.0
 - pkg:composer/flarum/deck@v2.0.1
 - pkg:composer/flarum/deck@v2.0.2
+- pkg:composer/flarum/deck@v2.1.0-beta.1
+- pkg:composer/flarum/deck@v2.1.0-beta.2
+- pkg:composer/flarum/deck@v2.1.0-beta.3
+- pkg:composer/flarum/deck@v2.1.0-beta.4
