@@ -9,6 +9,10 @@
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.11
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.12
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.13
+- pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.14
+- pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.15
+- pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.16
+- pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.17
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.2
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.3
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.4

@@ -6,3 +6,4 @@
 - pkg:composer/hengebytes/soap-core-async-bundle@v1.0.5
 - pkg:composer/hengebytes/soap-core-async-bundle@v2.0.0
 - pkg:composer/hengebytes/soap-core-async-bundle@v2.0.1
+- pkg:composer/hengebytes/soap-core-async-bundle@v2.1.0
