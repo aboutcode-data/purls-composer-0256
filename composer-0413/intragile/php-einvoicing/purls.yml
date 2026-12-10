@@ -1,3 +1,5 @@
 - pkg:composer/intragile/php-einvoicing@v1.0.0
 - pkg:composer/intragile/php-einvoicing@v1.0.1
 - pkg:composer/intragile/php-einvoicing@v1.0.2
+- pkg:composer/intragile/php-einvoicing@v1.2.0
+- pkg:composer/intragile/php-einvoicing@v1.3.0
