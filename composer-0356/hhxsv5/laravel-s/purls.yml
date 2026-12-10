@@ -217,6 +217,7 @@
 - pkg:composer/hhxsv5/laravel-s@v3.7.41
 - pkg:composer/hhxsv5/laravel-s@v3.7.42
 - pkg:composer/hhxsv5/laravel-s@v3.7.43
+- pkg:composer/hhxsv5/laravel-s@v3.7.45
 - pkg:composer/hhxsv5/laravel-s@v3.7.5
 - pkg:composer/hhxsv5/laravel-s@v3.7.6
 - pkg:composer/hhxsv5/laravel-s@v3.7.7
@@ -224,6 +225,7 @@
 - pkg:composer/hhxsv5/laravel-s@v3.7.9
 - pkg:composer/hhxsv5/laravel-s@v3.8.0
 - pkg:composer/hhxsv5/laravel-s@v3.8.1
+- pkg:composer/hhxsv5/laravel-s@v3.8.10
 - pkg:composer/hhxsv5/laravel-s@v3.8.2
 - pkg:composer/hhxsv5/laravel-s@v3.8.3
 - pkg:composer/hhxsv5/laravel-s@v3.8.4
