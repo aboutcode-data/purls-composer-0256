@@ -139,9 +139,11 @@
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.11-beta.1
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.11-beta.2
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.11-rc.1
+- pkg:composer/itzbund/gsb-clustered-caching@v2.2.12
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.12-beta.1
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.12-beta.2
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.12-rc.1
+- pkg:composer/itzbund/gsb-clustered-caching@v2.2.13-beta.1
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.2
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.2-rc.1
 - pkg:composer/itzbund/gsb-clustered-caching@v2.2.3
