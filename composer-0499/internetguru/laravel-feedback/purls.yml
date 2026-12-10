@@ -71,3 +71,5 @@
 - pkg:composer/internetguru/laravel-feedback@v8.4.0
 - pkg:composer/internetguru/laravel-feedback@v8.5.0
 - pkg:composer/internetguru/laravel-feedback@v8.6.0
+- pkg:composer/internetguru/laravel-feedback@v8.7.0
+- pkg:composer/internetguru/laravel-feedback@v8.8.0
