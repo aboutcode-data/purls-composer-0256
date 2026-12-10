@@ -30,5 +30,6 @@
 - pkg:composer/hydrakit/filesystem@v0.33.1
 - pkg:composer/hydrakit/filesystem@v0.33.2
 - pkg:composer/hydrakit/filesystem@v0.33.3
+- pkg:composer/hydrakit/filesystem@v0.34.0
 - pkg:composer/hydrakit/filesystem@v0.9.16
 - pkg:composer/hydrakit/filesystem@v0.9.17
