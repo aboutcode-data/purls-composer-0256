@@ -1,1 +1,6 @@
 - pkg:composer/isbnlab/onix@v0.1.0
+- pkg:composer/isbnlab/onix@v0.2.0
+- pkg:composer/isbnlab/onix@v0.2.1
+- pkg:composer/isbnlab/onix@v0.3.0
+- pkg:composer/isbnlab/onix@v0.4.0
+- pkg:composer/isbnlab/onix@v0.5.0

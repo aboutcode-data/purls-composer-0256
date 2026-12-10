@@ -1,7 +1,5 @@
-- pkg:composer/iseazy/security@1.0.0
-- pkg:composer/iseazy/security@1.0.1
-- pkg:composer/iseazy/security@1.0.2
-- pkg:composer/iseazy/security@1.0.3
 - pkg:composer/iseazy/security@2.0.0
 - pkg:composer/iseazy/security@v2.0.1
 - pkg:composer/iseazy/security@v3.0.0
+- pkg:composer/iseazy/security@v4.0.0
+- pkg:composer/iseazy/security@v4.0.1
