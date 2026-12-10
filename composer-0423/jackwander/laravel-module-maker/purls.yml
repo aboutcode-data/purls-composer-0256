@@ -31,3 +31,7 @@
 - pkg:composer/jackwander/laravel-module-maker@2.7.1
 - pkg:composer/jackwander/laravel-module-maker@2.7.2
 - pkg:composer/jackwander/laravel-module-maker@2.7.3
+- pkg:composer/jackwander/laravel-module-maker@2.7.4
+- pkg:composer/jackwander/laravel-module-maker@2.7.5
+- pkg:composer/jackwander/laravel-module-maker@2.8.0
+- pkg:composer/jackwander/laravel-module-maker@2.8.1
