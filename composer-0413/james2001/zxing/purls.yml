@@ -2,3 +2,5 @@
 - pkg:composer/james2001/zxing@1.0.1
 - pkg:composer/james2001/zxing@1.0.2
 - pkg:composer/james2001/zxing@1.1.0
+- pkg:composer/james2001/zxing@1.1.1
+- pkg:composer/james2001/zxing@2.0.0

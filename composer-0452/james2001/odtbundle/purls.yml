@@ -1,1 +1,4 @@
 - pkg:composer/james2001/odtbundle@1.0
+- pkg:composer/james2001/odtbundle@1.1.0
+- pkg:composer/james2001/odtbundle@2.0.0
+- pkg:composer/james2001/odtbundle@3.0.0
