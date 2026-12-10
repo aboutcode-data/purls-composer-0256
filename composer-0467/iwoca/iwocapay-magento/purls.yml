@@ -26,6 +26,7 @@
 - pkg:composer/iwoca/iwocapay-magento@2.0.0
 - pkg:composer/iwoca/iwocapay-magento@2.0.1
 - pkg:composer/iwoca/iwocapay-magento@2.1.0
+- pkg:composer/iwoca/iwocapay-magento@2.10.0
 - pkg:composer/iwoca/iwocapay-magento@2.2.0
 - pkg:composer/iwoca/iwocapay-magento@2.3.0
 - pkg:composer/iwoca/iwocapay-magento@2.3.1
@@ -42,3 +43,4 @@
 - pkg:composer/iwoca/iwocapay-magento@2.9.1
 - pkg:composer/iwoca/iwocapay-magento@2.9.2
 - pkg:composer/iwoca/iwocapay-magento@2.9.3
+- pkg:composer/iwoca/iwocapay-magento@2.9.4
