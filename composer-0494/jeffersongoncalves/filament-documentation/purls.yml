@@ -1,4 +1,7 @@
+- pkg:composer/jeffersongoncalves/filament-documentation@1.1.0
+- pkg:composer/jeffersongoncalves/filament-documentation@2.1.0
 - pkg:composer/jeffersongoncalves/filament-documentation@3.0.5
+- pkg:composer/jeffersongoncalves/filament-documentation@3.1.0
 - pkg:composer/jeffersongoncalves/filament-documentation@v1.0.0
 - pkg:composer/jeffersongoncalves/filament-documentation@v1.0.1
 - pkg:composer/jeffersongoncalves/filament-documentation@v1.0.2
