@@ -122,3 +122,5 @@
 - pkg:composer/idetik/coretik@v2.2.0
 - pkg:composer/idetik/coretik@v2.3.0
 - pkg:composer/idetik/coretik@v2.4.0
+- pkg:composer/idetik/coretik@v2.5.0
+- pkg:composer/idetik/coretik@v2.5.1
