@@ -1,7 +1,11 @@
+- pkg:composer/hypejunction/hypewall@3.0.0
+- pkg:composer/hypejunction/hypewall@4.0.0
+- pkg:composer/hypejunction/hypewall@5.0.0
 - pkg:composer/hypejunction/hypewall@6.0.0
 - pkg:composer/hypejunction/hypewall@6.0.1
 - pkg:composer/hypejunction/hypewall@6.0.2
 - pkg:composer/hypejunction/hypewall@6.0.3
+- pkg:composer/hypejunction/hypewall@6.0.4
 - pkg:composer/hypejunction/hypewall@6.1.0
 - pkg:composer/hypejunction/hypewall@6.1.1
 - pkg:composer/hypejunction/hypewall@6.2.0
@@ -9,3 +13,8 @@
 - pkg:composer/hypejunction/hypewall@6.2.2
 - pkg:composer/hypejunction/hypewall@6.2.3
 - pkg:composer/hypejunction/hypewall@6.2.4
+- pkg:composer/hypejunction/hypewall@7.0.0
+- pkg:composer/hypejunction/hypewall@7.0.1
+- pkg:composer/hypejunction/hypewall@7.0.2
+- pkg:composer/hypejunction/hypewall@7.0.3
+- pkg:composer/hypejunction/hypewall@7.0.4
