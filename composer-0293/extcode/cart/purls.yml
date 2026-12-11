@@ -66,6 +66,7 @@
 - pkg:composer/extcode/cart@v12.0.0
 - pkg:composer/extcode/cart@v12.1.0
 - pkg:composer/extcode/cart@v12.1.1
+- pkg:composer/extcode/cart@v12.10.0
 - pkg:composer/extcode/cart@v12.2.0
 - pkg:composer/extcode/cart@v12.3.0
 - pkg:composer/extcode/cart@v12.4.0
