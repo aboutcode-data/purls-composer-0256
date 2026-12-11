@@ -332,6 +332,7 @@
 - pkg:composer/illuminate/testing@v12.74.0
 - pkg:composer/illuminate/testing@v12.75.0
 - pkg:composer/illuminate/testing@v12.76.0
+- pkg:composer/illuminate/testing@v12.77.0
 - pkg:composer/illuminate/testing@v12.8.0
 - pkg:composer/illuminate/testing@v12.8.1
 - pkg:composer/illuminate/testing@v12.9.0
