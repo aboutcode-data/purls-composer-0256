@@ -105,3 +105,4 @@
 - pkg:composer/finller/laravel-invoices@v6.1.2
 - pkg:composer/finller/laravel-invoices@v6.2.0
 - pkg:composer/finller/laravel-invoices@v6.3.0
+- pkg:composer/finller/laravel-invoices@v6.4.0
