@@ -2,3 +2,4 @@
 - pkg:composer/informaticauco/simplesamlphp-module-authchain@0.1.1
 - pkg:composer/informaticauco/simplesamlphp-module-authchain@1.0.0
 - pkg:composer/informaticauco/simplesamlphp-module-authchain@2.0.0
+- pkg:composer/informaticauco/simplesamlphp-module-authchain@2.1.0
