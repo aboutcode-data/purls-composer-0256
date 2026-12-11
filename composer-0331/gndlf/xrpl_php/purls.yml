@@ -30,6 +30,7 @@
 - pkg:composer/gndlf/xrpl_php@4.0.0
 - pkg:composer/gndlf/xrpl_php@4.1.0
 - pkg:composer/gndlf/xrpl_php@4.2.0
+- pkg:composer/gndlf/xrpl_php@4.3.0
 - pkg:composer/gndlf/xrpl_php@v0.4.0-alpha
 - pkg:composer/gndlf/xrpl_php@v0.5.0-alpha
 - pkg:composer/gndlf/xrpl_php@v0.6.0-alpha
