@@ -25,6 +25,7 @@
 - pkg:composer/hyperf/swagger@v3.0.18
 - pkg:composer/hyperf/swagger@v3.0.27
 - pkg:composer/hyperf/swagger@v3.0.37
+- pkg:composer/hyperf/swagger@v3.0.51
 - pkg:composer/hyperf/swagger@v3.0.6
 - pkg:composer/hyperf/swagger@v3.0.7
 - pkg:composer/hyperf/swagger@v3.0.8
@@ -47,8 +48,10 @@
 - pkg:composer/hyperf/swagger@v3.1.63
 - pkg:composer/hyperf/swagger@v3.1.66
 - pkg:composer/hyperf/swagger@v3.1.7
+- pkg:composer/hyperf/swagger@v3.1.74
 - pkg:composer/hyperf/swagger@v3.2.0
 - pkg:composer/hyperf/swagger@v3.2.0-alpha.1
 - pkg:composer/hyperf/swagger@v3.2.0-alpha.3
 - pkg:composer/hyperf/swagger@v3.2.0-beta.2
 - pkg:composer/hyperf/swagger@v3.2.2
+- pkg:composer/hyperf/swagger@v3.2.8
