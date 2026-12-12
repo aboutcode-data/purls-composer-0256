@@ -21,3 +21,5 @@
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.7
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.8
 - pkg:composer/hengebytes/webservice-core-async-bundle@v1.3.9
+- pkg:composer/hengebytes/webservice-core-async-bundle@v2.2.0
+- pkg:composer/hengebytes/webservice-core-async-bundle@v2.2.1
