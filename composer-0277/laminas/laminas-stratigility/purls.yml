@@ -52,8 +52,10 @@
 - pkg:composer/laminas/laminas-stratigility@3.11.0
 - pkg:composer/laminas/laminas-stratigility@3.12.0
 - pkg:composer/laminas/laminas-stratigility@3.13.0
+- pkg:composer/laminas/laminas-stratigility@3.13.1
 - pkg:composer/laminas/laminas-stratigility@3.14.0
 - pkg:composer/laminas/laminas-stratigility@3.14.1
+- pkg:composer/laminas/laminas-stratigility@3.14.2
 - pkg:composer/laminas/laminas-stratigility@3.2.0
 - pkg:composer/laminas/laminas-stratigility@3.2.0p1
 - pkg:composer/laminas/laminas-stratigility@3.2.0p2
@@ -69,8 +71,13 @@
 - pkg:composer/laminas/laminas-stratigility@4.0.0
 - pkg:composer/laminas/laminas-stratigility@4.0.1
 - pkg:composer/laminas/laminas-stratigility@4.0.2
+- pkg:composer/laminas/laminas-stratigility@4.0.3
 - pkg:composer/laminas/laminas-stratigility@4.1.0
+- pkg:composer/laminas/laminas-stratigility@4.1.1
 - pkg:composer/laminas/laminas-stratigility@4.2.0
+- pkg:composer/laminas/laminas-stratigility@4.2.1
 - pkg:composer/laminas/laminas-stratigility@4.3.0
 - pkg:composer/laminas/laminas-stratigility@4.3.1
+- pkg:composer/laminas/laminas-stratigility@4.3.2
 - pkg:composer/laminas/laminas-stratigility@4.4.0
+- pkg:composer/laminas/laminas-stratigility@4.4.1
