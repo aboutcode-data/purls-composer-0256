@@ -24,6 +24,7 @@
 - pkg:composer/litermi-packages/error-notification@1.0.31
 - pkg:composer/litermi-packages/error-notification@1.0.32
 - pkg:composer/litermi-packages/error-notification@1.0.33
+- pkg:composer/litermi-packages/error-notification@1.0.34
 - pkg:composer/litermi-packages/error-notification@1.0.4
 - pkg:composer/litermi-packages/error-notification@1.0.5
 - pkg:composer/litermi-packages/error-notification@1.0.6
