@@ -14,3 +14,5 @@
 - pkg:composer/kirimemail/smtp-sdk@1.5.6
 - pkg:composer/kirimemail/smtp-sdk@1.5.7
 - pkg:composer/kirimemail/smtp-sdk@1.6.1
+- pkg:composer/kirimemail/smtp-sdk@1.7.0
+- pkg:composer/kirimemail/smtp-sdk@1.7.1
