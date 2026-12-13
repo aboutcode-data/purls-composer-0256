@@ -43,6 +43,7 @@
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.22.2
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.23.0
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.23.1
+- pkg:composer/lindemannrock/craft-formie-rating-field@3.24.0
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.3.0
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.4.0
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.5.0
@@ -55,3 +56,5 @@
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.7.1
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.8.0
 - pkg:composer/lindemannrock/craft-formie-rating-field@3.9.0
+- pkg:composer/lindemannrock/craft-formie-rating-field@4.0.0
+- pkg:composer/lindemannrock/craft-formie-rating-field@4.0.1

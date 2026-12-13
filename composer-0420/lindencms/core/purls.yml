@@ -6,3 +6,5 @@
 - pkg:composer/lindencms/core@v0.5.1
 - pkg:composer/lindencms/core@v0.5.2
 - pkg:composer/lindencms/core@v0.5.3
+- pkg:composer/lindencms/core@v0.5.5
+- pkg:composer/lindencms/core@v0.5.6
