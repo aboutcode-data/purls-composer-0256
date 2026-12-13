@@ -1,3 +1,4 @@
+- pkg:composer/lachlanhickey/laravel-strava@13.0
 - pkg:composer/lachlanhickey/laravel-strava@v1.0.0
 - pkg:composer/lachlanhickey/laravel-strava@v1.0.1
 - pkg:composer/lachlanhickey/laravel-strava@v1.0.10
