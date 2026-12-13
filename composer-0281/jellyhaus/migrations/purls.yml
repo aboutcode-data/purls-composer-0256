@@ -6,3 +6,6 @@
 - pkg:composer/jellyhaus/migrations@2026.10.6
 - pkg:composer/jellyhaus/migrations@2026.10.7
 - pkg:composer/jellyhaus/migrations@2026.11.1
+- pkg:composer/jellyhaus/migrations@2026.11.2
+- pkg:composer/jellyhaus/migrations@2026.11.3
+- pkg:composer/jellyhaus/migrations@2026.11.4
