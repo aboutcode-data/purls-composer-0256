@@ -95,3 +95,5 @@
 - pkg:composer/kukux/digital-signature@v3.2.0
 - pkg:composer/kukux/digital-signature@v3.2.1
 - pkg:composer/kukux/digital-signature@v3.2.2
+- pkg:composer/kukux/digital-signature@v3.3.0
+- pkg:composer/kukux/digital-signature@v3.3.1
