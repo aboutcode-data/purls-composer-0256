@@ -16,3 +16,9 @@
 - pkg:composer/liberusoftware/boilerplate-laravel@v6.0.0
 - pkg:composer/liberusoftware/boilerplate-laravel@v6.1.0
 - pkg:composer/liberusoftware/boilerplate-laravel@v7.0.0
+- pkg:composer/liberusoftware/boilerplate-laravel@v7.1.0
+- pkg:composer/liberusoftware/boilerplate-laravel@v7.1.1
+- pkg:composer/liberusoftware/boilerplate-laravel@v8.0.0
+- pkg:composer/liberusoftware/boilerplate-laravel@v8.1.0
+- pkg:composer/liberusoftware/boilerplate-laravel@v8.1.1
+- pkg:composer/liberusoftware/boilerplate-laravel@v8.2.0
