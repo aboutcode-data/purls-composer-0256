@@ -76,3 +76,7 @@
 - pkg:composer/johannschopplich/kirby-headless@8.0.0
 - pkg:composer/johannschopplich/kirby-headless@8.1.0
 - pkg:composer/johannschopplich/kirby-headless@8.2.0
+- pkg:composer/johannschopplich/kirby-headless@8.3.0
+- pkg:composer/johannschopplich/kirby-headless@8.3.1
+- pkg:composer/johannschopplich/kirby-headless@8.4.0
+- pkg:composer/johannschopplich/kirby-headless@8.5.0

@@ -78,6 +78,8 @@
 - pkg:composer/johannschopplich/kirby-content-translator@3.16.0
 - pkg:composer/johannschopplich/kirby-content-translator@3.17.0
 - pkg:composer/johannschopplich/kirby-content-translator@3.18.0
+- pkg:composer/johannschopplich/kirby-content-translator@3.18.1
+- pkg:composer/johannschopplich/kirby-content-translator@3.19.0
 - pkg:composer/johannschopplich/kirby-content-translator@3.2.0
 - pkg:composer/johannschopplich/kirby-content-translator@3.2.1
 - pkg:composer/johannschopplich/kirby-content-translator@3.2.2
@@ -113,3 +115,8 @@
 - pkg:composer/johannschopplich/kirby-content-translator@3.9.4
 - pkg:composer/johannschopplich/kirby-content-translator@3.9.5
 - pkg:composer/johannschopplich/kirby-content-translator@3.9.6
+- pkg:composer/johannschopplich/kirby-content-translator@4.0.0
+- pkg:composer/johannschopplich/kirby-content-translator@4.1.0
+- pkg:composer/johannschopplich/kirby-content-translator@4.2.0
+- pkg:composer/johannschopplich/kirby-content-translator@4.3.0
+- pkg:composer/johannschopplich/kirby-content-translator@4.3.1
