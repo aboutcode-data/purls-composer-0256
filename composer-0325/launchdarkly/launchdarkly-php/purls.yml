@@ -67,6 +67,9 @@
 - pkg:composer/launchdarkly/launchdarkly-php@6.12.1
 - pkg:composer/launchdarkly/launchdarkly-php@6.13.0
 - pkg:composer/launchdarkly/launchdarkly-php@6.13.1
+- pkg:composer/launchdarkly/launchdarkly-php@6.13.2
+- pkg:composer/launchdarkly/launchdarkly-php@6.13.3
+- pkg:composer/launchdarkly/launchdarkly-php@6.13.4
 - pkg:composer/launchdarkly/launchdarkly-php@6.2.0
 - pkg:composer/launchdarkly/launchdarkly-php@6.3.0
 - pkg:composer/launchdarkly/launchdarkly-php@6.4.0
