@@ -108,6 +108,7 @@
 - pkg:composer/laravel/vapor-core@v2.47.0
 - pkg:composer/laravel/vapor-core@v2.47.1
 - pkg:composer/laravel/vapor-core@v2.48.0
+- pkg:composer/laravel/vapor-core@v2.48.1
 - pkg:composer/laravel/vapor-core@v2.5.0
 - pkg:composer/laravel/vapor-core@v2.5.1
 - pkg:composer/laravel/vapor-core@v2.5.2
