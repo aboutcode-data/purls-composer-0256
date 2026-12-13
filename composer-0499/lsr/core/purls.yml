@@ -137,4 +137,6 @@
 - pkg:composer/lsr/core@0.5.1
 - pkg:composer/lsr/core@0.6.0
 - pkg:composer/lsr/core@0.7.0
+- pkg:composer/lsr/core@0.7.1
+- pkg:composer/lsr/core@0.7.2
 - pkg:composer/lsr/core@v0.1.0
