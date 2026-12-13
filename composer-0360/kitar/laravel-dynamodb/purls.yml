@@ -14,3 +14,4 @@
 - pkg:composer/kitar/laravel-dynamodb@v1.2.0
 - pkg:composer/kitar/laravel-dynamodb@v1.3.0
 - pkg:composer/kitar/laravel-dynamodb@v1.4.0
+- pkg:composer/kitar/laravel-dynamodb@v2.0.0
