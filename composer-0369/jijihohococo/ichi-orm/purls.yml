@@ -37,3 +37,6 @@
 - pkg:composer/jijihohococo/ichi-orm@3.4.1
 - pkg:composer/jijihohococo/ichi-orm@3.5
 - pkg:composer/jijihohococo/ichi-orm@3.5.1
+- pkg:composer/jijihohococo/ichi-orm@3.5.2
+- pkg:composer/jijihohococo/ichi-orm@3.5.2.1
+- pkg:composer/jijihohococo/ichi-orm@3.5.3
