@@ -94,6 +94,7 @@
 - pkg:composer/kakifrucht/flarum-de@1.25.38
 - pkg:composer/kakifrucht/flarum-de@1.25.39
 - pkg:composer/kakifrucht/flarum-de@1.25.4
+- pkg:composer/kakifrucht/flarum-de@1.25.40
 - pkg:composer/kakifrucht/flarum-de@1.25.5
 - pkg:composer/kakifrucht/flarum-de@1.25.6
 - pkg:composer/kakifrucht/flarum-de@1.25.7
@@ -149,6 +150,11 @@
 - pkg:composer/kakifrucht/flarum-de@2.0.32
 - pkg:composer/kakifrucht/flarum-de@2.0.33
 - pkg:composer/kakifrucht/flarum-de@2.0.34
+- pkg:composer/kakifrucht/flarum-de@2.0.35
+- pkg:composer/kakifrucht/flarum-de@2.0.36
+- pkg:composer/kakifrucht/flarum-de@2.0.37
+- pkg:composer/kakifrucht/flarum-de@2.0.38
+- pkg:composer/kakifrucht/flarum-de@2.0.39
 - pkg:composer/kakifrucht/flarum-de@2.0.4
 - pkg:composer/kakifrucht/flarum-de@2.0.5
 - pkg:composer/kakifrucht/flarum-de@2.0.6
