@@ -5,3 +5,4 @@
 - pkg:composer/livechat/module-magento-livechat@2.4.12
 - pkg:composer/livechat/module-magento-livechat@2.4.8
 - pkg:composer/livechat/module-magento-livechat@2.4.9
+- pkg:composer/livechat/module-magento-livechat@2.5.0
