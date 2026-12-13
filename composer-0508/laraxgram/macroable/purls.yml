@@ -1,5 +1,7 @@
 - pkg:composer/laraxgram/macroable@v3.0.0
 - pkg:composer/laraxgram/macroable@v4.0.0
+- pkg:composer/laraxgram/macroable@v4.10.0
+- pkg:composer/laraxgram/macroable@v4.11.0
 - pkg:composer/laraxgram/macroable@v4.5.0
 - pkg:composer/laraxgram/macroable@v4.6.0
 - pkg:composer/laraxgram/macroable@v4.6.1
