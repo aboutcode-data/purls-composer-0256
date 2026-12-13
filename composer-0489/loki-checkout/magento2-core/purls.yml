@@ -160,3 +160,6 @@
 - pkg:composer/loki-checkout/magento2-core@2.8.0
 - pkg:composer/loki-checkout/magento2-core@2.8.1
 - pkg:composer/loki-checkout/magento2-core@2.8.2
+- pkg:composer/loki-checkout/magento2-core@2.8.3
+- pkg:composer/loki-checkout/magento2-core@2.9.0
+- pkg:composer/loki-checkout/magento2-core@2.9.1
