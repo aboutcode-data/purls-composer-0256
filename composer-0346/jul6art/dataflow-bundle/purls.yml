@@ -20,7 +20,14 @@
 - pkg:composer/jul6art/dataflow-bundle@v1.16.3
 - pkg:composer/jul6art/dataflow-bundle@v1.16.4
 - pkg:composer/jul6art/dataflow-bundle@v1.17.0
+- pkg:composer/jul6art/dataflow-bundle@v1.18.0
+- pkg:composer/jul6art/dataflow-bundle@v1.19.0
 - pkg:composer/jul6art/dataflow-bundle@v1.2.0
+- pkg:composer/jul6art/dataflow-bundle@v1.20.0
+- pkg:composer/jul6art/dataflow-bundle@v1.21.0
+- pkg:composer/jul6art/dataflow-bundle@v1.22.0
+- pkg:composer/jul6art/dataflow-bundle@v1.22.1
+- pkg:composer/jul6art/dataflow-bundle@v1.22.2
 - pkg:composer/jul6art/dataflow-bundle@v1.3.0
 - pkg:composer/jul6art/dataflow-bundle@v1.3.1
 - pkg:composer/jul6art/dataflow-bundle@v1.3.2
