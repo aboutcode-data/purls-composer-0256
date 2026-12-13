@@ -202,7 +202,9 @@
 - pkg:composer/laminas/laminas-filter@2.40.0
 - pkg:composer/laminas/laminas-filter@2.41.0
 - pkg:composer/laminas/laminas-filter@2.42.0
+- pkg:composer/laminas/laminas-filter@2.42.1
 - pkg:composer/laminas/laminas-filter@2.43.0
+- pkg:composer/laminas/laminas-filter@2.43.1
 - pkg:composer/laminas/laminas-filter@2.5.0
 - pkg:composer/laminas/laminas-filter@2.5.0p1
 - pkg:composer/laminas/laminas-filter@2.5.0p2
@@ -243,5 +245,8 @@
 - pkg:composer/laminas/laminas-filter@3.2.0
 - pkg:composer/laminas/laminas-filter@3.2.1
 - pkg:composer/laminas/laminas-filter@3.3.0
+- pkg:composer/laminas/laminas-filter@3.3.1
 - pkg:composer/laminas/laminas-filter@3.4.0
+- pkg:composer/laminas/laminas-filter@3.4.1
 - pkg:composer/laminas/laminas-filter@3.5.0
+- pkg:composer/laminas/laminas-filter@3.5.1

@@ -52,8 +52,16 @@
 - pkg:composer/laminas/laminas-http@2.2.9
 - pkg:composer/laminas/laminas-http@2.20.0
 - pkg:composer/laminas/laminas-http@2.21.0
+- pkg:composer/laminas/laminas-http@2.21.1
+- pkg:composer/laminas/laminas-http@2.21.2
+- pkg:composer/laminas/laminas-http@2.21.3
 - pkg:composer/laminas/laminas-http@2.22.0
+- pkg:composer/laminas/laminas-http@2.22.1
+- pkg:composer/laminas/laminas-http@2.22.2
+- pkg:composer/laminas/laminas-http@2.22.3
 - pkg:composer/laminas/laminas-http@2.23.0
+- pkg:composer/laminas/laminas-http@2.23.1
+- pkg:composer/laminas/laminas-http@2.23.2
 - pkg:composer/laminas/laminas-http@2.3.0
 - pkg:composer/laminas/laminas-http@2.3.1
 - pkg:composer/laminas/laminas-http@2.3.2
