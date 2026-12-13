@@ -4,3 +4,8 @@
 - pkg:composer/jocoonopa/multi-tenant@5.12.4
 - pkg:composer/jocoonopa/multi-tenant@5.12.5
 - pkg:composer/jocoonopa/multi-tenant@5.12.6
+- pkg:composer/jocoonopa/multi-tenant@5.12.7
+- pkg:composer/jocoonopa/multi-tenant@5.13.0
+- pkg:composer/jocoonopa/multi-tenant@5.13.1
+- pkg:composer/jocoonopa/multi-tenant@5.14.0
+- pkg:composer/jocoonopa/multi-tenant@5.15.0
