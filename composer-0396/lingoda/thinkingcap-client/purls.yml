@@ -11,3 +11,6 @@
 - pkg:composer/lingoda/thinkingcap-client@4.2
 - pkg:composer/lingoda/thinkingcap-client@4.3.0
 - pkg:composer/lingoda/thinkingcap-client@4.4.0
+- pkg:composer/lingoda/thinkingcap-client@5.0.0
+- pkg:composer/lingoda/thinkingcap-client@5.0.1
+- pkg:composer/lingoda/thinkingcap-client@5.1.0
