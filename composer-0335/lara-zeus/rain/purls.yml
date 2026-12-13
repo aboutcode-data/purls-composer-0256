@@ -22,6 +22,8 @@
 - pkg:composer/lara-zeus/rain@4.0.4
 - pkg:composer/lara-zeus/rain@5.0.0
 - pkg:composer/lara-zeus/rain@5.0.1
+- pkg:composer/lara-zeus/rain@5.1.0
+- pkg:composer/lara-zeus/rain@5.1.1
 - pkg:composer/lara-zeus/rain@v2.0.0
 - pkg:composer/lara-zeus/rain@v2.0.0-beta1
 - pkg:composer/lara-zeus/rain@v2.0.0-beta2
