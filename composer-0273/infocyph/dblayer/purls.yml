@@ -24,3 +24,5 @@
 - pkg:composer/infocyph/dblayer@6.2
 - pkg:composer/infocyph/dblayer@6.3
 - pkg:composer/infocyph/dblayer@6.4
+- pkg:composer/infocyph/dblayer@6.41
+- pkg:composer/infocyph/dblayer@6.41.1
