@@ -13,3 +13,4 @@
 - pkg:composer/jorisnoo/statamic-bunny-stream@2.4.1
 - pkg:composer/jorisnoo/statamic-bunny-stream@2.5.0
 - pkg:composer/jorisnoo/statamic-bunny-stream@2.6.0
+- pkg:composer/jorisnoo/statamic-bunny-stream@2.6.1
