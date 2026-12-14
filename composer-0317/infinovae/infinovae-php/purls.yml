@@ -1,1 +1,4 @@
 - pkg:composer/infinovae/infinovae-php@v0.50.0
+- pkg:composer/infinovae/infinovae-php@v0.51.0
+- pkg:composer/infinovae/infinovae-php@v0.52.0
+- pkg:composer/infinovae/infinovae-php@v0.52.1
