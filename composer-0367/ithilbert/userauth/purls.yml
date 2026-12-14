@@ -35,3 +35,7 @@
 - pkg:composer/ithilbert/userauth@4.7.5
 - pkg:composer/ithilbert/userauth@4.8.0
 - pkg:composer/ithilbert/userauth@4.8.1
+- pkg:composer/ithilbert/userauth@4.9.0
+- pkg:composer/ithilbert/userauth@4.9.1
+- pkg:composer/ithilbert/userauth@4.9.2
+- pkg:composer/ithilbert/userauth@4.9.3
