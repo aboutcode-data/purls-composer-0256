@@ -21,3 +21,4 @@
 - pkg:composer/intervention/image-laravel@4.0.1
 - pkg:composer/intervention/image-laravel@4.1.0
 - pkg:composer/intervention/image-laravel@4.1.1
+- pkg:composer/intervention/image-laravel@4.1.2
