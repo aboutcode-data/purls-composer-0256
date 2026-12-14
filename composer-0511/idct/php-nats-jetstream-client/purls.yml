@@ -95,6 +95,9 @@
 - pkg:composer/idct/php-nats-jetstream-client@v2.46.0
 - pkg:composer/idct/php-nats-jetstream-client@v2.47.0
 - pkg:composer/idct/php-nats-jetstream-client@v2.47.1
+- pkg:composer/idct/php-nats-jetstream-client@v2.47.2
+- pkg:composer/idct/php-nats-jetstream-client@v2.48.0
+- pkg:composer/idct/php-nats-jetstream-client@v2.48.1
 - pkg:composer/idct/php-nats-jetstream-client@v2.5.0
 - pkg:composer/idct/php-nats-jetstream-client@v2.5.1
 - pkg:composer/idct/php-nats-jetstream-client@v2.5.2
