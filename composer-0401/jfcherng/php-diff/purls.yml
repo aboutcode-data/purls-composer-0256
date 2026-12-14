@@ -149,3 +149,6 @@
 - pkg:composer/jfcherng/php-diff@7.0.0-alpha.1
 - pkg:composer/jfcherng/php-diff@7.0.0-alpha.2
 - pkg:composer/jfcherng/php-diff@7.0.1
+- pkg:composer/jfcherng/php-diff@7.0.2
+- pkg:composer/jfcherng/php-diff@7.0.3
+- pkg:composer/jfcherng/php-diff@7.0.4
