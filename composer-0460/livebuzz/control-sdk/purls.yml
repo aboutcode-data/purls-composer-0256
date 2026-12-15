@@ -567,3 +567,4 @@
 - pkg:composer/livebuzz/control-sdk@v7.2.0
 - pkg:composer/livebuzz/control-sdk@v7.2.1
 - pkg:composer/livebuzz/control-sdk@v7.3.0
+- pkg:composer/livebuzz/control-sdk@v7.4.0
