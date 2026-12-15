@@ -49,3 +49,6 @@
 - pkg:composer/lucinda/security@v5.0.3
 - pkg:composer/lucinda/security@v5.0.4
 - pkg:composer/lucinda/security@v5.0.5
+- pkg:composer/lucinda/security@v5.0.6
+- pkg:composer/lucinda/security@v5.0.7
+- pkg:composer/lucinda/security@v5.0.8

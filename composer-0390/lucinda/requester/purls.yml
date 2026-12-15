@@ -27,3 +27,6 @@
 - pkg:composer/lucinda/requester@v2.0.8
 - pkg:composer/lucinda/requester@v2.0.9
 - pkg:composer/lucinda/requester@v3.0.1
+- pkg:composer/lucinda/requester@v3.0.2
+- pkg:composer/lucinda/requester@v3.0.3
+- pkg:composer/lucinda/requester@v3.0.4
