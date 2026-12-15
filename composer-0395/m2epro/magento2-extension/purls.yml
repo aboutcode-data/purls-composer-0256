@@ -10,6 +10,9 @@
 - pkg:composer/m2epro/magento2-extension@1.101.1
 - pkg:composer/m2epro/magento2-extension@1.101.2
 - pkg:composer/m2epro/magento2-extension@1.101.3
+- pkg:composer/m2epro/magento2-extension@1.102.0
+- pkg:composer/m2epro/magento2-extension@1.102.1
+- pkg:composer/m2epro/magento2-extension@1.103.0
 - pkg:composer/m2epro/magento2-extension@1.12.1
 - pkg:composer/m2epro/magento2-extension@1.12.2
 - pkg:composer/m2epro/magento2-extension@1.12.3
