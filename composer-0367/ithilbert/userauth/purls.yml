@@ -39,3 +39,4 @@
 - pkg:composer/ithilbert/userauth@4.9.1
 - pkg:composer/ithilbert/userauth@4.9.2
 - pkg:composer/ithilbert/userauth@4.9.3
+- pkg:composer/ithilbert/userauth@5.0.0
