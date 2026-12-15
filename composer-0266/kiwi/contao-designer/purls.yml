@@ -38,6 +38,7 @@
 - pkg:composer/kiwi/contao-designer@1.5.0
 - pkg:composer/kiwi/contao-designer@1.5.1
 - pkg:composer/kiwi/contao-designer@1.5.2
+- pkg:composer/kiwi/contao-designer@1.5.3
 - pkg:composer/kiwi/contao-designer@2.0.0
 - pkg:composer/kiwi/contao-designer@2.0.1
 - pkg:composer/kiwi/contao-designer@2.1.0
@@ -47,3 +48,4 @@
 - pkg:composer/kiwi/contao-designer@2.4.0
 - pkg:composer/kiwi/contao-designer@2.4.1
 - pkg:composer/kiwi/contao-designer@2.4.2
+- pkg:composer/kiwi/contao-designer@2.4.3
