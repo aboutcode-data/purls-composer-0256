@@ -143,3 +143,4 @@
 - pkg:composer/localzet/core@v7.3.0
 - pkg:composer/localzet/core@v7.4.0
 - pkg:composer/localzet/core@v7.5.0
+- pkg:composer/localzet/core@v7.6.0
