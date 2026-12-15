@@ -37,3 +37,4 @@
 - pkg:composer/hirasso/wp-sync-deploy@5.0.0
 - pkg:composer/hirasso/wp-sync-deploy@5.0.0-rc.1
 - pkg:composer/hirasso/wp-sync-deploy@5.1.0
+- pkg:composer/hirasso/wp-sync-deploy@5.2.0
