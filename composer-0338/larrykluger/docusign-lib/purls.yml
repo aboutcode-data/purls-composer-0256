@@ -3,6 +3,7 @@
 - pkg:composer/larrykluger/docusign-lib@3.0.0
 - pkg:composer/larrykluger/docusign-lib@3.0.1
 - pkg:composer/larrykluger/docusign-lib@4.0.0
+- pkg:composer/larrykluger/docusign-lib@v10.0.0
 - pkg:composer/larrykluger/docusign-lib@v4.1.0
 - pkg:composer/larrykluger/docusign-lib@v4.1.0-rc
 - pkg:composer/larrykluger/docusign-lib@v4.10.0
@@ -87,3 +88,4 @@
 - pkg:composer/larrykluger/docusign-lib@v8.7.0
 - pkg:composer/larrykluger/docusign-lib@v8.8.0
 - pkg:composer/larrykluger/docusign-lib@v8.8.1
+- pkg:composer/larrykluger/docusign-lib@v9.0.0
