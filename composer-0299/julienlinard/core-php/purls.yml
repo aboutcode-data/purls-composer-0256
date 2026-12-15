@@ -1,3 +1,4 @@
 - pkg:composer/julienlinard/core-php@1.4.4
 - pkg:composer/julienlinard/core-php@1.4.5
 - pkg:composer/julienlinard/core-php@1.4.6
+- pkg:composer/julienlinard/core-php@v2.0.0

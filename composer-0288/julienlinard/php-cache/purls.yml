@@ -1,1 +1,2 @@
 - pkg:composer/julienlinard/php-cache@1.0.2
+- pkg:composer/julienlinard/php-cache@v2.0.1
