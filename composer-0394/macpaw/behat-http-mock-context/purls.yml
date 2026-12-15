@@ -6,3 +6,4 @@
 - pkg:composer/macpaw/behat-http-mock-context@v3.0.2
 - pkg:composer/macpaw/behat-http-mock-context@v3.0.3
 - pkg:composer/macpaw/behat-http-mock-context@v3.0.4
+- pkg:composer/macpaw/behat-http-mock-context@v3.0.5
