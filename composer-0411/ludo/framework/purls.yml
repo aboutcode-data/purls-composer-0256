@@ -46,8 +46,10 @@
 - pkg:composer/ludo/framework@2.0.42
 - pkg:composer/ludo/framework@2.0.43
 - pkg:composer/ludo/framework@2.0.44
+- pkg:composer/ludo/framework@2.0.45
 - pkg:composer/ludo/framework@2.0.5
 - pkg:composer/ludo/framework@2.0.6
 - pkg:composer/ludo/framework@2.0.7
 - pkg:composer/ludo/framework@2.0.8
 - pkg:composer/ludo/framework@2.0.9
+- pkg:composer/ludo/framework@3.0.1
