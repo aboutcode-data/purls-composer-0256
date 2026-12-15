@@ -1,4 +1,5 @@
 - pkg:composer/libarea/blog@0.6.5
+- pkg:composer/libarea/blog@0.7.0
 - pkg:composer/libarea/blog@v0.1
 - pkg:composer/libarea/blog@v0.2
 - pkg:composer/libarea/blog@v0.3
@@ -12,3 +13,9 @@
 - pkg:composer/libarea/blog@v0.6.6
 - pkg:composer/libarea/blog@v0.6.7
 - pkg:composer/libarea/blog@v0.6.8
+- pkg:composer/libarea/blog@v0.6.9
+- pkg:composer/libarea/blog@v0.7.1
+- pkg:composer/libarea/blog@v0.7.2
+- pkg:composer/libarea/blog@v0.7.3
+- pkg:composer/libarea/blog@v0.7.4
+- pkg:composer/libarea/blog@v0.7.5
