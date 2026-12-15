@@ -8,6 +8,7 @@
 - pkg:composer/kinetis/aws-sigv4@v1.3.12
 - pkg:composer/kinetis/aws-sigv4@v1.3.13
 - pkg:composer/kinetis/aws-sigv4@v1.3.14
+- pkg:composer/kinetis/aws-sigv4@v1.3.15
 - pkg:composer/kinetis/aws-sigv4@v1.3.2
 - pkg:composer/kinetis/aws-sigv4@v1.3.3
 - pkg:composer/kinetis/aws-sigv4@v1.3.4
@@ -16,3 +17,4 @@
 - pkg:composer/kinetis/aws-sigv4@v1.3.7
 - pkg:composer/kinetis/aws-sigv4@v1.3.8
 - pkg:composer/kinetis/aws-sigv4@v1.3.9
+- pkg:composer/kinetis/aws-sigv4@v1.4.0
