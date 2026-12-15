@@ -82,12 +82,14 @@
 - pkg:composer/laravel/pint@v1.30.4
 - pkg:composer/laravel/pint@v1.30.5
 - pkg:composer/laravel/pint@v1.30.6
+- pkg:composer/laravel/pint@v1.30.7
 - pkg:composer/laravel/pint@v1.31.0
 - pkg:composer/laravel/pint@v1.31.1
 - pkg:composer/laravel/pint@v1.32.0
 - pkg:composer/laravel/pint@v1.32.1
 - pkg:composer/laravel/pint@v1.32.2
 - pkg:composer/laravel/pint@v1.32.3
+- pkg:composer/laravel/pint@v1.32.4
 - pkg:composer/laravel/pint@v1.4.0
 - pkg:composer/laravel/pint@v1.4.1
 - pkg:composer/laravel/pint@v1.5.0

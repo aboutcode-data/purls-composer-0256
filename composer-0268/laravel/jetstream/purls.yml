@@ -182,3 +182,4 @@
 - pkg:composer/laravel/jetstream@v5.5.1
 - pkg:composer/laravel/jetstream@v5.5.2
 - pkg:composer/laravel/jetstream@v5.5.3
+- pkg:composer/laravel/jetstream@v5.6.0
