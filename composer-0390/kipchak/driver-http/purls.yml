@@ -35,6 +35,7 @@
 - pkg:composer/kipchak/driver-http@2.21
 - pkg:composer/kipchak/driver-http@2.22
 - pkg:composer/kipchak/driver-http@2.23
+- pkg:composer/kipchak/driver-http@2.24
 - pkg:composer/kipchak/driver-http@2.3
 - pkg:composer/kipchak/driver-http@2.4
 - pkg:composer/kipchak/driver-http@2.5
