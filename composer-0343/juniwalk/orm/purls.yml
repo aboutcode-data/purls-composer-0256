@@ -124,3 +124,4 @@
 - pkg:composer/juniwalk/orm@v3.5.0
 - pkg:composer/juniwalk/orm@v3.5.1
 - pkg:composer/juniwalk/orm@v3.5.2
+- pkg:composer/juniwalk/orm@v3.6.0
