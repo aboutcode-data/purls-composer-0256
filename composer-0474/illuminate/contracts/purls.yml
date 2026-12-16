@@ -391,6 +391,7 @@
 - pkg:composer/illuminate/contracts@v13.45.0
 - pkg:composer/illuminate/contracts@v13.46.0
 - pkg:composer/illuminate/contracts@v13.47.0
+- pkg:composer/illuminate/contracts@v13.48.0
 - pkg:composer/illuminate/contracts@v13.5.0
 - pkg:composer/illuminate/contracts@v13.6.0
 - pkg:composer/illuminate/contracts@v13.7.0
