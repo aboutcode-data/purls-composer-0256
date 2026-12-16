@@ -185,3 +185,6 @@
 - pkg:composer/jund-fauz/eloquent-kompact@v3.7.0
 - pkg:composer/jund-fauz/eloquent-kompact@v3.8.0
 - pkg:composer/jund-fauz/eloquent-kompact@v3.9.0
+- pkg:composer/jund-fauz/eloquent-kompact@v4.0.0
+- pkg:composer/jund-fauz/eloquent-kompact@v4.1.0
+- pkg:composer/jund-fauz/eloquent-kompact@v4.2.0
