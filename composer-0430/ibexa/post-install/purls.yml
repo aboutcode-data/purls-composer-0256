@@ -132,3 +132,4 @@
 - pkg:composer/ibexa/post-install@v5.0.7
 - pkg:composer/ibexa/post-install@v5.0.8
 - pkg:composer/ibexa/post-install@v5.0.9
+- pkg:composer/ibexa/post-install@v6.0.0
