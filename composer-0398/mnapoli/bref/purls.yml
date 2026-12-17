@@ -300,3 +300,5 @@
 - pkg:composer/mnapoli/bref@3.0.7
 - pkg:composer/mnapoli/bref@3.0.8
 - pkg:composer/mnapoli/bref@3.0.9
+- pkg:composer/mnapoli/bref@4.0.0-alpha1
+- pkg:composer/mnapoli/bref@4.0.0-beta1
