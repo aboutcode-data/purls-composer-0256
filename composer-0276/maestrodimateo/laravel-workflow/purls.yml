@@ -32,3 +32,6 @@
 - pkg:composer/maestrodimateo/laravel-workflow@v2.8.0
 - pkg:composer/maestrodimateo/laravel-workflow@v2.9.0
 - pkg:composer/maestrodimateo/laravel-workflow@v3.0.0
+- pkg:composer/maestrodimateo/laravel-workflow@v3.0.1
+- pkg:composer/maestrodimateo/laravel-workflow@v3.0.2
+- pkg:composer/maestrodimateo/laravel-workflow@v3.0.3
