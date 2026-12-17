@@ -24,3 +24,4 @@
 - pkg:composer/jschaedl/iban-validation@v2.8.0
 - pkg:composer/jschaedl/iban-validation@v3.0.0
 - pkg:composer/jschaedl/iban-validation@v3.1.0
+- pkg:composer/jschaedl/iban-validation@v3.2.0
