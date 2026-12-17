@@ -9,3 +9,4 @@
 - pkg:composer/muckiware/restic@v1.5.0
 - pkg:composer/muckiware/restic@v1.6.0
 - pkg:composer/muckiware/restic@v1.6.1
+- pkg:composer/muckiware/restic@v1.7.0
