@@ -7,4 +7,6 @@
 - pkg:composer/manticorephp/compiler@v0.16.0
 - pkg:composer/manticorephp/compiler@v0.17.0
 - pkg:composer/manticorephp/compiler@v0.18.0
+- pkg:composer/manticorephp/compiler@v0.19.0
+- pkg:composer/manticorephp/compiler@v0.19.1
 - pkg:composer/manticorephp/compiler@v0.6.0
