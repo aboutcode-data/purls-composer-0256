@@ -271,6 +271,7 @@
 - pkg:composer/laravel-workflow/waterline@2.25.6
 - pkg:composer/laravel-workflow/waterline@2.25.7
 - pkg:composer/laravel-workflow/waterline@2.25.8
+- pkg:composer/laravel-workflow/waterline@2.25.9
 - pkg:composer/laravel-workflow/waterline@2.3.0
 - pkg:composer/laravel-workflow/waterline@2.3.1
 - pkg:composer/laravel-workflow/waterline@2.4.0
