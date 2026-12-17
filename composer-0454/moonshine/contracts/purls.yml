@@ -34,3 +34,4 @@
 - pkg:composer/moonshine/contracts@4.9.0
 - pkg:composer/moonshine/contracts@4.9.1
 - pkg:composer/moonshine/contracts@5.0.0
+- pkg:composer/moonshine/contracts@5.1.0
