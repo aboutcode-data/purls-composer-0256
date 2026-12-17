@@ -22,3 +22,5 @@
 - pkg:composer/liberusoftware/analytics-google@1.5.9
 - pkg:composer/liberusoftware/analytics-google@1.6.0
 - pkg:composer/liberusoftware/analytics-google@1.6.1
+- pkg:composer/liberusoftware/analytics-google@1.6.2
+- pkg:composer/liberusoftware/analytics-google@1.6.3
