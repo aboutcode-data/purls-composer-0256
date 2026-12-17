@@ -193,6 +193,7 @@
 - pkg:composer/laminas/laminas-view@2.42.0
 - pkg:composer/laminas/laminas-view@2.43.0
 - pkg:composer/laminas/laminas-view@2.44.0
+- pkg:composer/laminas/laminas-view@2.45.0
 - pkg:composer/laminas/laminas-view@2.5.0
 - pkg:composer/laminas/laminas-view@2.5.0p1
 - pkg:composer/laminas/laminas-view@2.5.0p2
