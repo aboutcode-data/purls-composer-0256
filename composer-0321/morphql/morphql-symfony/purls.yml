@@ -25,3 +25,5 @@
 - pkg:composer/morphql/morphql-symfony@v0.1.45
 - pkg:composer/morphql/morphql-symfony@v0.1.46
 - pkg:composer/morphql/morphql-symfony@v0.1.47
+- pkg:composer/morphql/morphql-symfony@v0.1.48
+- pkg:composer/morphql/morphql-symfony@v0.1.49
