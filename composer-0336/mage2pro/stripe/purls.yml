@@ -207,3 +207,4 @@
 - pkg:composer/mage2pro/stripe@2.7.7
 - pkg:composer/mage2pro/stripe@2.8.0
 - pkg:composer/mage2pro/stripe@2.8.1
+- pkg:composer/mage2pro/stripe@2.8.2
