@@ -14,3 +14,6 @@
 - pkg:composer/malsup/form@v4.3.0
 - pkg:composer/malsup/form@v4.4.0
 - pkg:composer/malsup/form@v4.5.0
+- pkg:composer/malsup/form@v4.6.0
+- pkg:composer/malsup/form@v4.6.1
+- pkg:composer/malsup/form@v5.0.0-beta.1
