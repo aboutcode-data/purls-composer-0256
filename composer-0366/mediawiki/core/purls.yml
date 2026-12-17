@@ -203,6 +203,8 @@
 - pkg:composer/mediawiki/core@1.43.10
 - pkg:composer/mediawiki/core@1.43.11
 - pkg:composer/mediawiki/core@1.43.12
+- pkg:composer/mediawiki/core@1.43.13
+- pkg:composer/mediawiki/core@1.43.14
 - pkg:composer/mediawiki/core@1.43.2
 - pkg:composer/mediawiki/core@1.43.3
 - pkg:composer/mediawiki/core@1.43.4
@@ -228,10 +230,16 @@
 - pkg:composer/mediawiki/core@1.45.5
 - pkg:composer/mediawiki/core@1.45.6
 - pkg:composer/mediawiki/core@1.45.7
+- pkg:composer/mediawiki/core@1.45.8
+- pkg:composer/mediawiki/core@1.45.9
 - pkg:composer/mediawiki/core@1.46.0
 - pkg:composer/mediawiki/core@1.46.0-rc.0
 - pkg:composer/mediawiki/core@1.46.1
 - pkg:composer/mediawiki/core@1.46.2
 - pkg:composer/mediawiki/core@1.46.3
+- pkg:composer/mediawiki/core@1.46.4
+- pkg:composer/mediawiki/core@1.46.5
+- pkg:composer/mediawiki/core@1.47.0
 - pkg:composer/mediawiki/core@1.47.0-rc.0
 - pkg:composer/mediawiki/core@1.47.0-rc.1
+- pkg:composer/mediawiki/core@1.47.1
