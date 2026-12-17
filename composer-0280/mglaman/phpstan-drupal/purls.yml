@@ -123,3 +123,4 @@
 - pkg:composer/mglaman/phpstan-drupal@2.2.3
 - pkg:composer/mglaman/phpstan-drupal@2.3.0
 - pkg:composer/mglaman/phpstan-drupal@2.4.0
+- pkg:composer/mglaman/phpstan-drupal@2.5.0
