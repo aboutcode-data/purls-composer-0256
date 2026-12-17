@@ -1,2 +1,6 @@
 - pkg:composer/marko/database-sqlite@0.13.0
 - pkg:composer/marko/database-sqlite@0.14.0
+- pkg:composer/marko/database-sqlite@0.15.0
+- pkg:composer/marko/database-sqlite@0.16.0
+- pkg:composer/marko/database-sqlite@0.16.1
+- pkg:composer/marko/database-sqlite@0.17.0
