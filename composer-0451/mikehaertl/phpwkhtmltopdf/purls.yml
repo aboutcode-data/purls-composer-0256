@@ -24,3 +24,4 @@
 - pkg:composer/mikehaertl/phpwkhtmltopdf@2.4.1
 - pkg:composer/mikehaertl/phpwkhtmltopdf@2.4.2
 - pkg:composer/mikehaertl/phpwkhtmltopdf@2.5.0
+- pkg:composer/mikehaertl/phpwkhtmltopdf@2.6.0
