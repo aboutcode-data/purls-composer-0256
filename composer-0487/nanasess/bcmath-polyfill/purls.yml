@@ -5,3 +5,5 @@
 - pkg:composer/nanasess/bcmath-polyfill@1.0.3
 - pkg:composer/nanasess/bcmath-polyfill@1.1.0
 - pkg:composer/nanasess/bcmath-polyfill@1.2.0
+- pkg:composer/nanasess/bcmath-polyfill@1.3.0
+- pkg:composer/nanasess/bcmath-polyfill@2.0.0
