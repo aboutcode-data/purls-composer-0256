@@ -2,3 +2,5 @@
 - pkg:composer/mulertech/passkey-bundle@v2.0.0
 - pkg:composer/mulertech/passkey-bundle@v2.0.1
 - pkg:composer/mulertech/passkey-bundle@v2.0.2
+- pkg:composer/mulertech/passkey-bundle@v2.1.0
+- pkg:composer/mulertech/passkey-bundle@v2.1.1
