@@ -3,3 +3,5 @@
 - pkg:composer/mirafive/sdk-php@v2.1.0
 - pkg:composer/mirafive/sdk-php@v2.2.0
 - pkg:composer/mirafive/sdk-php@v2.2.1
+- pkg:composer/mirafive/sdk-php@v2.3.0
+- pkg:composer/mirafive/sdk-php@v2.3.1

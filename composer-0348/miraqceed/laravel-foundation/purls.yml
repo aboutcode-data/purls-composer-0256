@@ -1,4 +1,6 @@
 - pkg:composer/miraqceed/laravel-foundation@v0.1.2
+- pkg:composer/miraqceed/laravel-foundation@v0.10.0
+- pkg:composer/miraqceed/laravel-foundation@v0.11.0
 - pkg:composer/miraqceed/laravel-foundation@v0.2.0
 - pkg:composer/miraqceed/laravel-foundation@v0.3.0
 - pkg:composer/miraqceed/laravel-foundation@v0.4.0
@@ -7,3 +9,4 @@
 - pkg:composer/miraqceed/laravel-foundation@v0.7.0
 - pkg:composer/miraqceed/laravel-foundation@v0.8.0
 - pkg:composer/miraqceed/laravel-foundation@v0.8.1
+- pkg:composer/miraqceed/laravel-foundation@v0.9.0
