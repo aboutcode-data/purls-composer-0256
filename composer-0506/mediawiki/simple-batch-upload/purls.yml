@@ -24,3 +24,4 @@
 - pkg:composer/mediawiki/simple-batch-upload@3.1.0
 - pkg:composer/mediawiki/simple-batch-upload@4.0.0
 - pkg:composer/mediawiki/simple-batch-upload@4.0.1
+- pkg:composer/mediawiki/simple-batch-upload@4.1.0
