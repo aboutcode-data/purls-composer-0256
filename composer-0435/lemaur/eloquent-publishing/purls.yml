@@ -11,3 +11,4 @@
 - pkg:composer/lemaur/eloquent-publishing@4.0.1
 - pkg:composer/lemaur/eloquent-publishing@4.0.2
 - pkg:composer/lemaur/eloquent-publishing@4.0.3
+- pkg:composer/lemaur/eloquent-publishing@5.0.0
