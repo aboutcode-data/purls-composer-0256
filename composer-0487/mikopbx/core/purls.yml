@@ -13,6 +13,8 @@
 - pkg:composer/mikopbx/core@2023.2.206
 - pkg:composer/mikopbx/core@2024.1.114
 - pkg:composer/mikopbx/core@2026.1.223
+- pkg:composer/mikopbx/core@2026.10.12
+- pkg:composer/mikopbx/core@2026.11.1
 - pkg:composer/mikopbx/core@2026.2.118
 - pkg:composer/mikopbx/core@2026.3.40
 - pkg:composer/mikopbx/core@2026.4.47
