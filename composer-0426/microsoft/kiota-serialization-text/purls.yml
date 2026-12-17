@@ -23,3 +23,4 @@
 - pkg:composer/microsoft/kiota-serialization-text@2.2.2
 - pkg:composer/microsoft/kiota-serialization-text@2.2.3
 - pkg:composer/microsoft/kiota-serialization-text@2.3.0
+- pkg:composer/microsoft/kiota-serialization-text@2.3.1
