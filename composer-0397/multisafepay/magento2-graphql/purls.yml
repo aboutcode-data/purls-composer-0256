@@ -13,3 +13,4 @@
 - pkg:composer/multisafepay/magento2-graphql@4.0.1
 - pkg:composer/multisafepay/magento2-graphql@4.1.0
 - pkg:composer/multisafepay/magento2-graphql@4.2.0
+- pkg:composer/multisafepay/magento2-graphql@4.2.1
