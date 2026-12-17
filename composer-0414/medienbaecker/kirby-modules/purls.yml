@@ -64,6 +64,10 @@
 - pkg:composer/medienbaecker/kirby-modules@5.8.0
 - pkg:composer/medienbaecker/kirby-modules@5.8.1
 - pkg:composer/medienbaecker/kirby-modules@5.8.2
+- pkg:composer/medienbaecker/kirby-modules@5.8.3
+- pkg:composer/medienbaecker/kirby-modules@5.8.4
+- pkg:composer/medienbaecker/kirby-modules@5.8.5
+- pkg:composer/medienbaecker/kirby-modules@6.0.0
 - pkg:composer/medienbaecker/kirby-modules@6.0.0-rc.1
 - pkg:composer/medienbaecker/kirby-modules@6.0.0-rc.2
 - pkg:composer/medienbaecker/kirby-modules@6.0.0-rc.3
@@ -72,3 +76,7 @@
 - pkg:composer/medienbaecker/kirby-modules@6.0.0-rc.6
 - pkg:composer/medienbaecker/kirby-modules@6.0.0-rc.7
 - pkg:composer/medienbaecker/kirby-modules@6.0.0-rc.8
+- pkg:composer/medienbaecker/kirby-modules@6.0.1
+- pkg:composer/medienbaecker/kirby-modules@6.0.2
+- pkg:composer/medienbaecker/kirby-modules@6.0.3
+- pkg:composer/medienbaecker/kirby-modules@6.0.4
