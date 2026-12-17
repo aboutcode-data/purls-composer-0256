@@ -20,3 +20,5 @@
 - pkg:composer/mage-os/module-rma@2.5.1
 - pkg:composer/mage-os/module-rma@2.6.0
 - pkg:composer/mage-os/module-rma@2.6.1
+- pkg:composer/mage-os/module-rma@2.6.2
+- pkg:composer/mage-os/module-rma@2.7.0
