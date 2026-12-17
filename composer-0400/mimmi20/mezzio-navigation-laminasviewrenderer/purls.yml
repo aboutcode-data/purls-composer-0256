@@ -43,9 +43,12 @@
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@6.1.5
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@6.1.6
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@6.1.7
+- pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@6.1.8
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@7.0.0
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@7.0.1
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@7.0.2
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@7.0.3
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@7.0.4
 - pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@7.0.5
+- pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@7.0.6
+- pkg:composer/mimmi20/mezzio-navigation-laminasviewrenderer@8.0.0
