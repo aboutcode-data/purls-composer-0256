@@ -1,1 +1,4 @@
 - pkg:composer/kariricode/nosql@v4.0.0
+- pkg:composer/kariricode/nosql@v4.0.1
+- pkg:composer/kariricode/nosql@v4.1.0
+- pkg:composer/kariricode/nosql@v4.2.0

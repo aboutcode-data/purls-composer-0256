@@ -11,3 +11,4 @@
 - pkg:composer/kariricode/processor-pipeline@v2.0.0
 - pkg:composer/kariricode/processor-pipeline@v3.0.0
 - pkg:composer/kariricode/processor-pipeline@v3.1.0
+- pkg:composer/kariricode/processor-pipeline@v3.1.1
