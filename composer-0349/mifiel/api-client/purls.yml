@@ -7,3 +7,5 @@
 - pkg:composer/mifiel/api-client@3.0.0
 - pkg:composer/mifiel/api-client@4.0.0
 - pkg:composer/mifiel/api-client@4.1.0
+- pkg:composer/mifiel/api-client@v4.1.1
+- pkg:composer/mifiel/api-client@v4.1.2
