@@ -1,0 +1,13 @@
+- pkg:composer/mitinsany/routeros-client@v10.0.0
+- pkg:composer/mitinsany/routeros-client@v11.0.0
+- pkg:composer/mitinsany/routeros-client@v12.0.0
+- pkg:composer/mitinsany/routeros-client@v13.0.0
+- pkg:composer/mitinsany/routeros-client@v14.0.0
+- pkg:composer/mitinsany/routeros-client@v2.0.0
+- pkg:composer/mitinsany/routeros-client@v3.0.0
+- pkg:composer/mitinsany/routeros-client@v4.0.0
+- pkg:composer/mitinsany/routeros-client@v5.0.0
+- pkg:composer/mitinsany/routeros-client@v6.0.0
+- pkg:composer/mitinsany/routeros-client@v7.0.0
+- pkg:composer/mitinsany/routeros-client@v8.0.0
+- pkg:composer/mitinsany/routeros-client@v9.0.0
