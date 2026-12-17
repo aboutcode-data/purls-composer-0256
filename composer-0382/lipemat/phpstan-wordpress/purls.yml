@@ -55,6 +55,7 @@
 - pkg:composer/lipemat/phpstan-wordpress@4.6.0
 - pkg:composer/lipemat/phpstan-wordpress@4.6.1
 - pkg:composer/lipemat/phpstan-wordpress@4.6.2
+- pkg:composer/lipemat/phpstan-wordpress@4.7.0
 - pkg:composer/lipemat/phpstan-wordpress@v1.0.0
 - pkg:composer/lipemat/phpstan-wordpress@v1.0.0-beta-1
 - pkg:composer/lipemat/phpstan-wordpress@v1.0.0-beta-2
