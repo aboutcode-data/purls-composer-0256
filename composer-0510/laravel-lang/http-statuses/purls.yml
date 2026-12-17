@@ -18,6 +18,7 @@
 - pkg:composer/laravel-lang/http-statuses@20.3.0
 - pkg:composer/laravel-lang/http-statuses@20.3.1
 - pkg:composer/laravel-lang/http-statuses@20.4.0
+- pkg:composer/laravel-lang/http-statuses@20.5.0
 - pkg:composer/laravel-lang/http-statuses@3.10.1
 - pkg:composer/laravel-lang/http-statuses@3.10.2
 - pkg:composer/laravel-lang/http-statuses@3.10.4
