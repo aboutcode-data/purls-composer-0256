@@ -8,6 +8,7 @@
 - pkg:composer/mozex/anthropic-php@1.13.0
 - pkg:composer/mozex/anthropic-php@1.14.0
 - pkg:composer/mozex/anthropic-php@1.15.0
+- pkg:composer/mozex/anthropic-php@1.16.0
 - pkg:composer/mozex/anthropic-php@1.2.0
 - pkg:composer/mozex/anthropic-php@1.2.1
 - pkg:composer/mozex/anthropic-php@1.2.2
