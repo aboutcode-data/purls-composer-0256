@@ -8,4 +8,8 @@
 - pkg:composer/moox/tag@5.0.1-beta
 - pkg:composer/moox/tag@5.0.11
 - pkg:composer/moox/tag@5.0.12
+- pkg:composer/moox/tag@5.3.0
+- pkg:composer/moox/tag@5.3.1
+- pkg:composer/moox/tag@5.3.2
+- pkg:composer/moox/tag@5.3.3
 - pkg:composer/moox/tag@v4.0.0-beta.1
