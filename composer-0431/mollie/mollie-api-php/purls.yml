@@ -231,6 +231,7 @@
 - pkg:composer/mollie/mollie-api-php@v3.16.0
 - pkg:composer/mollie/mollie-api-php@v3.16.1
 - pkg:composer/mollie/mollie-api-php@v3.17.0
+- pkg:composer/mollie/mollie-api-php@v3.18.0
 - pkg:composer/mollie/mollie-api-php@v3.2.0
 - pkg:composer/mollie/mollie-api-php@v3.3.0
 - pkg:composer/mollie/mollie-api-php@v3.3.1
@@ -250,3 +251,4 @@
 - pkg:composer/mollie/mollie-api-php@v4.1.1
 - pkg:composer/mollie/mollie-api-php@v4.1.2
 - pkg:composer/mollie/mollie-api-php@v4.2.0
+- pkg:composer/mollie/mollie-api-php@v4.3.0
