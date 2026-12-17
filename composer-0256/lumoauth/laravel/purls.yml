@@ -8,3 +8,4 @@
 - pkg:composer/lumoauth/laravel@v1.6.0
 - pkg:composer/lumoauth/laravel@v1.7.0
 - pkg:composer/lumoauth/laravel@v1.8.0
+- pkg:composer/lumoauth/laravel@v2.0.0
