@@ -28,3 +28,4 @@
 - pkg:composer/mvdnbrk/gtin@v2.6.0
 - pkg:composer/mvdnbrk/gtin@v2.7.0
 - pkg:composer/mvdnbrk/gtin@v2.8.0
+- pkg:composer/mvdnbrk/gtin@v3.0.0
