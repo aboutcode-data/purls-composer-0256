@@ -467,3 +467,6 @@
 - pkg:composer/madbuilder/framework@v5.422.1
 - pkg:composer/madbuilder/framework@v5.422.2
 - pkg:composer/madbuilder/framework@v5.422.3
+- pkg:composer/madbuilder/framework@v5.422.4
+- pkg:composer/madbuilder/framework@v5.422.5
+- pkg:composer/madbuilder/framework@v5.423.0
