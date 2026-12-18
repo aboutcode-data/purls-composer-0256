@@ -79,7 +79,12 @@
 - pkg:composer/parisek/styleguide@v1.37.1
 - pkg:composer/parisek/styleguide@v1.38.0
 - pkg:composer/parisek/styleguide@v1.38.1
+- pkg:composer/parisek/styleguide@v1.38.2
+- pkg:composer/parisek/styleguide@v1.39.0
 - pkg:composer/parisek/styleguide@v1.4.0
+- pkg:composer/parisek/styleguide@v1.40.0
+- pkg:composer/parisek/styleguide@v1.41.0
+- pkg:composer/parisek/styleguide@v1.42.0
 - pkg:composer/parisek/styleguide@v1.5.0
 - pkg:composer/parisek/styleguide@v1.5.1
 - pkg:composer/parisek/styleguide@v1.6.0
