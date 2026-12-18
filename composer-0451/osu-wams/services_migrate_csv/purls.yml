@@ -10,3 +10,4 @@
 - pkg:composer/osu-wams/services_migrate_csv@1.0.8
 - pkg:composer/osu-wams/services_migrate_csv@1.0.9
 - pkg:composer/osu-wams/services_migrate_csv@1.1.0
+- pkg:composer/osu-wams/services_migrate_csv@1.1.1
