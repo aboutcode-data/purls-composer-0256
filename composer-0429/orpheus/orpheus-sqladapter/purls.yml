@@ -15,3 +15,4 @@
 - pkg:composer/orpheus/orpheus-sqladapter@v1.4.0
 - pkg:composer/orpheus/orpheus-sqladapter@v1.5.0
 - pkg:composer/orpheus/orpheus-sqladapter@v4.0.0
+- pkg:composer/orpheus/orpheus-sqladapter@v4.0.1
