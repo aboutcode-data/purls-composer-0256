@@ -21,6 +21,9 @@
 - pkg:composer/parseapi/sdk@1.12.0
 - pkg:composer/parseapi/sdk@1.13.0
 - pkg:composer/parseapi/sdk@1.13.1
+- pkg:composer/parseapi/sdk@1.13.2
+- pkg:composer/parseapi/sdk@1.14.0
+- pkg:composer/parseapi/sdk@1.15.0
 - pkg:composer/parseapi/sdk@1.3.0
 - pkg:composer/parseapi/sdk@1.4.0
 - pkg:composer/parseapi/sdk@1.6.0
