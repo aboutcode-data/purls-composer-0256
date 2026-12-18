@@ -17,3 +17,7 @@
 - pkg:composer/northwestern-sysdev/chassis@v1.6.0
 - pkg:composer/northwestern-sysdev/chassis@v1.6.1
 - pkg:composer/northwestern-sysdev/chassis@v1.7.0
+- pkg:composer/northwestern-sysdev/chassis@v1.7.1
+- pkg:composer/northwestern-sysdev/chassis@v1.7.2
+- pkg:composer/northwestern-sysdev/chassis@v1.7.3
+- pkg:composer/northwestern-sysdev/chassis@v1.8.0
