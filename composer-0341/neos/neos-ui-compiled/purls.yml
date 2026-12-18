@@ -267,6 +267,7 @@
 - pkg:composer/neos/neos-ui-compiled@8.4.3
 - pkg:composer/neos/neos-ui-compiled@8.4.4
 - pkg:composer/neos/neos-ui-compiled@8.4.5
+- pkg:composer/neos/neos-ui-compiled@8.4.6
 - pkg:composer/neos/neos-ui-compiled@9.0.0
 - pkg:composer/neos/neos-ui-compiled@9.0.0-beta1
 - pkg:composer/neos/neos-ui-compiled@9.0.0-beta10
