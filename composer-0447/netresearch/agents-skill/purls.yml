@@ -48,6 +48,11 @@
 - pkg:composer/netresearch/agents-skill@v3.16.2
 - pkg:composer/netresearch/agents-skill@v3.16.3
 - pkg:composer/netresearch/agents-skill@v3.16.4
+- pkg:composer/netresearch/agents-skill@v3.16.5
+- pkg:composer/netresearch/agents-skill@v3.17.0
+- pkg:composer/netresearch/agents-skill@v3.17.1
+- pkg:composer/netresearch/agents-skill@v3.17.2
+- pkg:composer/netresearch/agents-skill@v3.17.3
 - pkg:composer/netresearch/agents-skill@v3.2.0
 - pkg:composer/netresearch/agents-skill@v3.3.0
 - pkg:composer/netresearch/agents-skill@v3.4.0
@@ -58,3 +63,4 @@
 - pkg:composer/netresearch/agents-skill@v3.8.0
 - pkg:composer/netresearch/agents-skill@v3.9.0
 - pkg:composer/netresearch/agents-skill@v3.9.1
+- pkg:composer/netresearch/agents-skill@v4.0.0

@@ -53,3 +53,5 @@
 - pkg:composer/netresearch/php-modernization-skill@v1.7.6
 - pkg:composer/netresearch/php-modernization-skill@v1.8.0
 - pkg:composer/netresearch/php-modernization-skill@v1.9.0
+- pkg:composer/netresearch/php-modernization-skill@v2.0.0
+- pkg:composer/netresearch/php-modernization-skill@v2.1.0
