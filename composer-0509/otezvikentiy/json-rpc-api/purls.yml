@@ -60,3 +60,4 @@
 - pkg:composer/otezvikentiy/json-rpc-api@5.2-stable
 - pkg:composer/otezvikentiy/json-rpc-api@5.3-stable
 - pkg:composer/otezvikentiy/json-rpc-api@5.4-stable
+- pkg:composer/otezvikentiy/json-rpc-api@5.5-stable
