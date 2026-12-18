@@ -111,6 +111,7 @@
 - pkg:composer/league/commonmark@2.10.12
 - pkg:composer/league/commonmark@2.10.13
 - pkg:composer/league/commonmark@2.10.14
+- pkg:composer/league/commonmark@2.10.15
 - pkg:composer/league/commonmark@2.10.2
 - pkg:composer/league/commonmark@2.10.3
 - pkg:composer/league/commonmark@2.10.4
