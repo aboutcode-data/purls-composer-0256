@@ -512,6 +512,8 @@
 - pkg:composer/olmo/core@v3.1.4
 - pkg:composer/olmo/core@v3.1.40
 - pkg:composer/olmo/core@v3.1.41
+- pkg:composer/olmo/core@v3.1.41.1
+- pkg:composer/olmo/core@v3.1.42
 - pkg:composer/olmo/core@v3.1.5
 - pkg:composer/olmo/core@v3.1.6
 - pkg:composer/olmo/core@v3.1.7
