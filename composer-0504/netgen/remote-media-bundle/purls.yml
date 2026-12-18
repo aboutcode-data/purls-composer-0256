@@ -61,3 +61,6 @@
 - pkg:composer/netgen/remote-media-bundle@3.1.0
 - pkg:composer/netgen/remote-media-bundle@3.2.0
 - pkg:composer/netgen/remote-media-bundle@3.3.0
+- pkg:composer/netgen/remote-media-bundle@3.3.1
+- pkg:composer/netgen/remote-media-bundle@3.3.2
+- pkg:composer/netgen/remote-media-bundle@3.3.3
