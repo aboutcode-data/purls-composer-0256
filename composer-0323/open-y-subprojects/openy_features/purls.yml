@@ -108,3 +108,7 @@
 - pkg:composer/open-y-subprojects/openy_features@5.2.0
 - pkg:composer/open-y-subprojects/openy_features@5.3.0
 - pkg:composer/open-y-subprojects/openy_features@5.4.0
+- pkg:composer/open-y-subprojects/openy_features@5.4.1
+- pkg:composer/open-y-subprojects/openy_features@5.4.2
+- pkg:composer/open-y-subprojects/openy_features@6.0.0
+- pkg:composer/open-y-subprojects/openy_features@6.1.0
