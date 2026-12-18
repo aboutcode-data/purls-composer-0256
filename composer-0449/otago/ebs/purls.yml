@@ -2,6 +2,7 @@
 - pkg:composer/otago/ebs@4.7.1
 - pkg:composer/otago/ebs@4.7.2
 - pkg:composer/otago/ebs@4.7.3
+- pkg:composer/otago/ebs@6.1
 - pkg:composer/otago/ebs@v3.0
 - pkg:composer/otago/ebs@v4.0
 - pkg:composer/otago/ebs@v4.0.1
