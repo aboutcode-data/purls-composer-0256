@@ -1,4 +1,5 @@
 - pkg:composer/oh86/sm_cryptor@v1.0
+- pkg:composer/oh86/sm_cryptor@v1.0.4
 - pkg:composer/oh86/sm_cryptor@v1.1
 - pkg:composer/oh86/sm_cryptor@v1.2
 - pkg:composer/oh86/sm_cryptor@v1.3
@@ -9,3 +10,4 @@
 - pkg:composer/oh86/sm_cryptor@v1.8
 - pkg:composer/oh86/sm_cryptor@v2.0.0
 - pkg:composer/oh86/sm_cryptor@v2.0.1
+- pkg:composer/oh86/sm_cryptor@v2.0.2
