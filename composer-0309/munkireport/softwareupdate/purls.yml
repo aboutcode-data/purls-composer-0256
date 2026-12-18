@@ -21,3 +21,4 @@
 - pkg:composer/munkireport/softwareupdate@v3.5
 - pkg:composer/munkireport/softwareupdate@v3.6
 - pkg:composer/munkireport/softwareupdate@v3.7
+- pkg:composer/munkireport/softwareupdate@v3.8
