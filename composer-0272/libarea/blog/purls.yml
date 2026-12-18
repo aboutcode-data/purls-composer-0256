@@ -22,3 +22,6 @@
 - pkg:composer/libarea/blog@v0.7.6
 - pkg:composer/libarea/blog@v0.7.7
 - pkg:composer/libarea/blog@v0.7.8
+- pkg:composer/libarea/blog@v0.7.9
+- pkg:composer/libarea/blog@v0.8.0
+- pkg:composer/libarea/blog@v0.8.1
