@@ -14,3 +14,5 @@
 - pkg:composer/osama-98/laravel-enum-translatable@2.4
 - pkg:composer/osama-98/laravel-enum-translatable@2.5.0
 - pkg:composer/osama-98/laravel-enum-translatable@2.5.1
+- pkg:composer/osama-98/laravel-enum-translatable@2.6.0
+- pkg:composer/osama-98/laravel-enum-translatable@2.6.1
