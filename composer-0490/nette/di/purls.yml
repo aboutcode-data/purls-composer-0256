@@ -71,3 +71,5 @@
 - pkg:composer/nette/di@v3.2.6
 - pkg:composer/nette/di@v3.2.7
 - pkg:composer/nette/di@v3.2.8
+- pkg:composer/nette/di@v3.2.9
+- pkg:composer/nette/di@v3.3.0-RC1
