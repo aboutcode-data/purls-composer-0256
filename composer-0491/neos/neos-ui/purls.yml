@@ -488,6 +488,7 @@
 - pkg:composer/neos/neos-ui@8.3.19
 - pkg:composer/neos/neos-ui@8.3.2
 - pkg:composer/neos/neos-ui@8.3.20
+- pkg:composer/neos/neos-ui@8.3.21
 - pkg:composer/neos/neos-ui@8.3.3
 - pkg:composer/neos/neos-ui@8.3.4
 - pkg:composer/neos/neos-ui@8.3.5
@@ -500,6 +501,7 @@
 - pkg:composer/neos/neos-ui@8.4.2
 - pkg:composer/neos/neos-ui@8.4.3
 - pkg:composer/neos/neos-ui@8.4.4
+- pkg:composer/neos/neos-ui@8.4.5
 - pkg:composer/neos/neos-ui@9.0.0
 - pkg:composer/neos/neos-ui@9.0.0-beta1
 - pkg:composer/neos/neos-ui@9.0.0-beta10
@@ -517,6 +519,7 @@
 - pkg:composer/neos/neos-ui@9.0.0-beta3
 - pkg:composer/neos/neos-ui@9.0.0-beta8
 - pkg:composer/neos/neos-ui@9.0.1
+- pkg:composer/neos/neos-ui@9.0.10
 - pkg:composer/neos/neos-ui@9.0.2
 - pkg:composer/neos/neos-ui@9.0.3
 - pkg:composer/neos/neos-ui@9.0.4
@@ -532,9 +535,11 @@
 - pkg:composer/neos/neos-ui@9.1.4
 - pkg:composer/neos/neos-ui@9.1.5
 - pkg:composer/neos/neos-ui@9.1.6
+- pkg:composer/neos/neos-ui@9.1.7
 - pkg:composer/neos/neos-ui@9.2.0
 - pkg:composer/neos/neos-ui@9.2.0-beta1
 - pkg:composer/neos/neos-ui@9.2.0-beta2
 - pkg:composer/neos/neos-ui@9.2.0-beta3
+- pkg:composer/neos/neos-ui@9.2.1
 - pkg:composer/neos/neos-ui@v0.0.0
 - pkg:composer/neos/neos-ui@v1.0.13
