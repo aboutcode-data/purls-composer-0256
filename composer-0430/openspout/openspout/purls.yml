@@ -89,6 +89,9 @@
 - pkg:composer/openspout/openspout@v5.15.1
 - pkg:composer/openspout/openspout@v5.15.2
 - pkg:composer/openspout/openspout@v5.15.3
+- pkg:composer/openspout/openspout@v5.15.4
+- pkg:composer/openspout/openspout@v5.15.5
+- pkg:composer/openspout/openspout@v5.16.0
 - pkg:composer/openspout/openspout@v5.2.0
 - pkg:composer/openspout/openspout@v5.2.1
 - pkg:composer/openspout/openspout@v5.2.2
