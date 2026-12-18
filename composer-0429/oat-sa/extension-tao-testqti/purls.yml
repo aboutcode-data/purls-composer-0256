@@ -768,6 +768,7 @@
 - pkg:composer/oat-sa/extension-tao-testqti@v50.10.5.1
 - pkg:composer/oat-sa/extension-tao-testqti@v50.10.6
 - pkg:composer/oat-sa/extension-tao-testqti@v50.10.7
+- pkg:composer/oat-sa/extension-tao-testqti@v50.11.0
 - pkg:composer/oat-sa/extension-tao-testqti@v50.2.0
 - pkg:composer/oat-sa/extension-tao-testqti@v50.2.1
 - pkg:composer/oat-sa/extension-tao-testqti@v50.2.1.1
