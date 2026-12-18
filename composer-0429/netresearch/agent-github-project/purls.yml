@@ -60,6 +60,7 @@
 - pkg:composer/netresearch/agent-github-project@v2.22.7
 - pkg:composer/netresearch/agent-github-project@v2.22.8
 - pkg:composer/netresearch/agent-github-project@v2.22.9
+- pkg:composer/netresearch/agent-github-project@v2.23.0
 - pkg:composer/netresearch/agent-github-project@v2.3.0
 - pkg:composer/netresearch/agent-github-project@v2.4.0
 - pkg:composer/netresearch/agent-github-project@v2.4.1
