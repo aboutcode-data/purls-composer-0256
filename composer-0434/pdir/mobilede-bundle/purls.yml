@@ -37,6 +37,8 @@
 - pkg:composer/pdir/mobilede-bundle@2.7.0
 - pkg:composer/pdir/mobilede-bundle@3.0.0
 - pkg:composer/pdir/mobilede-bundle@3.1.0
+- pkg:composer/pdir/mobilede-bundle@3.10.0
+- pkg:composer/pdir/mobilede-bundle@3.10.1
 - pkg:composer/pdir/mobilede-bundle@3.2.0
 - pkg:composer/pdir/mobilede-bundle@3.2.1
 - pkg:composer/pdir/mobilede-bundle@3.3.0
