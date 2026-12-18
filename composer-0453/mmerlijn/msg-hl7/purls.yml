@@ -96,3 +96,4 @@
 - pkg:composer/mmerlijn/msg-hl7@v3.9.9
 - pkg:composer/mmerlijn/msg-hl7@v4.0
 - pkg:composer/mmerlijn/msg-hl7@v4.0.2
+- pkg:composer/mmerlijn/msg-hl7@v4.0.3
