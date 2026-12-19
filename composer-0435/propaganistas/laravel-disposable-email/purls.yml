@@ -104,4 +104,7 @@
 - pkg:composer/propaganistas/laravel-disposable-email@2.5.3
 - pkg:composer/propaganistas/laravel-disposable-email@2.5.4
 - pkg:composer/propaganistas/laravel-disposable-email@2.5.5
+- pkg:composer/propaganistas/laravel-disposable-email@2.5.6
 - pkg:composer/propaganistas/laravel-disposable-email@3.0.0
+- pkg:composer/propaganistas/laravel-disposable-email@3.0.1
+- pkg:composer/propaganistas/laravel-disposable-email@3.0.2
