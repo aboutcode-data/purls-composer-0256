@@ -101,6 +101,9 @@
 - pkg:composer/php-extended/php-model-interface@11.9.12
 - pkg:composer/php-extended/php-model-interface@11.9.13
 - pkg:composer/php-extended/php-model-interface@11.9.14
+- pkg:composer/php-extended/php-model-interface@11.9.15
+- pkg:composer/php-extended/php-model-interface@11.9.16
+- pkg:composer/php-extended/php-model-interface@11.9.17
 - pkg:composer/php-extended/php-model-interface@11.9.2
 - pkg:composer/php-extended/php-model-interface@11.9.3
 - pkg:composer/php-extended/php-model-interface@11.9.4
