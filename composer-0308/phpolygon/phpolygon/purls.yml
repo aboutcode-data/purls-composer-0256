@@ -140,6 +140,11 @@
 - pkg:composer/phpolygon/phpolygon@v0.174.0
 - pkg:composer/phpolygon/phpolygon@v0.175.0
 - pkg:composer/phpolygon/phpolygon@v0.176.0
+- pkg:composer/phpolygon/phpolygon@v0.176.1
+- pkg:composer/phpolygon/phpolygon@v0.177.0
+- pkg:composer/phpolygon/phpolygon@v0.177.1
+- pkg:composer/phpolygon/phpolygon@v0.177.2
+- pkg:composer/phpolygon/phpolygon@v0.178.0
 - pkg:composer/phpolygon/phpolygon@v0.18.0
 - pkg:composer/phpolygon/phpolygon@v0.19.0
 - pkg:composer/phpolygon/phpolygon@v0.19.1
