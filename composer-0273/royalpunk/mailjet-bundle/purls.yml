@@ -10,3 +10,4 @@
 - pkg:composer/royalpunk/mailjet-bundle@v1.3.0
 - pkg:composer/royalpunk/mailjet-bundle@v1.4.0
 - pkg:composer/royalpunk/mailjet-bundle@v1.7.4
+- pkg:composer/royalpunk/mailjet-bundle@v1.8.0
