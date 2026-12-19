@@ -40,6 +40,7 @@
 - pkg:composer/pingram/php@1.0.43
 - pkg:composer/pingram/php@1.0.44
 - pkg:composer/pingram/php@1.0.45
+- pkg:composer/pingram/php@1.0.47
 - pkg:composer/pingram/php@1.0.5
 - pkg:composer/pingram/php@1.0.6
 - pkg:composer/pingram/php@1.0.7
