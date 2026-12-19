@@ -6,3 +6,5 @@
 - pkg:composer/prestashop/ps_contactinfo@v3.3.1
 - pkg:composer/prestashop/ps_contactinfo@v3.3.2
 - pkg:composer/prestashop/ps_contactinfo@v3.3.3
+- pkg:composer/prestashop/ps_contactinfo@v4.0.0
+- pkg:composer/prestashop/ps_contactinfo@v4.0.1
