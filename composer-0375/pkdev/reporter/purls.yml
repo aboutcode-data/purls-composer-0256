@@ -6,3 +6,6 @@
 - pkg:composer/pkdev/reporter@v1.0.6
 - pkg:composer/pkdev/reporter@v1.1.0
 - pkg:composer/pkdev/reporter@v1.1.1
+- pkg:composer/pkdev/reporter@v1.1.2
+- pkg:composer/pkdev/reporter@v1.2.0
+- pkg:composer/pkdev/reporter@v1.2.1
