@@ -6,6 +6,14 @@
 - pkg:composer/pharaonic/laravel-has-files@1.0.5
 - pkg:composer/pharaonic/laravel-has-files@1.0.6
 - pkg:composer/pharaonic/laravel-has-files@1.0.7
+- pkg:composer/pharaonic/laravel-has-files@10.0.0
+- pkg:composer/pharaonic/laravel-has-files@10.1.0
+- pkg:composer/pharaonic/laravel-has-files@11.0.0
+- pkg:composer/pharaonic/laravel-has-files@11.1.0
+- pkg:composer/pharaonic/laravel-has-files@12.0.0
+- pkg:composer/pharaonic/laravel-has-files@12.1.0
+- pkg:composer/pharaonic/laravel-has-files@13.0.0
+- pkg:composer/pharaonic/laravel-has-files@13.1.0
 - pkg:composer/pharaonic/laravel-has-files@2.0.0
 - pkg:composer/pharaonic/laravel-has-files@2.1.0
 - pkg:composer/pharaonic/laravel-has-files@2.1.1
@@ -17,3 +25,11 @@
 - pkg:composer/pharaonic/laravel-has-files@3.0.0
 - pkg:composer/pharaonic/laravel-has-files@3.0.1
 - pkg:composer/pharaonic/laravel-has-files@3.0.2
+- pkg:composer/pharaonic/laravel-has-files@6.0.0
+- pkg:composer/pharaonic/laravel-has-files@6.1.0
+- pkg:composer/pharaonic/laravel-has-files@7.0.0
+- pkg:composer/pharaonic/laravel-has-files@7.1.0
+- pkg:composer/pharaonic/laravel-has-files@8.0.0
+- pkg:composer/pharaonic/laravel-has-files@8.1.0
+- pkg:composer/pharaonic/laravel-has-files@9.0.0
+- pkg:composer/pharaonic/laravel-has-files@9.1.0
