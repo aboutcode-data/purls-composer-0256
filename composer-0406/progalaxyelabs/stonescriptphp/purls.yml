@@ -18,6 +18,17 @@
 - pkg:composer/progalaxyelabs/stonescriptphp@14.4.2
 - pkg:composer/progalaxyelabs/stonescriptphp@15.0.0
 - pkg:composer/progalaxyelabs/stonescriptphp@16.0.0
+- pkg:composer/progalaxyelabs/stonescriptphp@16.0.1
+- pkg:composer/progalaxyelabs/stonescriptphp@16.1.0
+- pkg:composer/progalaxyelabs/stonescriptphp@16.1.1
+- pkg:composer/progalaxyelabs/stonescriptphp@16.1.2
+- pkg:composer/progalaxyelabs/stonescriptphp@16.2.0
+- pkg:composer/progalaxyelabs/stonescriptphp@16.2.1
+- pkg:composer/progalaxyelabs/stonescriptphp@16.2.2
+- pkg:composer/progalaxyelabs/stonescriptphp@17.0.0
+- pkg:composer/progalaxyelabs/stonescriptphp@17.1.0
+- pkg:composer/progalaxyelabs/stonescriptphp@17.2.0
+- pkg:composer/progalaxyelabs/stonescriptphp@17.3.0
 - pkg:composer/progalaxyelabs/stonescriptphp@4.0.0
 - pkg:composer/progalaxyelabs/stonescriptphp@4.0.1
 - pkg:composer/progalaxyelabs/stonescriptphp@4.0.2
