@@ -18,3 +18,4 @@
 - pkg:composer/pfefferle/wordpress-webfinger@4.0.0
 - pkg:composer/pfefferle/wordpress-webfinger@4.0.1
 - pkg:composer/pfefferle/wordpress-webfinger@4.1.0
+- pkg:composer/pfefferle/wordpress-webfinger@4.2.0
