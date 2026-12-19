@@ -73,6 +73,14 @@
 - pkg:composer/quantumh/laravel-visits@v4.0.7
 - pkg:composer/quantumh/laravel-visits@v4.0.8
 - pkg:composer/quantumh/laravel-visits@v4.0.9
+- pkg:composer/quantumh/laravel-visits@v4.1.0
+- pkg:composer/quantumh/laravel-visits@v4.2.0
+- pkg:composer/quantumh/laravel-visits@v4.2.1
+- pkg:composer/quantumh/laravel-visits@v4.2.2
 - pkg:composer/quantumh/laravel-visits@v5.0.0
 - pkg:composer/quantumh/laravel-visits@v5.0.1
 - pkg:composer/quantumh/laravel-visits@v5.1.0
+- pkg:composer/quantumh/laravel-visits@v5.2.0
+- pkg:composer/quantumh/laravel-visits@v5.3.0
+- pkg:composer/quantumh/laravel-visits@v5.3.1
+- pkg:composer/quantumh/laravel-visits@v5.3.2
