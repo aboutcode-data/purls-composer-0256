@@ -41,9 +41,17 @@
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.33.0
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.34.0
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.34.1
+- pkg:composer/pushery/visual-feedback-for-laravel@v0.35.0
+- pkg:composer/pushery/visual-feedback-for-laravel@v0.36.0
+- pkg:composer/pushery/visual-feedback-for-laravel@v0.37.0
+- pkg:composer/pushery/visual-feedback-for-laravel@v0.37.1
+- pkg:composer/pushery/visual-feedback-for-laravel@v0.38.0
+- pkg:composer/pushery/visual-feedback-for-laravel@v0.39.0
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.4.0
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.4.1
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.4.2
+- pkg:composer/pushery/visual-feedback-for-laravel@v0.40.0
+- pkg:composer/pushery/visual-feedback-for-laravel@v0.40.1
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.5.0
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.5.1
 - pkg:composer/pushery/visual-feedback-for-laravel@v0.5.2
