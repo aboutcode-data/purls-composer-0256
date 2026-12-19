@@ -79,6 +79,7 @@
 - pkg:composer/pimcore/data-importer@v2.4.6
 - pkg:composer/pimcore/data-importer@v2.4.7
 - pkg:composer/pimcore/data-importer@v2.4.8
+- pkg:composer/pimcore/data-importer@v2.4.9
 - pkg:composer/pimcore/data-importer@v2026.1.0
 - pkg:composer/pimcore/data-importer@v2026.1.1
 - pkg:composer/pimcore/data-importer@v2026.1.2
@@ -101,3 +102,6 @@
 - pkg:composer/pimcore/data-importer@v2026.3.5
 - pkg:composer/pimcore/data-importer@v2026.3.6
 - pkg:composer/pimcore/data-importer@v2026.3.7
+- pkg:composer/pimcore/data-importer@v2026.3.8
+- pkg:composer/pimcore/data-importer@v2026.3.9
+- pkg:composer/pimcore/data-importer@v2026.4.0
