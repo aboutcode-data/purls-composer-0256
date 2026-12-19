@@ -22,3 +22,5 @@
 - pkg:composer/ruiadr/container@2.1.0
 - pkg:composer/ruiadr/container@2.1.1
 - pkg:composer/ruiadr/container@2.2.0
+- pkg:composer/ruiadr/container@2.3.0
+- pkg:composer/ruiadr/container@2.4.0
