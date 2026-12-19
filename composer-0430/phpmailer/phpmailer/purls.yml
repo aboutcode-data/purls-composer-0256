@@ -79,3 +79,7 @@
 - pkg:composer/phpmailer/phpmailer@v7.1.0
 - pkg:composer/phpmailer/phpmailer@v7.1.1
 - pkg:composer/phpmailer/phpmailer@v7.2.0
+- pkg:composer/phpmailer/phpmailer@v7.3.0
+- pkg:composer/phpmailer/phpmailer@v7.4.0
+- pkg:composer/phpmailer/phpmailer@v7.4.1
+- pkg:composer/phpmailer/phpmailer@v7.5.0
