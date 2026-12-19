@@ -24,3 +24,5 @@
 - pkg:composer/polkurier/polkurier-sdk@1.9.2
 - pkg:composer/polkurier/polkurier-sdk@2.0.0
 - pkg:composer/polkurier/polkurier-sdk@2.0.1
+- pkg:composer/polkurier/polkurier-sdk@2.1.0
+- pkg:composer/polkurier/polkurier-sdk@2.2.0
