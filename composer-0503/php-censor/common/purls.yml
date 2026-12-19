@@ -7,3 +7,4 @@
 - pkg:composer/php-censor/common@0.7.0
 - pkg:composer/php-censor/common@0.7.1
 - pkg:composer/php-censor/common@1.0.0
+- pkg:composer/php-censor/common@2.0.0
