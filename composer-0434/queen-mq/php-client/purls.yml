@@ -8,6 +8,7 @@
 - pkg:composer/queen-mq/php-client@v2.0.0
 - pkg:composer/queen-mq/php-client@v2.1.0
 - pkg:composer/queen-mq/php-client@v2.10.0
+- pkg:composer/queen-mq/php-client@v2.12.2
 - pkg:composer/queen-mq/php-client@v2.2.0
 - pkg:composer/queen-mq/php-client@v2.3.0
 - pkg:composer/queen-mq/php-client@v2.3.1
