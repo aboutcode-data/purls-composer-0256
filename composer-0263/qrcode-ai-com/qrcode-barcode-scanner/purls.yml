@@ -1,2 +1,5 @@
 - pkg:composer/qrcode-ai-com/qrcode-barcode-scanner@v0.11.0
 - pkg:composer/qrcode-ai-com/qrcode-barcode-scanner@v0.12.0
+- pkg:composer/qrcode-ai-com/qrcode-barcode-scanner@v0.12.2
+- pkg:composer/qrcode-ai-com/qrcode-barcode-scanner@v0.12.3
+- pkg:composer/qrcode-ai-com/qrcode-barcode-scanner@v0.13.0
