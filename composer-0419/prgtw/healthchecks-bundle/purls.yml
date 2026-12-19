@@ -6,6 +6,9 @@
 - pkg:composer/prgtw/healthchecks-bundle@0.10.0
 - pkg:composer/prgtw/healthchecks-bundle@0.11.0
 - pkg:composer/prgtw/healthchecks-bundle@0.12.0
+- pkg:composer/prgtw/healthchecks-bundle@0.12.1
+- pkg:composer/prgtw/healthchecks-bundle@0.12.2
+- pkg:composer/prgtw/healthchecks-bundle@0.13.0
 - pkg:composer/prgtw/healthchecks-bundle@0.2.0
 - pkg:composer/prgtw/healthchecks-bundle@0.2.1
 - pkg:composer/prgtw/healthchecks-bundle@0.2.2
