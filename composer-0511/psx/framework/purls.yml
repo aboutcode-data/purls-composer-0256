@@ -182,3 +182,6 @@
 - pkg:composer/psx/framework@v8.1.8
 - pkg:composer/psx/framework@v8.1.9
 - pkg:composer/psx/framework@v8.2.0
+- pkg:composer/psx/framework@v8.3.0
+- pkg:composer/psx/framework@v8.3.1
+- pkg:composer/psx/framework@v8.3.2
