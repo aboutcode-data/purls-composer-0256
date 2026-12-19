@@ -18,3 +18,5 @@
 - pkg:composer/pluswerk/minify@3.0.3
 - pkg:composer/pluswerk/minify@4.0.0
 - pkg:composer/pluswerk/minify@5.0.0
+- pkg:composer/pluswerk/minify@6.0.0
+- pkg:composer/pluswerk/minify@6.1.0
