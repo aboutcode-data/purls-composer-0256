@@ -5,3 +5,5 @@
 - pkg:composer/meraki/schema-html@v0.4.0
 - pkg:composer/meraki/schema-html@v0.5.0
 - pkg:composer/meraki/schema-html@v1.0.0
+- pkg:composer/meraki/schema-html@v1.0.1
+- pkg:composer/meraki/schema-html@v1.0.2
