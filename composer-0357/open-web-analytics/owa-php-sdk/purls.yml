@@ -10,3 +10,5 @@
 - pkg:composer/open-web-analytics/owa-php-sdk@1.1.0
 - pkg:composer/open-web-analytics/owa-php-sdk@1.1.1
 - pkg:composer/open-web-analytics/owa-php-sdk@1.2.0
+- pkg:composer/open-web-analytics/owa-php-sdk@2.0.0
+- pkg:composer/open-web-analytics/owa-php-sdk@2.1.0
