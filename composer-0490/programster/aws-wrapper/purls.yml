@@ -30,3 +30,5 @@
 - pkg:composer/programster/aws-wrapper@4.0.3
 - pkg:composer/programster/aws-wrapper@4.0.4
 - pkg:composer/programster/aws-wrapper@4.1.0
+- pkg:composer/programster/aws-wrapper@5.0.0
+- pkg:composer/programster/aws-wrapper@6.0.0-alpha1
