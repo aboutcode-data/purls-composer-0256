@@ -35,6 +35,7 @@
 - pkg:composer/restruct/silverstripe-admintweaks@2.3.2
 - pkg:composer/restruct/silverstripe-admintweaks@2.3.3
 - pkg:composer/restruct/silverstripe-admintweaks@2.4.0
+- pkg:composer/restruct/silverstripe-admintweaks@2.4.1
 - pkg:composer/restruct/silverstripe-admintweaks@3.0.0
 - pkg:composer/restruct/silverstripe-admintweaks@3.0.1
 - pkg:composer/restruct/silverstripe-admintweaks@3.0.2
@@ -89,6 +90,8 @@
 - pkg:composer/restruct/silverstripe-admintweaks@3.30.0
 - pkg:composer/restruct/silverstripe-admintweaks@3.31.0
 - pkg:composer/restruct/silverstripe-admintweaks@3.31.1
+- pkg:composer/restruct/silverstripe-admintweaks@3.32.0
+- pkg:composer/restruct/silverstripe-admintweaks@3.32.1
 - pkg:composer/restruct/silverstripe-admintweaks@3.4.0
 - pkg:composer/restruct/silverstripe-admintweaks@3.4.1
 - pkg:composer/restruct/silverstripe-admintweaks@3.4.2
@@ -115,6 +118,13 @@
 - pkg:composer/restruct/silverstripe-admintweaks@4.12.1
 - pkg:composer/restruct/silverstripe-admintweaks@4.12.2
 - pkg:composer/restruct/silverstripe-admintweaks@4.12.3
+- pkg:composer/restruct/silverstripe-admintweaks@4.13.0
+- pkg:composer/restruct/silverstripe-admintweaks@4.14.0
+- pkg:composer/restruct/silverstripe-admintweaks@4.14.1
+- pkg:composer/restruct/silverstripe-admintweaks@4.15.0
+- pkg:composer/restruct/silverstripe-admintweaks@4.16.0
+- pkg:composer/restruct/silverstripe-admintweaks@4.16.1
+- pkg:composer/restruct/silverstripe-admintweaks@4.16.2
 - pkg:composer/restruct/silverstripe-admintweaks@4.2.0
 - pkg:composer/restruct/silverstripe-admintweaks@4.2.1
 - pkg:composer/restruct/silverstripe-admintweaks@4.3.0
