@@ -1,1 +1,2 @@
+- pkg:composer/phpnomad/sqlite-integration@1.1.0
 - pkg:composer/phpnomad/sqlite-integration@v1.0.0
