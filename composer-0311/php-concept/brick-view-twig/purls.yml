@@ -8,3 +8,5 @@
 - pkg:composer/php-concept/brick-view-twig@v2.1.0
 - pkg:composer/php-concept/brick-view-twig@v2.1.1
 - pkg:composer/php-concept/brick-view-twig@v3.0.0
+- pkg:composer/php-concept/brick-view-twig@v3.0.1
+- pkg:composer/php-concept/brick-view-twig@v3.0.2
