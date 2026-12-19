@@ -1,3 +1,9 @@
+- pkg:composer/qiick/laravel-outbound@1.0.0-rc.1
+- pkg:composer/qiick/laravel-outbound@1.0.0-rc.2
 - pkg:composer/qiick/laravel-outbound@v0.1.0
 - pkg:composer/qiick/laravel-outbound@v0.1.1
 - pkg:composer/qiick/laravel-outbound@v0.2.0-beta.1
+- pkg:composer/qiick/laravel-outbound@v0.2.0-beta.2
+- pkg:composer/qiick/laravel-outbound@v0.2.0-beta.3
+- pkg:composer/qiick/laravel-outbound@v0.2.0-beta.4
+- pkg:composer/qiick/laravel-outbound@v0.2.0-beta.5

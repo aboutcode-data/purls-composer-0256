@@ -1,0 +1,4 @@
+- pkg:composer/qiick/laravel-audit@v0.1.0-beta.1
+- pkg:composer/qiick/laravel-audit@v0.1.0-beta.2
+- pkg:composer/qiick/laravel-audit@v1.0.0-rc.1
+- pkg:composer/qiick/laravel-audit@v1.0.0-rc.2
