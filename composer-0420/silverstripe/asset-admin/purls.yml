@@ -183,3 +183,5 @@
 - pkg:composer/silverstripe/asset-admin@3.3.0-beta1
 - pkg:composer/silverstripe/asset-admin@3.3.0-rc1
 - pkg:composer/silverstripe/asset-admin@3.3.1
+- pkg:composer/silverstripe/asset-admin@3.3.2
+- pkg:composer/silverstripe/asset-admin@3.3.3
