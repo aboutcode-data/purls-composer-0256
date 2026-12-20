@@ -39,3 +39,13 @@
 - pkg:composer/shedeza/sybase-orm@v4.3.4
 - pkg:composer/shedeza/sybase-orm@v4.3.5
 - pkg:composer/shedeza/sybase-orm@v4.3.6
+- pkg:composer/shedeza/sybase-orm@v4.4.0
+- pkg:composer/shedeza/sybase-orm@v4.4.1
+- pkg:composer/shedeza/sybase-orm@v4.5.0
+- pkg:composer/shedeza/sybase-orm@v4.5.1
+- pkg:composer/shedeza/sybase-orm@v4.6.0
+- pkg:composer/shedeza/sybase-orm@v5.0.0
+- pkg:composer/shedeza/sybase-orm@v5.1.0
+- pkg:composer/shedeza/sybase-orm@v5.1.1
+- pkg:composer/shedeza/sybase-orm@v5.2.0
+- pkg:composer/shedeza/sybase-orm@v5.2.1
