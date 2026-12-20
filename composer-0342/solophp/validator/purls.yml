@@ -25,3 +25,4 @@
 - pkg:composer/solophp/validator@v4.1.0
 - pkg:composer/solophp/validator@v4.2.0
 - pkg:composer/solophp/validator@v4.3.0
+- pkg:composer/solophp/validator@v4.4.0

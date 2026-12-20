@@ -12,3 +12,5 @@
 - pkg:composer/solophp/repository@v1.5.0
 - pkg:composer/solophp/repository@v1.6.0
 - pkg:composer/solophp/repository@v1.7.0
+- pkg:composer/solophp/repository@v2.0.0
+- pkg:composer/solophp/repository@v2.0.1

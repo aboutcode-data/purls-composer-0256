@@ -12,3 +12,5 @@
 - pkg:composer/solophp/router@v3.5.0
 - pkg:composer/solophp/router@v4.0.0
 - pkg:composer/solophp/router@v4.1.0
+- pkg:composer/solophp/router@v4.2.0
+- pkg:composer/solophp/router@v4.3.0
