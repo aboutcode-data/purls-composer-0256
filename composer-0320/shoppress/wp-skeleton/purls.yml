@@ -10,3 +10,6 @@
 - pkg:composer/shoppress/wp-skeleton@v4
 - pkg:composer/shoppress/wp-skeleton@v5
 - pkg:composer/shoppress/wp-skeleton@v6
+- pkg:composer/shoppress/wp-skeleton@v7
+- pkg:composer/shoppress/wp-skeleton@v8
+- pkg:composer/shoppress/wp-skeleton@v9

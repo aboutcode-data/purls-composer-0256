@@ -4,6 +4,7 @@
 - pkg:composer/shopware/paypal-sdk@v1.10.0
 - pkg:composer/shopware/paypal-sdk@v1.11.0
 - pkg:composer/shopware/paypal-sdk@v1.11.1
+- pkg:composer/shopware/paypal-sdk@v1.12.0
 - pkg:composer/shopware/paypal-sdk@v1.2.0
 - pkg:composer/shopware/paypal-sdk@v1.2.1
 - pkg:composer/shopware/paypal-sdk@v1.2.2
@@ -24,6 +25,7 @@
 - pkg:composer/shopware/paypal-sdk@v2.0.0
 - pkg:composer/shopware/paypal-sdk@v2.0.1
 - pkg:composer/shopware/paypal-sdk@v2.1.0
+- pkg:composer/shopware/paypal-sdk@v2.10.0
 - pkg:composer/shopware/paypal-sdk@v2.2.0
 - pkg:composer/shopware/paypal-sdk@v2.3.0
 - pkg:composer/shopware/paypal-sdk@v2.4.0
@@ -34,3 +36,4 @@
 - pkg:composer/shopware/paypal-sdk@v2.8.0
 - pkg:composer/shopware/paypal-sdk@v2.9.0
 - pkg:composer/shopware/paypal-sdk@v2.9.1
+- pkg:composer/shopware/paypal-sdk@v3.0.0
