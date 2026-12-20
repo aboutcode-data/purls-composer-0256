@@ -230,6 +230,9 @@
 - pkg:composer/sgalinski/sg-forms@7.6.0
 - pkg:composer/sgalinski/sg-forms@7.7.0
 - pkg:composer/sgalinski/sg-forms@7.7.1
+- pkg:composer/sgalinski/sg-forms@7.8.0
+- pkg:composer/sgalinski/sg-forms@7.8.1
+- pkg:composer/sgalinski/sg-forms@7.9.0
 - pkg:composer/sgalinski/sg-forms@8.0.0
 - pkg:composer/sgalinski/sg-forms@8.0.1
 - pkg:composer/sgalinski/sg-forms@8.0.2
@@ -250,3 +253,7 @@
 - pkg:composer/sgalinski/sg-forms@8.3.4
 - pkg:composer/sgalinski/sg-forms@8.3.5
 - pkg:composer/sgalinski/sg-forms@8.3.6
+- pkg:composer/sgalinski/sg-forms@8.4.0
+- pkg:composer/sgalinski/sg-forms@8.4.1
+- pkg:composer/sgalinski/sg-forms@8.5.0
+- pkg:composer/sgalinski/sg-forms@8.5.1
