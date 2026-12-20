@@ -132,6 +132,7 @@
 - pkg:composer/php-extended/php-db-schema-interface@9.7.35
 - pkg:composer/php-extended/php-db-schema-interface@9.7.36
 - pkg:composer/php-extended/php-db-schema-interface@9.7.37
+- pkg:composer/php-extended/php-db-schema-interface@9.7.38
 - pkg:composer/php-extended/php-db-schema-interface@9.7.4
 - pkg:composer/php-extended/php-db-schema-interface@9.7.5
 - pkg:composer/php-extended/php-db-schema-interface@9.7.6
