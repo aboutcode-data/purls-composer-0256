@@ -511,6 +511,8 @@
 - pkg:composer/solspace/craft-freeform@5.17.9
 - pkg:composer/solspace/craft-freeform@5.18.0
 - pkg:composer/solspace/craft-freeform@5.18.1
+- pkg:composer/solspace/craft-freeform@5.18.10
+- pkg:composer/solspace/craft-freeform@5.18.11
 - pkg:composer/solspace/craft-freeform@5.18.2
 - pkg:composer/solspace/craft-freeform@5.18.3
 - pkg:composer/solspace/craft-freeform@5.18.4
@@ -518,6 +520,18 @@
 - pkg:composer/solspace/craft-freeform@5.18.6
 - pkg:composer/solspace/craft-freeform@5.18.7
 - pkg:composer/solspace/craft-freeform@5.18.8
+- pkg:composer/solspace/craft-freeform@5.18.9
+- pkg:composer/solspace/craft-freeform@5.19.0
+- pkg:composer/solspace/craft-freeform@5.19.1
+- pkg:composer/solspace/craft-freeform@5.19.10
+- pkg:composer/solspace/craft-freeform@5.19.2
+- pkg:composer/solspace/craft-freeform@5.19.3
+- pkg:composer/solspace/craft-freeform@5.19.4
+- pkg:composer/solspace/craft-freeform@5.19.5
+- pkg:composer/solspace/craft-freeform@5.19.6
+- pkg:composer/solspace/craft-freeform@5.19.7
+- pkg:composer/solspace/craft-freeform@5.19.8
+- pkg:composer/solspace/craft-freeform@5.19.9
 - pkg:composer/solspace/craft-freeform@5.2.0
 - pkg:composer/solspace/craft-freeform@5.2.1
 - pkg:composer/solspace/craft-freeform@5.2.2
@@ -592,3 +606,5 @@
 - pkg:composer/solspace/craft-freeform@6.0.0-beta.5
 - pkg:composer/solspace/craft-freeform@6.0.0-beta.6
 - pkg:composer/solspace/craft-freeform@6.0.0-beta.7
+- pkg:composer/solspace/craft-freeform@6.0.0-beta.8
+- pkg:composer/solspace/craft-freeform@6.0.0-beta.9
