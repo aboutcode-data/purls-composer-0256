@@ -12,3 +12,4 @@
 - pkg:composer/smartbees/coding-standards-drupal@2.4.0
 - pkg:composer/smartbees/coding-standards-drupal@2.5.0
 - pkg:composer/smartbees/coding-standards-drupal@2.6.0
+- pkg:composer/smartbees/coding-standards-drupal@3.0.0
