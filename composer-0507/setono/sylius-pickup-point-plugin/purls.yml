@@ -23,3 +23,4 @@
 - pkg:composer/setono/sylius-pickup-point-plugin@v1.4.0
 - pkg:composer/setono/sylius-pickup-point-plugin@v1.4.1
 - pkg:composer/setono/sylius-pickup-point-plugin@v2.0.0-alpha
+- pkg:composer/setono/sylius-pickup-point-plugin@v2.0.0-alpha.2
