@@ -10,6 +10,7 @@
 - pkg:composer/rj-nexus/rj-nexus@v1.12.4
 - pkg:composer/rj-nexus/rj-nexus@v1.12.5
 - pkg:composer/rj-nexus/rj-nexus@v1.12.6
+- pkg:composer/rj-nexus/rj-nexus@v1.13.0
 - pkg:composer/rj-nexus/rj-nexus@v1.8.2
 - pkg:composer/rj-nexus/rj-nexus@v1.8.8
 - pkg:composer/rj-nexus/rj-nexus@v1.9.0
