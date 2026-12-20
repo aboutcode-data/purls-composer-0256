@@ -68,6 +68,8 @@
 - pkg:composer/simplesamlphp/xml-security@v1.13.1
 - pkg:composer/simplesamlphp/xml-security@v1.13.10
 - pkg:composer/simplesamlphp/xml-security@v1.13.11
+- pkg:composer/simplesamlphp/xml-security@v1.13.12
+- pkg:composer/simplesamlphp/xml-security@v1.13.13
 - pkg:composer/simplesamlphp/xml-security@v1.13.2
 - pkg:composer/simplesamlphp/xml-security@v1.13.3
 - pkg:composer/simplesamlphp/xml-security@v1.13.4
@@ -135,3 +137,11 @@
 - pkg:composer/simplesamlphp/xml-security@v3.0.1
 - pkg:composer/simplesamlphp/xml-security@v3.1.0
 - pkg:composer/simplesamlphp/xml-security@v3.1.1
+- pkg:composer/simplesamlphp/xml-security@v3.2.0
+- pkg:composer/simplesamlphp/xml-security@v3.2.1
+- pkg:composer/simplesamlphp/xml-security@v3.2.2
+- pkg:composer/simplesamlphp/xml-security@v3.2.3
+- pkg:composer/simplesamlphp/xml-security@v3.2.4
+- pkg:composer/simplesamlphp/xml-security@v3.3.0
+- pkg:composer/simplesamlphp/xml-security@v3.3.1
+- pkg:composer/simplesamlphp/xml-security@v3.3.2
