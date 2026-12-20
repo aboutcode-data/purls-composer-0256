@@ -40,6 +40,11 @@
 - pkg:composer/spatie/simple-excel@3.1.0
 - pkg:composer/spatie/simple-excel@3.10.0
 - pkg:composer/spatie/simple-excel@3.11.0
+- pkg:composer/spatie/simple-excel@3.11.1
+- pkg:composer/spatie/simple-excel@3.11.2
+- pkg:composer/spatie/simple-excel@3.11.3
+- pkg:composer/spatie/simple-excel@3.11.4
+- pkg:composer/spatie/simple-excel@3.11.5
 - pkg:composer/spatie/simple-excel@3.2.0
 - pkg:composer/spatie/simple-excel@3.2.1
 - pkg:composer/spatie/simple-excel@3.3.0
