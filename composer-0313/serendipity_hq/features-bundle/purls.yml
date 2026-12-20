@@ -12,6 +12,7 @@
 - pkg:composer/serendipity_hq/features-bundle@0.12.16
 - pkg:composer/serendipity_hq/features-bundle@0.12.17
 - pkg:composer/serendipity_hq/features-bundle@0.12.18
+- pkg:composer/serendipity_hq/features-bundle@0.12.19
 - pkg:composer/serendipity_hq/features-bundle@0.12.2
 - pkg:composer/serendipity_hq/features-bundle@0.12.3
 - pkg:composer/serendipity_hq/features-bundle@0.12.4
