@@ -23,3 +23,6 @@
 - pkg:composer/samuelreichor/craft-llmify@1.9.0
 - pkg:composer/samuelreichor/craft-llmify@2.0.0
 - pkg:composer/samuelreichor/craft-llmify@2.0.1
+- pkg:composer/samuelreichor/craft-llmify@3.0.0-rc.0
+- pkg:composer/samuelreichor/craft-llmify@3.0.0-rc.1
+- pkg:composer/samuelreichor/craft-llmify@3.0.0-rc.2
