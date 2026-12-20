@@ -32,3 +32,4 @@
 - pkg:composer/sandermuller/package-boost@0.8.1
 - pkg:composer/sandermuller/package-boost@0.9.0
 - pkg:composer/sandermuller/package-boost@1.0.0
+- pkg:composer/sandermuller/package-boost@1.1.0
