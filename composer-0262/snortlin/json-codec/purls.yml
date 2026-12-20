@@ -1,1 +1,2 @@
 - pkg:composer/snortlin/json-codec@1.0.0
+- pkg:composer/snortlin/json-codec@1.0.1
