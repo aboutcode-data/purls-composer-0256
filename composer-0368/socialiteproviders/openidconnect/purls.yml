@@ -1,2 +1,5 @@
 - pkg:composer/socialiteproviders/openidconnect@1.0.0
 - pkg:composer/socialiteproviders/openidconnect@1.0.1
+- pkg:composer/socialiteproviders/openidconnect@1.1.0
+- pkg:composer/socialiteproviders/openidconnect@1.2.0
+- pkg:composer/socialiteproviders/openidconnect@1.3.0
