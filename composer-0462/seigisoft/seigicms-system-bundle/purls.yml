@@ -21,6 +21,8 @@
 - pkg:composer/seigisoft/seigicms-system-bundle@v0.2.5
 - pkg:composer/seigisoft/seigicms-system-bundle@v0.2.6
 - pkg:composer/seigisoft/seigicms-system-bundle@v0.20.0
+- pkg:composer/seigisoft/seigicms-system-bundle@v0.21.0
+- pkg:composer/seigisoft/seigicms-system-bundle@v0.22.0
 - pkg:composer/seigisoft/seigicms-system-bundle@v0.3.0
 - pkg:composer/seigisoft/seigicms-system-bundle@v0.4.0
 - pkg:composer/seigisoft/seigicms-system-bundle@v0.4.1
