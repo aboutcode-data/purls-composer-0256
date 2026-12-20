@@ -70,7 +70,10 @@
 - pkg:composer/sentience/database@v2.36.0
 - pkg:composer/sentience/database@v2.37.0
 - pkg:composer/sentience/database@v2.37.1
+- pkg:composer/sentience/database@v2.38.0
+- pkg:composer/sentience/database@v2.39.0
 - pkg:composer/sentience/database@v2.4.0
+- pkg:composer/sentience/database@v2.40.0
 - pkg:composer/sentience/database@v2.5.0
 - pkg:composer/sentience/database@v2.5.1
 - pkg:composer/sentience/database@v2.5.2

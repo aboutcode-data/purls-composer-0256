@@ -55,6 +55,7 @@
 - pkg:composer/sentdm/sent-dm-php@v0.49.0
 - pkg:composer/sentdm/sent-dm-php@v0.5.0
 - pkg:composer/sentdm/sent-dm-php@v0.50.0
+- pkg:composer/sentdm/sent-dm-php@v0.51.0
 - pkg:composer/sentdm/sent-dm-php@v0.6.0
 - pkg:composer/sentdm/sent-dm-php@v0.6.1
 - pkg:composer/sentdm/sent-dm-php@v0.7.0
