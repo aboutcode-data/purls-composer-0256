@@ -84,6 +84,7 @@
 - pkg:composer/se7enxweb/fieldtype-richtext@v4.6.24
 - pkg:composer/se7enxweb/fieldtype-richtext@v4.6.25
 - pkg:composer/se7enxweb/fieldtype-richtext@v4.6.3
+- pkg:composer/se7enxweb/fieldtype-richtext@v4.6.33.1
 - pkg:composer/se7enxweb/fieldtype-richtext@v4.6.4
 - pkg:composer/se7enxweb/fieldtype-richtext@v4.6.5
 - pkg:composer/se7enxweb/fieldtype-richtext@v4.6.6
@@ -94,5 +95,7 @@
 - pkg:composer/se7enxweb/fieldtype-richtext@v5.0.0-beta1
 - pkg:composer/se7enxweb/fieldtype-richtext@v5.0.0-rc1
 - pkg:composer/se7enxweb/fieldtype-richtext@v5.0.1
+- pkg:composer/se7enxweb/fieldtype-richtext@v5.0.11.1
 - pkg:composer/se7enxweb/fieldtype-richtext@v5.0.2
 - pkg:composer/se7enxweb/fieldtype-richtext@v5.0.3
+- pkg:composer/se7enxweb/fieldtype-richtext@v6.0.0.1
