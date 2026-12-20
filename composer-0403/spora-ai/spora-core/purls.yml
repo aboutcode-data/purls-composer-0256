@@ -35,6 +35,8 @@
 - pkg:composer/spora-ai/spora-core@v0.34.0
 - pkg:composer/spora-ai/spora-core@v0.34.1
 - pkg:composer/spora-ai/spora-core@v0.36.0
+- pkg:composer/spora-ai/spora-core@v0.37.0
+- pkg:composer/spora-ai/spora-core@v0.38.0
 - pkg:composer/spora-ai/spora-core@v0.4.0
 - pkg:composer/spora-ai/spora-core@v0.4.1
 - pkg:composer/spora-ai/spora-core@v0.4.2

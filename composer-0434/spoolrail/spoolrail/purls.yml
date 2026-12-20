@@ -1,6 +1,13 @@
 - pkg:composer/spoolrail/spoolrail@v0.1.0
+- pkg:composer/spoolrail/spoolrail@v0.10.0
 - pkg:composer/spoolrail/spoolrail@v0.2.0
 - pkg:composer/spoolrail/spoolrail@v0.3.0
 - pkg:composer/spoolrail/spoolrail@v0.4.0
 - pkg:composer/spoolrail/spoolrail@v0.5.0
 - pkg:composer/spoolrail/spoolrail@v0.5.1
+- pkg:composer/spoolrail/spoolrail@v0.5.2
+- pkg:composer/spoolrail/spoolrail@v0.5.3
+- pkg:composer/spoolrail/spoolrail@v0.6.0
+- pkg:composer/spoolrail/spoolrail@v0.7.0
+- pkg:composer/spoolrail/spoolrail@v0.8.0
+- pkg:composer/spoolrail/spoolrail@v0.9.0
