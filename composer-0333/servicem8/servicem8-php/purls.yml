@@ -140,6 +140,7 @@
 - pkg:composer/servicem8/servicem8-php@v1.226.0
 - pkg:composer/servicem8/servicem8-php@v1.227.0
 - pkg:composer/servicem8/servicem8-php@v1.228.0
+- pkg:composer/servicem8/servicem8-php@v1.229.0
 - pkg:composer/servicem8/servicem8-php@v1.23.0
 - pkg:composer/servicem8/servicem8-php@v1.24.0
 - pkg:composer/servicem8/servicem8-php@v1.25.0
