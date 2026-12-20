@@ -16,6 +16,8 @@
 - pkg:composer/spiral/app@4.0.1
 - pkg:composer/spiral/app@4.1.0
 - pkg:composer/spiral/app@4.2.0
+- pkg:composer/spiral/app@4.3.0
+- pkg:composer/spiral/app@4.3.1
 - pkg:composer/spiral/app@v1.0.0
 - pkg:composer/spiral/app@v1.0.1
 - pkg:composer/spiral/app@v1.0.10

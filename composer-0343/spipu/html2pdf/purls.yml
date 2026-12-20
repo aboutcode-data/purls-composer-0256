@@ -19,3 +19,4 @@
 - pkg:composer/spipu/html2pdf@v5.3.1
 - pkg:composer/spipu/html2pdf@v5.3.2
 - pkg:composer/spipu/html2pdf@v5.3.3
+- pkg:composer/spipu/html2pdf@v5.4.0
