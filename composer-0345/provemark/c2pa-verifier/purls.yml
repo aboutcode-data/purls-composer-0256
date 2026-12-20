@@ -11,6 +11,7 @@
 - pkg:composer/provemark/c2pa-verifier@v0.12.1
 - pkg:composer/provemark/c2pa-verifier@v0.13.0
 - pkg:composer/provemark/c2pa-verifier@v0.13.1
+- pkg:composer/provemark/c2pa-verifier@v0.13.2
 - pkg:composer/provemark/c2pa-verifier@v0.2.0
 - pkg:composer/provemark/c2pa-verifier@v0.2.1
 - pkg:composer/provemark/c2pa-verifier@v0.2.2
