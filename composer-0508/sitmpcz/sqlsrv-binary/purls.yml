@@ -1,3 +1,4 @@
 - pkg:composer/sitmpcz/sqlsrv-binary@v1.0.0
 - pkg:composer/sitmpcz/sqlsrv-binary@v2.0.0
 - pkg:composer/sitmpcz/sqlsrv-binary@v2.0.1
+- pkg:composer/sitmpcz/sqlsrv-binary@v2.0.2
