@@ -4,3 +4,4 @@
 - pkg:composer/spryker-feature/merchant-portal-data-import@202606.0
 - pkg:composer/spryker-feature/merchant-portal-data-import@202608.0
 - pkg:composer/spryker-feature/merchant-portal-data-import@202610.0
+- pkg:composer/spryker-feature/merchant-portal-data-import@202612.0
