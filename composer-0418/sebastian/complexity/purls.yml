@@ -10,4 +10,6 @@
 - pkg:composer/sebastian/complexity@4.0.0
 - pkg:composer/sebastian/complexity@4.0.1
 - pkg:composer/sebastian/complexity@5.0.0
+- pkg:composer/sebastian/complexity@5.0.1
 - pkg:composer/sebastian/complexity@6.0.0
+- pkg:composer/sebastian/complexity@6.0.1
