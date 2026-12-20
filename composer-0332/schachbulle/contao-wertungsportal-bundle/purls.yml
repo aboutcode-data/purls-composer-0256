@@ -111,6 +111,12 @@
 - pkg:composer/schachbulle/contao-wertungsportal-bundle@1.60.1
 - pkg:composer/schachbulle/contao-wertungsportal-bundle@1.61.0
 - pkg:composer/schachbulle/contao-wertungsportal-bundle@1.61.1
+- pkg:composer/schachbulle/contao-wertungsportal-bundle@1.62.0
+- pkg:composer/schachbulle/contao-wertungsportal-bundle@1.63.0
+- pkg:composer/schachbulle/contao-wertungsportal-bundle@1.64.0
+- pkg:composer/schachbulle/contao-wertungsportal-bundle@1.64.1
+- pkg:composer/schachbulle/contao-wertungsportal-bundle@1.64.2
+- pkg:composer/schachbulle/contao-wertungsportal-bundle@1.64.3
 - pkg:composer/schachbulle/contao-wertungsportal-bundle@1.7.0
 - pkg:composer/schachbulle/contao-wertungsportal-bundle@1.8.0
 - pkg:composer/schachbulle/contao-wertungsportal-bundle@1.8.1
