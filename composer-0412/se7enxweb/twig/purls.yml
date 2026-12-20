@@ -200,6 +200,7 @@
 - pkg:composer/se7enxweb/twig@v3.11.3
 - pkg:composer/se7enxweb/twig@v3.11.4
 - pkg:composer/se7enxweb/twig@v3.11.5
+- pkg:composer/se7enxweb/twig@v3.11.6
 - pkg:composer/se7enxweb/twig@v3.12.0
 - pkg:composer/se7enxweb/twig@v3.13.0
 - pkg:composer/se7enxweb/twig@v3.14.0
@@ -213,6 +214,7 @@
 - pkg:composer/se7enxweb/twig@v3.19.0
 - pkg:composer/se7enxweb/twig@v3.19.1
 - pkg:composer/se7enxweb/twig@v3.19.2
+- pkg:composer/se7enxweb/twig@v3.19.3
 - pkg:composer/se7enxweb/twig@v3.2.1
 - pkg:composer/se7enxweb/twig@v3.20.0
 - pkg:composer/se7enxweb/twig@v3.21.0
