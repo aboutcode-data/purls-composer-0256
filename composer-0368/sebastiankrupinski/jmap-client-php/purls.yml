@@ -15,3 +15,7 @@
 - pkg:composer/sebastiankrupinski/jmap-client-php@v2.7.2
 - pkg:composer/sebastiankrupinski/jmap-client-php@v2.7.3
 - pkg:composer/sebastiankrupinski/jmap-client-php@v2.7.4
+- pkg:composer/sebastiankrupinski/jmap-client-php@v2.7.5
+- pkg:composer/sebastiankrupinski/jmap-client-php@v2.8.0
+- pkg:composer/sebastiankrupinski/jmap-client-php@v2.8.1
+- pkg:composer/sebastiankrupinski/jmap-client-php@v2.9.0
