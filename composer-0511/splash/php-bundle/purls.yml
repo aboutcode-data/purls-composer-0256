@@ -19,3 +19,7 @@
 - pkg:composer/splash/php-bundle@3.2.0
 - pkg:composer/splash/php-bundle@3.2.1
 - pkg:composer/splash/php-bundle@3.2.2
+- pkg:composer/splash/php-bundle@3.2.3
+- pkg:composer/splash/php-bundle@3.2.4
+- pkg:composer/splash/php-bundle@3.2.5
+- pkg:composer/splash/php-bundle@3.3.0
