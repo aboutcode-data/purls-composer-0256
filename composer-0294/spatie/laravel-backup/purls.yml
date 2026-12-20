@@ -16,6 +16,12 @@
 - pkg:composer/spatie/laravel-backup@10.3.3
 - pkg:composer/spatie/laravel-backup@10.4.0
 - pkg:composer/spatie/laravel-backup@10.5.0
+- pkg:composer/spatie/laravel-backup@10.5.1
+- pkg:composer/spatie/laravel-backup@10.5.2
+- pkg:composer/spatie/laravel-backup@10.5.3
+- pkg:composer/spatie/laravel-backup@10.5.4
+- pkg:composer/spatie/laravel-backup@10.5.5
+- pkg:composer/spatie/laravel-backup@10.5.6
 - pkg:composer/spatie/laravel-backup@2.0.0
 - pkg:composer/spatie/laravel-backup@2.0.1
 - pkg:composer/spatie/laravel-backup@2.0.2
