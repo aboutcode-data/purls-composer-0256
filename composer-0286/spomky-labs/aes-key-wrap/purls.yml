@@ -16,3 +16,4 @@
 - pkg:composer/spomky-labs/aes-key-wrap@v5.0.0
 - pkg:composer/spomky-labs/aes-key-wrap@v6.0.0
 - pkg:composer/spomky-labs/aes-key-wrap@v7.0.0
+- pkg:composer/spomky-labs/aes-key-wrap@v7.0.1
