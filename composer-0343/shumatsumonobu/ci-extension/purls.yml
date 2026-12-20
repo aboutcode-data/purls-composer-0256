@@ -227,3 +227,4 @@
 - pkg:composer/shumatsumonobu/ci-extension@v5.0.8
 - pkg:composer/shumatsumonobu/ci-extension@v5.0.9
 - pkg:composer/shumatsumonobu/ci-extension@v6.0.0
+- pkg:composer/shumatsumonobu/ci-extension@v6.0.1
