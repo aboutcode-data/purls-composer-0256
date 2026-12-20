@@ -24,3 +24,5 @@
 - pkg:composer/sirix/mezzio-routing-attributes@1.4.2
 - pkg:composer/sirix/mezzio-routing-attributes@1.4.3
 - pkg:composer/sirix/mezzio-routing-attributes@1.5.0
+- pkg:composer/sirix/mezzio-routing-attributes@1.6.0
+- pkg:composer/sirix/mezzio-routing-attributes@2.0.0
