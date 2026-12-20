@@ -23,3 +23,5 @@
 - pkg:composer/spryker-shop/date-time-configurator-page-example@0.7.3
 - pkg:composer/spryker-shop/date-time-configurator-page-example@0.7.4
 - pkg:composer/spryker-shop/date-time-configurator-page-example@0.7.5
+- pkg:composer/spryker-shop/date-time-configurator-page-example@0.8.0
+- pkg:composer/spryker-shop/date-time-configurator-page-example@0.8.1

@@ -200,3 +200,5 @@
 - pkg:composer/spryker-shop/customer-page@2.91.0
 - pkg:composer/spryker-shop/customer-page@2.92.0
 - pkg:composer/spryker-shop/customer-page@2.93.0
+- pkg:composer/spryker-shop/customer-page@2.94.0
+- pkg:composer/spryker-shop/customer-page@2.95.0
