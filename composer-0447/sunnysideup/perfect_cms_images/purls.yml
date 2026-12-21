@@ -22,6 +22,9 @@
 - pkg:composer/sunnysideup/perfect_cms_images@14.0.0
 - pkg:composer/sunnysideup/perfect_cms_images@15.0.0
 - pkg:composer/sunnysideup/perfect_cms_images@16.0.0
+- pkg:composer/sunnysideup/perfect_cms_images@16.1.0
+- pkg:composer/sunnysideup/perfect_cms_images@16.1.1
+- pkg:composer/sunnysideup/perfect_cms_images@17.0.0
 - pkg:composer/sunnysideup/perfect_cms_images@2.0.0
 - pkg:composer/sunnysideup/perfect_cms_images@3.0.0
 - pkg:composer/sunnysideup/perfect_cms_images@3.0.1
