@@ -29,3 +29,4 @@
 - pkg:composer/stixx/openapi-command-bundle@0.7.0
 - pkg:composer/stixx/openapi-command-bundle@0.8.0
 - pkg:composer/stixx/openapi-command-bundle@0.9.0
+- pkg:composer/stixx/openapi-command-bundle@1.0.0
