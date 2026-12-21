@@ -27,3 +27,4 @@
 - pkg:composer/ready2order/user-agent-parser@v2.0.0
 - pkg:composer/ready2order/user-agent-parser@v2.1.0
 - pkg:composer/ready2order/user-agent-parser@v3.0
+- pkg:composer/ready2order/user-agent-parser@v3.2
