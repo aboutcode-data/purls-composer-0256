@@ -1,6 +1,7 @@
 - pkg:composer/spryker/product-set@1.0.0
 - pkg:composer/spryker/product-set@1.1.0
 - pkg:composer/spryker/product-set@1.1.1
+- pkg:composer/spryker/product-set@1.10.0
 - pkg:composer/spryker/product-set@1.2.0
 - pkg:composer/spryker/product-set@1.2.1
 - pkg:composer/spryker/product-set@1.2.2
