@@ -14,6 +14,8 @@
 - pkg:composer/pontedilana/php-weasyprint@1.5.0
 - pkg:composer/pontedilana/php-weasyprint@2.0.0
 - pkg:composer/pontedilana/php-weasyprint@2.1.0
+- pkg:composer/pontedilana/php-weasyprint@2.10.0
+- pkg:composer/pontedilana/php-weasyprint@2.10.1
 - pkg:composer/pontedilana/php-weasyprint@2.2.0
 - pkg:composer/pontedilana/php-weasyprint@2.3.0
 - pkg:composer/pontedilana/php-weasyprint@2.4.0
@@ -24,3 +26,4 @@
 - pkg:composer/pontedilana/php-weasyprint@2.8.0
 - pkg:composer/pontedilana/php-weasyprint@2.8.1
 - pkg:composer/pontedilana/php-weasyprint@2.9.0
+- pkg:composer/pontedilana/php-weasyprint@2.9.1
