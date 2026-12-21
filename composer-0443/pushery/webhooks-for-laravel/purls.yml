@@ -92,6 +92,7 @@
 - pkg:composer/pushery/webhooks-for-laravel@v3.42.0
 - pkg:composer/pushery/webhooks-for-laravel@v3.43.0
 - pkg:composer/pushery/webhooks-for-laravel@v3.44.0
+- pkg:composer/pushery/webhooks-for-laravel@v3.45.0
 - pkg:composer/pushery/webhooks-for-laravel@v3.5.0
 - pkg:composer/pushery/webhooks-for-laravel@v3.5.1
 - pkg:composer/pushery/webhooks-for-laravel@v3.5.2
