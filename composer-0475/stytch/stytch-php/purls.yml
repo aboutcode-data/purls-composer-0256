@@ -13,3 +13,5 @@
 - pkg:composer/stytch/stytch-php@v2.0.0-alpha.2
 - pkg:composer/stytch/stytch-php@v3.0.0
 - pkg:composer/stytch/stytch-php@v3.1.0
+- pkg:composer/stytch/stytch-php@v3.1.1
+- pkg:composer/stytch/stytch-php@v3.1.2

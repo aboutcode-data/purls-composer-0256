@@ -27,6 +27,8 @@
 - pkg:composer/su-sws/stanford_media@11.5.3
 - pkg:composer/su-sws/stanford_media@11.5.4
 - pkg:composer/su-sws/stanford_media@11.5.5
+- pkg:composer/su-sws/stanford_media@11.5.6
+- pkg:composer/su-sws/stanford_media@11.5.7
 - pkg:composer/su-sws/stanford_media@8.2.0
 - pkg:composer/su-sws/stanford_media@8.2.0-alpha.1
 - pkg:composer/su-sws/stanford_media@8.2.0-alpha.2
