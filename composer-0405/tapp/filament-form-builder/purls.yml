@@ -37,3 +37,5 @@
 - pkg:composer/tapp/filament-form-builder@v4.3.6
 - pkg:composer/tapp/filament-form-builder@v4.3.7
 - pkg:composer/tapp/filament-form-builder@v4.4.0
+- pkg:composer/tapp/filament-form-builder@v4.5.0
+- pkg:composer/tapp/filament-form-builder@v4.6.0
