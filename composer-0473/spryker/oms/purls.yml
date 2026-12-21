@@ -94,6 +94,8 @@
 - pkg:composer/spryker/oms@11.55.0
 - pkg:composer/spryker/oms@11.55.1
 - pkg:composer/spryker/oms@11.55.2
+- pkg:composer/spryker/oms@11.55.3
+- pkg:composer/spryker/oms@11.56.0
 - pkg:composer/spryker/oms@11.6.0
 - pkg:composer/spryker/oms@11.7.0
 - pkg:composer/spryker/oms@11.8.0
