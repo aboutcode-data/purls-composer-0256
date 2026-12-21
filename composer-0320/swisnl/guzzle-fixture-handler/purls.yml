@@ -5,3 +5,4 @@
 - pkg:composer/swisnl/guzzle-fixture-handler@2.2.0
 - pkg:composer/swisnl/guzzle-fixture-handler@2.3.0
 - pkg:composer/swisnl/guzzle-fixture-handler@3.0.0
+- pkg:composer/swisnl/guzzle-fixture-handler@4.0.0
