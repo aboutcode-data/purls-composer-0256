@@ -1,5 +1,6 @@
 - pkg:composer/staabm/password_exposed@5.0
 - pkg:composer/staabm/password_exposed@5.0.1
+- pkg:composer/staabm/password_exposed@5.1
 - pkg:composer/staabm/password_exposed@v1.0.0
 - pkg:composer/staabm/password_exposed@v1.0.1
 - pkg:composer/staabm/password_exposed@v2.0.0
