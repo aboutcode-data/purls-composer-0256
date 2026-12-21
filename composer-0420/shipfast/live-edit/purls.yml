@@ -366,6 +366,8 @@
 - pkg:composer/shipfast/live-edit@v0.26.18
 - pkg:composer/shipfast/live-edit@v0.26.19
 - pkg:composer/shipfast/live-edit@v0.26.2
+- pkg:composer/shipfast/live-edit@v0.26.20
+- pkg:composer/shipfast/live-edit@v0.26.21
 - pkg:composer/shipfast/live-edit@v0.26.3
 - pkg:composer/shipfast/live-edit@v0.26.4
 - pkg:composer/shipfast/live-edit@v0.26.5
