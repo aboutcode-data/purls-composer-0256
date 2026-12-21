@@ -7,6 +7,7 @@
 - pkg:composer/suarez/laravel-utm-parameter@10.1.0
 - pkg:composer/suarez/laravel-utm-parameter@10.1.2
 - pkg:composer/suarez/laravel-utm-parameter@10.1.3
+- pkg:composer/suarez/laravel-utm-parameter@10.2.0
 - pkg:composer/suarez/laravel-utm-parameter@11.0.0
 - pkg:composer/suarez/laravel-utm-parameter@11.0.1
 - pkg:composer/suarez/laravel-utm-parameter@11.0.2
@@ -14,10 +15,15 @@
 - pkg:composer/suarez/laravel-utm-parameter@11.0.4
 - pkg:composer/suarez/laravel-utm-parameter@11.1.0
 - pkg:composer/suarez/laravel-utm-parameter@11.1.1
+- pkg:composer/suarez/laravel-utm-parameter@11.2.0
 - pkg:composer/suarez/laravel-utm-parameter@12.0.0
+- pkg:composer/suarez/laravel-utm-parameter@12.1.0
 - pkg:composer/suarez/laravel-utm-parameter@13.0.0
 - pkg:composer/suarez/laravel-utm-parameter@13.1.0
+- pkg:composer/suarez/laravel-utm-parameter@13.2.0
 - pkg:composer/suarez/laravel-utm-parameter@8.0
+- pkg:composer/suarez/laravel-utm-parameter@8.1.0
 - pkg:composer/suarez/laravel-utm-parameter@9.0.0
 - pkg:composer/suarez/laravel-utm-parameter@9.1.0
 - pkg:composer/suarez/laravel-utm-parameter@9.1.1
+- pkg:composer/suarez/laravel-utm-parameter@9.2.0
