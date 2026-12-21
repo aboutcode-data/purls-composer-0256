@@ -5,6 +5,7 @@
 - pkg:composer/teapot/status-code@2.3.0
 - pkg:composer/teapot/status-code@2.4.0
 - pkg:composer/teapot/status-code@2.5.0
+- pkg:composer/teapot/status-code@2.6.0
 - pkg:composer/teapot/status-code@v1.0.0
 - pkg:composer/teapot/status-code@v1.0.1
 - pkg:composer/teapot/status-code@v1.0.2
