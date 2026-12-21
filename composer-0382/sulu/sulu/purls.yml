@@ -361,7 +361,9 @@
 - pkg:composer/sulu/sulu@2.6.26
 - pkg:composer/sulu/sulu@2.6.27
 - pkg:composer/sulu/sulu@2.6.28
+- pkg:composer/sulu/sulu@2.6.29
 - pkg:composer/sulu/sulu@2.6.3
+- pkg:composer/sulu/sulu@2.6.30
 - pkg:composer/sulu/sulu@2.6.4
 - pkg:composer/sulu/sulu@2.6.5
 - pkg:composer/sulu/sulu@2.6.6
@@ -383,6 +385,8 @@
 - pkg:composer/sulu/sulu@3.0.1
 - pkg:composer/sulu/sulu@3.0.10
 - pkg:composer/sulu/sulu@3.0.11
+- pkg:composer/sulu/sulu@3.0.12
+- pkg:composer/sulu/sulu@3.0.13
 - pkg:composer/sulu/sulu@3.0.2
 - pkg:composer/sulu/sulu@3.0.3
 - pkg:composer/sulu/sulu@3.0.4
@@ -391,4 +395,6 @@
 - pkg:composer/sulu/sulu@3.0.7
 - pkg:composer/sulu/sulu@3.0.8
 - pkg:composer/sulu/sulu@3.0.9
+- pkg:composer/sulu/sulu@3.1.0
+- pkg:composer/sulu/sulu@3.1.0-RC1
 - pkg:composer/sulu/sulu@3.1.0-alpha1
