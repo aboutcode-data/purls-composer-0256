@@ -33,3 +33,4 @@
 - pkg:composer/squirrelphp/queries@v1.3
 - pkg:composer/squirrelphp/queries@v2.0
 - pkg:composer/squirrelphp/queries@v2.1
+- pkg:composer/squirrelphp/queries@v2.2
