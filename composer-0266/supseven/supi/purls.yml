@@ -25,6 +25,7 @@
 - pkg:composer/supseven/supi@v10.0.2
 - pkg:composer/supseven/supi@v10.0.3
 - pkg:composer/supseven/supi@v10.0.4
+- pkg:composer/supseven/supi@v10.0.5
 - pkg:composer/supseven/supi@v2.0.0
 - pkg:composer/supseven/supi@v2.0.1
 - pkg:composer/supseven/supi@v2.0.10
@@ -131,6 +132,7 @@
 - pkg:composer/supseven/supi@v8.0.4
 - pkg:composer/supseven/supi@v8.0.5
 - pkg:composer/supseven/supi@v8.0.6
+- pkg:composer/supseven/supi@v8.1.0
 - pkg:composer/supseven/supi@v9.0.0
 - pkg:composer/supseven/supi@v9.0.1
 - pkg:composer/supseven/supi@v9.0.2
