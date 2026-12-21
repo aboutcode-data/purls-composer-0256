@@ -2,3 +2,4 @@
 - pkg:composer/sympress/doctrine-fixtures-bundle@v1.1.0
 - pkg:composer/sympress/doctrine-fixtures-bundle@v1.1.1
 - pkg:composer/sympress/doctrine-fixtures-bundle@v1.1.2
+- pkg:composer/sympress/doctrine-fixtures-bundle@v1.1.3
