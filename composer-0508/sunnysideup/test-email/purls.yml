@@ -11,3 +11,6 @@
 - pkg:composer/sunnysideup/test-email@4.0.2
 - pkg:composer/sunnysideup/test-email@5.0.0
 - pkg:composer/sunnysideup/test-email@5.0.1
+- pkg:composer/sunnysideup/test-email@5.0.2
+- pkg:composer/sunnysideup/test-email@5.0.3
+- pkg:composer/sunnysideup/test-email@6.0.0
