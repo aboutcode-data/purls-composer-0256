@@ -149,6 +149,7 @@
 - pkg:composer/survos/data-bundle@2.43.0
 - pkg:composer/survos/data-bundle@2.45.49
 - pkg:composer/survos/data-bundle@2.45.60
+- pkg:composer/survos/data-bundle@2.46.5
 - pkg:composer/survos/data-bundle@2.5.0
 - pkg:composer/survos/data-bundle@2.5.1
 - pkg:composer/survos/data-bundle@2.5.2
