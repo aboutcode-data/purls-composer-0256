@@ -9,6 +9,8 @@
 - pkg:composer/team-nifty-gmbh/flux-license@v1.2.2
 - pkg:composer/team-nifty-gmbh/flux-license@v2.0.0
 - pkg:composer/team-nifty-gmbh/flux-license@v2.1.0
+- pkg:composer/team-nifty-gmbh/flux-license@v2.10.0
+- pkg:composer/team-nifty-gmbh/flux-license@v2.11.0
 - pkg:composer/team-nifty-gmbh/flux-license@v2.2.0
 - pkg:composer/team-nifty-gmbh/flux-license@v2.3.0
 - pkg:composer/team-nifty-gmbh/flux-license@v2.4.0
@@ -20,3 +22,5 @@
 - pkg:composer/team-nifty-gmbh/flux-license@v2.7.0
 - pkg:composer/team-nifty-gmbh/flux-license@v2.7.1
 - pkg:composer/team-nifty-gmbh/flux-license@v2.8.0
+- pkg:composer/team-nifty-gmbh/flux-license@v2.8.1
+- pkg:composer/team-nifty-gmbh/flux-license@v2.9.0
