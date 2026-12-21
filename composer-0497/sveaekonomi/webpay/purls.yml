@@ -34,3 +34,4 @@
 - pkg:composer/sveaekonomi/webpay@3.7.0
 - pkg:composer/sveaekonomi/webpay@3.8.0
 - pkg:composer/sveaekonomi/webpay@3.9.0
+- pkg:composer/sveaekonomi/webpay@4.0.0
