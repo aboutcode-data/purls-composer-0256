@@ -1,2 +1,4 @@
 - pkg:composer/se7enxweb/psr-http-message-bridge@v1.2.1
 - pkg:composer/se7enxweb/psr-http-message-bridge@v2.3.2
+- pkg:composer/se7enxweb/psr-http-message-bridge@v2.3.3
+- pkg:composer/se7enxweb/psr-http-message-bridge@v2.3.4
