@@ -1,2 +1,4 @@
 - pkg:composer/symfony/ux-css@v3.7.0
 - pkg:composer/symfony/ux-css@v3.8.0
+- pkg:composer/symfony/ux-css@v3.9.0
+- pkg:composer/symfony/ux-css@v3.9.1

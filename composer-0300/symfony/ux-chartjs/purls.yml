@@ -68,3 +68,4 @@
 - pkg:composer/symfony/ux-chartjs@v3.6.0
 - pkg:composer/symfony/ux-chartjs@v3.7.0
 - pkg:composer/symfony/ux-chartjs@v3.8.0
+- pkg:composer/symfony/ux-chartjs@v3.9.0

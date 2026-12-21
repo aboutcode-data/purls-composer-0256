@@ -692,6 +692,7 @@
 - pkg:composer/symfony/twig-bridge@v7.4.19
 - pkg:composer/symfony/twig-bridge@v7.4.22
 - pkg:composer/symfony/twig-bridge@v7.4.24
+- pkg:composer/symfony/twig-bridge@v7.4.26
 - pkg:composer/symfony/twig-bridge@v7.4.3
 - pkg:composer/symfony/twig-bridge@v7.4.4
 - pkg:composer/symfony/twig-bridge@v7.4.5
@@ -718,10 +719,13 @@
 - pkg:composer/symfony/twig-bridge@v8.1.1
 - pkg:composer/symfony/twig-bridge@v8.1.10
 - pkg:composer/symfony/twig-bridge@v8.1.12
+- pkg:composer/symfony/twig-bridge@v8.1.14
 - pkg:composer/symfony/twig-bridge@v8.1.2
 - pkg:composer/symfony/twig-bridge@v8.1.4
 - pkg:composer/symfony/twig-bridge@v8.1.5
 - pkg:composer/symfony/twig-bridge@v8.1.7
+- pkg:composer/symfony/twig-bridge@v8.2.0
 - pkg:composer/symfony/twig-bridge@v8.2.0-BETA1
 - pkg:composer/symfony/twig-bridge@v8.2.0-BETA2
 - pkg:composer/symfony/twig-bridge@v8.2.0-RC1
+- pkg:composer/symfony/twig-bridge@v8.2.1

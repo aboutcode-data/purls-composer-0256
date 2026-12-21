@@ -46,6 +46,8 @@
 - pkg:composer/symfony/ux-turbo@v2.35.0
 - pkg:composer/symfony/ux-turbo@v2.36.0
 - pkg:composer/symfony/ux-turbo@v2.36.3
+- pkg:composer/symfony/ux-turbo@v2.36.4
+- pkg:composer/symfony/ux-turbo@v2.36.5
 - pkg:composer/symfony/ux-turbo@v2.4.0
 - pkg:composer/symfony/ux-turbo@v2.5.0
 - pkg:composer/symfony/ux-turbo@v2.6.0
@@ -66,3 +68,5 @@
 - pkg:composer/symfony/ux-turbo@v3.6.0
 - pkg:composer/symfony/ux-turbo@v3.7.0
 - pkg:composer/symfony/ux-turbo@v3.8.0
+- pkg:composer/symfony/ux-turbo@v3.9.0
+- pkg:composer/symfony/ux-turbo@v3.9.1
