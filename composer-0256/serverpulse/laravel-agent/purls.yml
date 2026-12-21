@@ -1,4 +1,5 @@
 - pkg:composer/serverpulse/laravel-agent@1.0.3
+- pkg:composer/serverpulse/laravel-agent@1.1.0
 - pkg:composer/serverpulse/laravel-agent@v0.1.0
 - pkg:composer/serverpulse/laravel-agent@v1.0.0
 - pkg:composer/serverpulse/laravel-agent@v1.0.1
