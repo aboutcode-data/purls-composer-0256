@@ -91,6 +91,7 @@
 - pkg:composer/teknoo/east-paas-symfony@5.10.0
 - pkg:composer/teknoo/east-paas-symfony@5.10.1
 - pkg:composer/teknoo/east-paas-symfony@5.11.0
+- pkg:composer/teknoo/east-paas-symfony@5.11.10
 - pkg:composer/teknoo/east-paas-symfony@5.11.2
 - pkg:composer/teknoo/east-paas-symfony@5.11.3
 - pkg:composer/teknoo/east-paas-symfony@5.11.4
