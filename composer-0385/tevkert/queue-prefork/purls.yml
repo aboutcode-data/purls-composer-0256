@@ -8,3 +8,7 @@
 - pkg:composer/tevkert/queue-prefork@v1.1.1
 - pkg:composer/tevkert/queue-prefork@v1.1.2
 - pkg:composer/tevkert/queue-prefork@v1.2.0
+- pkg:composer/tevkert/queue-prefork@v1.3.0
+- pkg:composer/tevkert/queue-prefork@v1.4.0
+- pkg:composer/tevkert/queue-prefork@v1.4.1
+- pkg:composer/tevkert/queue-prefork@v1.5.0
