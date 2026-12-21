@@ -86,6 +86,13 @@
 - pkg:composer/survos/search-bundle@2.45.7
 - pkg:composer/survos/search-bundle@2.45.75
 - pkg:composer/survos/search-bundle@2.45.79
+- pkg:composer/survos/search-bundle@2.47.16
+- pkg:composer/survos/search-bundle@2.47.17
+- pkg:composer/survos/search-bundle@2.47.19
+- pkg:composer/survos/search-bundle@2.47.21
+- pkg:composer/survos/search-bundle@2.47.22
+- pkg:composer/survos/search-bundle@2.47.29
+- pkg:composer/survos/search-bundle@2.47.32
 - pkg:composer/survos/search-bundle@2.5.0
 - pkg:composer/survos/search-bundle@2.5.1
 - pkg:composer/survos/search-bundle@2.5.2
