@@ -78,6 +78,7 @@
 - pkg:composer/sulu/article-bundle@2.6.0
 - pkg:composer/sulu/article-bundle@2.6.1
 - pkg:composer/sulu/article-bundle@2.6.10
+- pkg:composer/sulu/article-bundle@2.6.11
 - pkg:composer/sulu/article-bundle@2.6.2
 - pkg:composer/sulu/article-bundle@2.6.3
 - pkg:composer/sulu/article-bundle@2.6.4
