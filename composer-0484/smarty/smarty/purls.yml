@@ -74,6 +74,10 @@
 - pkg:composer/smarty/smarty@v4.5.8
 - pkg:composer/smarty/smarty@v4.6.0
 - pkg:composer/smarty/smarty@v4.6.1
+- pkg:composer/smarty/smarty@v4.6.2
+- pkg:composer/smarty/smarty@v4.6.3
+- pkg:composer/smarty/smarty@v4.6.4
+- pkg:composer/smarty/smarty@v4.6.5
 - pkg:composer/smarty/smarty@v5.0.0
 - pkg:composer/smarty/smarty@v5.0.0-rc1
 - pkg:composer/smarty/smarty@v5.0.0-rc2
@@ -103,3 +107,7 @@
 - pkg:composer/smarty/smarty@v5.8.5
 - pkg:composer/smarty/smarty@v5.9.0
 - pkg:composer/smarty/smarty@v5.9.1
+- pkg:composer/smarty/smarty@v5.9.2
+- pkg:composer/smarty/smarty@v5.9.3
+- pkg:composer/smarty/smarty@v5.9.4
+- pkg:composer/smarty/smarty@v5.9.5
