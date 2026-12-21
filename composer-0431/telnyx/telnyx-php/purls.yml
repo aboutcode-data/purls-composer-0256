@@ -125,6 +125,10 @@
 - pkg:composer/telnyx/telnyx-php@v7.108.0
 - pkg:composer/telnyx/telnyx-php@v7.109.0
 - pkg:composer/telnyx/telnyx-php@v7.11.0
+- pkg:composer/telnyx/telnyx-php@v7.110.0
+- pkg:composer/telnyx/telnyx-php@v7.111.0
+- pkg:composer/telnyx/telnyx-php@v7.112.0
+- pkg:composer/telnyx/telnyx-php@v7.113.0
 - pkg:composer/telnyx/telnyx-php@v7.12.0
 - pkg:composer/telnyx/telnyx-php@v7.13.0
 - pkg:composer/telnyx/telnyx-php@v7.14.0
