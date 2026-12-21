@@ -123,6 +123,7 @@
 - pkg:composer/spryker/application@3.49.2
 - pkg:composer/spryker/application@3.49.3
 - pkg:composer/spryker/application@3.5.0
+- pkg:composer/spryker/application@3.50.0
 - pkg:composer/spryker/application@3.6.0
 - pkg:composer/spryker/application@3.7.0
 - pkg:composer/spryker/application@3.8.0
