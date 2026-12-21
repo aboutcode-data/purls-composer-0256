@@ -30,3 +30,4 @@
 - pkg:composer/swoole-bundle/z-engine@8.5.0
 - pkg:composer/swoole-bundle/z-engine@8.5.1
 - pkg:composer/swoole-bundle/z-engine@8.5.2
+- pkg:composer/swoole-bundle/z-engine@8.5.3
