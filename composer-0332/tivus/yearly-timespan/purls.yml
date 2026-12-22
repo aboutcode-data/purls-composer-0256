@@ -1,3 +1,5 @@
 - pkg:composer/tivus/yearly-timespan@v1.0.0
 - pkg:composer/tivus/yearly-timespan@v2.0.0
 - pkg:composer/tivus/yearly-timespan@v2.1.0
+- pkg:composer/tivus/yearly-timespan@v3.0.0
+- pkg:composer/tivus/yearly-timespan@v3.0.1
