@@ -27,3 +27,5 @@
 - pkg:composer/thelia/seone-module@1.7.1
 - pkg:composer/thelia/seone-module@1.8.0
 - pkg:composer/thelia/seone-module@1.8.1
+- pkg:composer/thelia/seone-module@1.9.0
+- pkg:composer/thelia/seone-module@1.9.1
