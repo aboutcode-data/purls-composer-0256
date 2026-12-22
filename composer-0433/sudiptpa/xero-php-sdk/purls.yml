@@ -6,3 +6,4 @@
 - pkg:composer/sudiptpa/xero-php-sdk@v4.0.0
 - pkg:composer/sudiptpa/xero-php-sdk@v5.0.0
 - pkg:composer/sudiptpa/xero-php-sdk@v5.1.0
+- pkg:composer/sudiptpa/xero-php-sdk@v6.0.0
