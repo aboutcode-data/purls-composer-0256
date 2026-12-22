@@ -6,3 +6,4 @@
 - pkg:composer/thelia/hook-toolbar-module@1.1.1
 - pkg:composer/thelia/hook-toolbar-module@1.2.0
 - pkg:composer/thelia/hook-toolbar-module@2.0.0
+- pkg:composer/thelia/hook-toolbar-module@3.0.0
