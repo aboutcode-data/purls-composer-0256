@@ -109,6 +109,7 @@
 - pkg:composer/tallcms/cms@4.1.2
 - pkg:composer/tallcms/cms@4.10.0
 - pkg:composer/tallcms/cms@4.10.1
+- pkg:composer/tallcms/cms@4.10.2
 - pkg:composer/tallcms/cms@4.2.0
 - pkg:composer/tallcms/cms@4.2.1
 - pkg:composer/tallcms/cms@4.3.0
