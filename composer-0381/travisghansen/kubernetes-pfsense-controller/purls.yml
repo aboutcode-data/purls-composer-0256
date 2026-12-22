@@ -31,3 +31,5 @@
 - pkg:composer/travisghansen/kubernetes-pfsense-controller@v0.5.7
 - pkg:composer/travisghansen/kubernetes-pfsense-controller@v0.5.8
 - pkg:composer/travisghansen/kubernetes-pfsense-controller@v0.5.9
+- pkg:composer/travisghansen/kubernetes-pfsense-controller@v0.6.0
+- pkg:composer/travisghansen/kubernetes-pfsense-controller@v0.6.1
