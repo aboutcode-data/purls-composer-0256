@@ -14,3 +14,5 @@
 - pkg:composer/touchque-authenticator/php-sdk@v5.4.0
 - pkg:composer/touchque-authenticator/php-sdk@v5.5.0
 - pkg:composer/touchque-authenticator/php-sdk@v6.0.0
+- pkg:composer/touchque-authenticator/php-sdk@v6.1.0
+- pkg:composer/touchque-authenticator/php-sdk@v6.2.0
