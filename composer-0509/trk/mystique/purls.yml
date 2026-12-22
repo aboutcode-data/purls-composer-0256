@@ -1,1 +1,5 @@
 - pkg:composer/trk/mystique@v0.0.22
+- pkg:composer/trk/mystique@v1.0.0
+- pkg:composer/trk/mystique@v1.0.1
+- pkg:composer/trk/mystique@v1.0.2
+- pkg:composer/trk/mystique@v1.0.3
