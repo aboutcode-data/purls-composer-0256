@@ -28,6 +28,8 @@
 - pkg:composer/thieleundklose/autotranslate@v2.10.0
 - pkg:composer/thieleundklose/autotranslate@v2.11.0
 - pkg:composer/thieleundklose/autotranslate@v2.12.0
+- pkg:composer/thieleundklose/autotranslate@v2.13.0
+- pkg:composer/thieleundklose/autotranslate@v2.14.0
 - pkg:composer/thieleundklose/autotranslate@v2.2.0
 - pkg:composer/thieleundklose/autotranslate@v2.2.1
 - pkg:composer/thieleundklose/autotranslate@v2.2.2
@@ -62,3 +64,5 @@
 - pkg:composer/thieleundklose/autotranslate@v3.4.0
 - pkg:composer/thieleundklose/autotranslate@v3.5.0
 - pkg:composer/thieleundklose/autotranslate@v3.6.0
+- pkg:composer/thieleundklose/autotranslate@v3.7.0
+- pkg:composer/thieleundklose/autotranslate@v3.8.0
