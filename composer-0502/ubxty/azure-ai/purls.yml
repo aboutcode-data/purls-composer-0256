@@ -12,3 +12,5 @@
 - pkg:composer/ubxty/azure-ai@2.2.5
 - pkg:composer/ubxty/azure-ai@2.2.6
 - pkg:composer/ubxty/azure-ai@2.2.7
+- pkg:composer/ubxty/azure-ai@2.3.0
+- pkg:composer/ubxty/azure-ai@2.4.0
