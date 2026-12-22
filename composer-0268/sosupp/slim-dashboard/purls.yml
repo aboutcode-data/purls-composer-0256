@@ -117,6 +117,8 @@
 - pkg:composer/sosupp/slim-dashboard@v2.20.0
 - pkg:composer/sosupp/slim-dashboard@v2.20.1
 - pkg:composer/sosupp/slim-dashboard@v2.20.2
+- pkg:composer/sosupp/slim-dashboard@v2.20.3
+- pkg:composer/sosupp/slim-dashboard@v2.20.4
 - pkg:composer/sosupp/slim-dashboard@v2.3.0
 - pkg:composer/sosupp/slim-dashboard@v2.3.1
 - pkg:composer/sosupp/slim-dashboard@v2.3.2
