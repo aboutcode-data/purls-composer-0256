@@ -1,3 +1,5 @@
 - pkg:composer/stepanenko3/nova-image-tags@v1.0.0
 - pkg:composer/stepanenko3/nova-image-tags@v1.0.1
 - pkg:composer/stepanenko3/nova-image-tags@v1.0.2
+- pkg:composer/stepanenko3/nova-image-tags@v2.0.0
+- pkg:composer/stepanenko3/nova-image-tags@v2.0.1
