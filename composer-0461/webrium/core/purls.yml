@@ -105,3 +105,4 @@
 - pkg:composer/webrium/core@5.1.0
 - pkg:composer/webrium/core@5.2.0
 - pkg:composer/webrium/core@5.2.1
+- pkg:composer/webrium/core@5.2.2
