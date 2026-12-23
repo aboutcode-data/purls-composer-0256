@@ -20,3 +20,5 @@
 - pkg:composer/voilab/tctable@1.2.3
 - pkg:composer/voilab/tctable@1.2.4
 - pkg:composer/voilab/tctable@2.0.0
+- pkg:composer/voilab/tctable@3.0.0
+- pkg:composer/voilab/tctable@3.0.1
