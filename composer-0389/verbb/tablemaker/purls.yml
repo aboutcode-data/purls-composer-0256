@@ -47,3 +47,5 @@
 - pkg:composer/verbb/tablemaker@5.1.7
 - pkg:composer/verbb/tablemaker@5.1.8
 - pkg:composer/verbb/tablemaker@5.2.0
+- pkg:composer/verbb/tablemaker@5.2.1
+- pkg:composer/verbb/tablemaker@5.3.0

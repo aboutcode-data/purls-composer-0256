@@ -55,6 +55,7 @@
 - pkg:composer/verbb/gift-voucher@2.7.4
 - pkg:composer/verbb/gift-voucher@2.7.5
 - pkg:composer/verbb/gift-voucher@2.7.6
+- pkg:composer/verbb/gift-voucher@2.7.7
 - pkg:composer/verbb/gift-voucher@3.0.0
 - pkg:composer/verbb/gift-voucher@3.0.0-beta.1
 - pkg:composer/verbb/gift-voucher@3.0.0-beta.2
@@ -75,6 +76,8 @@
 - pkg:composer/verbb/gift-voucher@3.0.22
 - pkg:composer/verbb/gift-voucher@3.0.23
 - pkg:composer/verbb/gift-voucher@3.0.24
+- pkg:composer/verbb/gift-voucher@3.0.25
+- pkg:composer/verbb/gift-voucher@3.0.26
 - pkg:composer/verbb/gift-voucher@3.0.3
 - pkg:composer/verbb/gift-voucher@3.0.4
 - pkg:composer/verbb/gift-voucher@3.0.5
@@ -112,3 +115,6 @@
 - pkg:composer/verbb/gift-voucher@4.0.7
 - pkg:composer/verbb/gift-voucher@4.0.9
 - pkg:composer/verbb/gift-voucher@4.1.0
+- pkg:composer/verbb/gift-voucher@4.1.1
+- pkg:composer/verbb/gift-voucher@4.1.2
+- pkg:composer/verbb/gift-voucher@4.2.0
