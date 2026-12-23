@@ -358,3 +358,7 @@
 - pkg:composer/ukfast/client@v2.9.0
 - pkg:composer/ukfast/client@v3.0.0
 - pkg:composer/ukfast/client@v3.1.0
+- pkg:composer/ukfast/client@v3.1.1
+- pkg:composer/ukfast/client@v3.2.0
+- pkg:composer/ukfast/client@v3.2.1
+- pkg:composer/ukfast/client@v3.3.0
