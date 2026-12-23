@@ -8,3 +8,4 @@
 - pkg:composer/wexample/php-remote@2.0.2
 - pkg:composer/wexample/php-remote@3.0.0
 - pkg:composer/wexample/php-remote@4.0.0
+- pkg:composer/wexample/php-remote@5.0.0

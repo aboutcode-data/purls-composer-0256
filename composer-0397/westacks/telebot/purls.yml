@@ -89,6 +89,8 @@
 - pkg:composer/westacks/telebot@4.10.1
 - pkg:composer/westacks/telebot@4.11.0
 - pkg:composer/westacks/telebot@4.12.0
+- pkg:composer/westacks/telebot@4.12.1
+- pkg:composer/westacks/telebot@4.13.0
 - pkg:composer/westacks/telebot@4.2.0
 - pkg:composer/westacks/telebot@4.2.1
 - pkg:composer/westacks/telebot@4.2.2
