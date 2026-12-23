@@ -32,6 +32,8 @@
 - pkg:composer/torqit/data-importer-extensions-bundle@v5.6.2
 - pkg:composer/torqit/data-importer-extensions-bundle@v5.6.3
 - pkg:composer/torqit/data-importer-extensions-bundle@v5.6.4
+- pkg:composer/torqit/data-importer-extensions-bundle@v5.7.0
+- pkg:composer/torqit/data-importer-extensions-bundle@v5.7.1
 - pkg:composer/torqit/data-importer-extensions-bundle@v6.0.0
 - pkg:composer/torqit/data-importer-extensions-bundle@v6.0.1
 - pkg:composer/torqit/data-importer-extensions-bundle@v6.1.1
@@ -61,3 +63,4 @@
 - pkg:composer/torqit/data-importer-extensions-bundle@v7.0.0
 - pkg:composer/torqit/data-importer-extensions-bundle@v7.1.0
 - pkg:composer/torqit/data-importer-extensions-bundle@v7.1.1
+- pkg:composer/torqit/data-importer-extensions-bundle@v7.2.0
