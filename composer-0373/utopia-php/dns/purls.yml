@@ -46,3 +46,5 @@
 - pkg:composer/utopia-php/dns@3.0.6
 - pkg:composer/utopia-php/dns@3.0.7
 - pkg:composer/utopia-php/dns@3.1.0
+- pkg:composer/utopia-php/dns@3.2.0
+- pkg:composer/utopia-php/dns@3.3.0
