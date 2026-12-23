@@ -587,7 +587,14 @@
 - pkg:composer/vankosoft/application@v1.14.56
 - pkg:composer/vankosoft/application@v1.14.57
 - pkg:composer/vankosoft/application@v1.14.58
+- pkg:composer/vankosoft/application@v1.14.59
 - pkg:composer/vankosoft/application@v1.14.6
+- pkg:composer/vankosoft/application@v1.14.60
+- pkg:composer/vankosoft/application@v1.14.61
+- pkg:composer/vankosoft/application@v1.14.62
+- pkg:composer/vankosoft/application@v1.14.63
+- pkg:composer/vankosoft/application@v1.14.64
+- pkg:composer/vankosoft/application@v1.14.65
 - pkg:composer/vankosoft/application@v1.14.7
 - pkg:composer/vankosoft/application@v1.14.8
 - pkg:composer/vankosoft/application@v1.14.9
