@@ -21,6 +21,7 @@
 - pkg:composer/sunnysideup/webpack_requirements_backend@13.0.0
 - pkg:composer/sunnysideup/webpack_requirements_backend@13.0.1
 - pkg:composer/sunnysideup/webpack_requirements_backend@13.1.0
+- pkg:composer/sunnysideup/webpack_requirements_backend@13.1.1
 - pkg:composer/sunnysideup/webpack_requirements_backend@2.0.0
 - pkg:composer/sunnysideup/webpack_requirements_backend@3.0.0
 - pkg:composer/sunnysideup/webpack_requirements_backend@3.0.1
