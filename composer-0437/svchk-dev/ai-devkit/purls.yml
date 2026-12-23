@@ -3,6 +3,7 @@
 - pkg:composer/svchk-dev/ai-devkit@v0.10.1
 - pkg:composer/svchk-dev/ai-devkit@v0.10.2
 - pkg:composer/svchk-dev/ai-devkit@v0.10.3
+- pkg:composer/svchk-dev/ai-devkit@v0.11.0
 - pkg:composer/svchk-dev/ai-devkit@v0.2.0
 - pkg:composer/svchk-dev/ai-devkit@v0.3.0
 - pkg:composer/svchk-dev/ai-devkit@v0.4.0
