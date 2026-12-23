@@ -20,3 +20,5 @@
 - pkg:composer/stubbedev/laraveld@v2.0.1
 - pkg:composer/stubbedev/laraveld@v2.0.2
 - pkg:composer/stubbedev/laraveld@v2.0.3
+- pkg:composer/stubbedev/laraveld@v2.1.0
+- pkg:composer/stubbedev/laraveld@v2.2.0
