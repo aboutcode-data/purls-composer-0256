@@ -1,2 +1,3 @@
 - pkg:composer/verifyspeed/vs-php@2.0.0
 - pkg:composer/verifyspeed/vs-php@2.1.0
+- pkg:composer/verifyspeed/vs-php@2.2.0
