@@ -37,6 +37,7 @@
 - pkg:composer/weirdan/doctrine-psalm-plugin@v2.12.4
 - pkg:composer/weirdan/doctrine-psalm-plugin@v2.13.0
 - pkg:composer/weirdan/doctrine-psalm-plugin@v2.13.1
+- pkg:composer/weirdan/doctrine-psalm-plugin@v2.13.2
 - pkg:composer/weirdan/doctrine-psalm-plugin@v2.2.0
 - pkg:composer/weirdan/doctrine-psalm-plugin@v2.3.0
 - pkg:composer/weirdan/doctrine-psalm-plugin@v2.4.0
