@@ -28,3 +28,5 @@
 - pkg:composer/webgriffe/newrelic-bundle@2.4.0
 - pkg:composer/webgriffe/newrelic-bundle@2.5.0
 - pkg:composer/webgriffe/newrelic-bundle@3.0.0
+- pkg:composer/webgriffe/newrelic-bundle@v2.5.1
+- pkg:composer/webgriffe/newrelic-bundle@v3.0.1
