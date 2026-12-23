@@ -14,3 +14,4 @@
 - pkg:composer/websk/php-logger@3.0.0
 - pkg:composer/websk/php-logger@4.0.0
 - pkg:composer/websk/php-logger@4.0.1
+- pkg:composer/websk/php-logger@4.0.2
