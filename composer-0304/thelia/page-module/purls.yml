@@ -32,3 +32,5 @@
 - pkg:composer/thelia/page-module@2.2.1
 - pkg:composer/thelia/page-module@2.2.2
 - pkg:composer/thelia/page-module@2.2.3
+- pkg:composer/thelia/page-module@2.2.4
+- pkg:composer/thelia/page-module@2.2.5
