@@ -10,7 +10,11 @@
 - pkg:composer/waxedphp/waxedphp@0.3.16
 - pkg:composer/waxedphp/waxedphp@0.3.17
 - pkg:composer/waxedphp/waxedphp@0.3.18
+- pkg:composer/waxedphp/waxedphp@0.3.19
 - pkg:composer/waxedphp/waxedphp@0.3.2
+- pkg:composer/waxedphp/waxedphp@0.3.20
+- pkg:composer/waxedphp/waxedphp@0.3.21
+- pkg:composer/waxedphp/waxedphp@0.3.22
 - pkg:composer/waxedphp/waxedphp@0.3.3
 - pkg:composer/waxedphp/waxedphp@0.3.5
 - pkg:composer/waxedphp/waxedphp@0.3.6
