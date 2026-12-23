@@ -130,6 +130,7 @@
 - pkg:composer/tecnickcom/tc-lib-pdf-image@3.16.1
 - pkg:composer/tecnickcom/tc-lib-pdf-image@3.16.2
 - pkg:composer/tecnickcom/tc-lib-pdf-image@3.17.0
+- pkg:composer/tecnickcom/tc-lib-pdf-image@3.17.1
 - pkg:composer/tecnickcom/tc-lib-pdf-image@3.2.0
 - pkg:composer/tecnickcom/tc-lib-pdf-image@3.3.0
 - pkg:composer/tecnickcom/tc-lib-pdf-image@3.4.0

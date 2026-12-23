@@ -122,6 +122,7 @@
 - pkg:composer/tecnickcom/tc-lib-pdf-encrypt@2.12.8
 - pkg:composer/tecnickcom/tc-lib-pdf-encrypt@2.12.9
 - pkg:composer/tecnickcom/tc-lib-pdf-encrypt@2.13.0
+- pkg:composer/tecnickcom/tc-lib-pdf-encrypt@2.13.1
 - pkg:composer/tecnickcom/tc-lib-pdf-encrypt@2.2.0
 - pkg:composer/tecnickcom/tc-lib-pdf-encrypt@2.2.1
 - pkg:composer/tecnickcom/tc-lib-pdf-encrypt@2.2.2
