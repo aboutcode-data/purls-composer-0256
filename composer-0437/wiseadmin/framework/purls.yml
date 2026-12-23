@@ -1,4 +1,7 @@
 - pkg:composer/wiseadmin/framework@v1.0.1
+- pkg:composer/wiseadmin/framework@v1.0.10
+- pkg:composer/wiseadmin/framework@v1.0.11
+- pkg:composer/wiseadmin/framework@v1.0.12
 - pkg:composer/wiseadmin/framework@v1.0.2
 - pkg:composer/wiseadmin/framework@v1.0.3
 - pkg:composer/wiseadmin/framework@v1.0.5
