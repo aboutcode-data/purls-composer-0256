@@ -192,6 +192,7 @@
 - pkg:composer/symfony/models-dev@v259.0
 - pkg:composer/symfony/models-dev@v26.0
 - pkg:composer/symfony/models-dev@v260.0
+- pkg:composer/symfony/models-dev@v261.0
 - pkg:composer/symfony/models-dev@v27.0
 - pkg:composer/symfony/models-dev@v28.0
 - pkg:composer/symfony/models-dev@v29.0
