@@ -21,6 +21,7 @@
 - pkg:composer/van-ons/filament-attachment-library@v1.2.3
 - pkg:composer/van-ons/filament-attachment-library@v1.2.4
 - pkg:composer/van-ons/filament-attachment-library@v1.2.5
+- pkg:composer/van-ons/filament-attachment-library@v1.3.0
 - pkg:composer/van-ons/filament-attachment-library@v2.0.0
 - pkg:composer/van-ons/filament-attachment-library@v2.0.0-rc1
 - pkg:composer/van-ons/filament-attachment-library@v2.0.0-rc2
@@ -58,3 +59,4 @@
 - pkg:composer/van-ons/filament-attachment-library@v2.6.0
 - pkg:composer/van-ons/filament-attachment-library@v2.7.0
 - pkg:composer/van-ons/filament-attachment-library@v2.7.1
+- pkg:composer/van-ons/filament-attachment-library@v2.8.0
