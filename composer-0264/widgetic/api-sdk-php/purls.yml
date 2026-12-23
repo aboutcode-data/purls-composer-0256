@@ -1,3 +1,5 @@
 - pkg:composer/widgetic/api-sdk-php@1.11.111
 - pkg:composer/widgetic/api-sdk-php@1.11.151
 - pkg:composer/widgetic/api-sdk-php@1.11.66
+- pkg:composer/widgetic/api-sdk-php@3.10.0
+- pkg:composer/widgetic/api-sdk-php@3.13.3
