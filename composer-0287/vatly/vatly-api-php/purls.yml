@@ -33,8 +33,15 @@
 - pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.39
 - pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.4
 - pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.40
+- pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.41
+- pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.42
+- pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.43
+- pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.44
+- pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.45
+- pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.46
 - pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.5
 - pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.6
 - pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.7
 - pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.8
 - pkg:composer/vatly/vatly-api-php@v0.1.0-alpha.9
+- pkg:composer/vatly/vatly-api-php@v1.0.0
