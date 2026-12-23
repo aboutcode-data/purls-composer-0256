@@ -2,3 +2,4 @@
 - pkg:composer/wearepixel/laravel-quickbooks@2.0.0
 - pkg:composer/wearepixel/laravel-quickbooks@2.0.1
 - pkg:composer/wearepixel/laravel-quickbooks@2.0.2
+- pkg:composer/wearepixel/laravel-quickbooks@v2.1.0
