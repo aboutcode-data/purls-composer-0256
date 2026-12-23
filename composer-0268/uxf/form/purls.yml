@@ -247,6 +247,8 @@
 - pkg:composer/uxf/form@3.90.0
 - pkg:composer/uxf/form@3.91.0
 - pkg:composer/uxf/form@3.91.1
+- pkg:composer/uxf/form@3.93.0
+- pkg:composer/uxf/form@3.94.2
 - pkg:composer/uxf/form@v0.1
 - pkg:composer/uxf/form@v0.2.0
 - pkg:composer/uxf/form@v0.2.1

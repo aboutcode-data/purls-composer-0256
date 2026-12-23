@@ -406,6 +406,11 @@
 - pkg:composer/uxf/cms@3.91.1
 - pkg:composer/uxf/cms@3.91.2
 - pkg:composer/uxf/cms@3.92.0
+- pkg:composer/uxf/cms@3.93.0
+- pkg:composer/uxf/cms@3.94.1
+- pkg:composer/uxf/cms@3.94.2
+- pkg:composer/uxf/cms@3.94.3
+- pkg:composer/uxf/cms@3.94.4
 - pkg:composer/uxf/cms@v0.1
 - pkg:composer/uxf/cms@v0.1.1
 - pkg:composer/uxf/cms@v0.1.2
