@@ -8,3 +8,6 @@
 - pkg:composer/wsrv/client@v1.1.0-rc.1
 - pkg:composer/wsrv/client@v1.1.1
 - pkg:composer/wsrv/client@v1.1.1-rc.1
+- pkg:composer/wsrv/client@v1.2.0
+- pkg:composer/wsrv/client@v1.2.0-rc.1
+- pkg:composer/wsrv/client@v1.2.0-rc.2
