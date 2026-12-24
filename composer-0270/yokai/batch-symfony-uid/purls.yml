@@ -7,3 +7,4 @@
 - pkg:composer/yokai/batch-symfony-uid@0.7.6
 - pkg:composer/yokai/batch-symfony-uid@0.7.7
 - pkg:composer/yokai/batch-symfony-uid@0.8.0
+- pkg:composer/yokai/batch-symfony-uid@0.9.0
