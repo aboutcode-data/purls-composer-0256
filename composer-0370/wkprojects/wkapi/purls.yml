@@ -1,2 +1,8 @@
 - pkg:composer/wkprojects/wkapi@v3.0.0
 - pkg:composer/wkprojects/wkapi@v4.0.0
+- pkg:composer/wkprojects/wkapi@v4.0.1
+- pkg:composer/wkprojects/wkapi@v4.1.0
+- pkg:composer/wkprojects/wkapi@v4.2.0
+- pkg:composer/wkprojects/wkapi@v4.3.0
+- pkg:composer/wkprojects/wkapi@v4.4.0
+- pkg:composer/wkprojects/wkapi@v4.4.1
