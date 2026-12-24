@@ -14,6 +14,9 @@
 - pkg:composer/adachsoft/ai-agent@v0.13.3
 - pkg:composer/adachsoft/ai-agent@v0.14.0
 - pkg:composer/adachsoft/ai-agent@v0.14.1
+- pkg:composer/adachsoft/ai-agent@v0.14.2
+- pkg:composer/adachsoft/ai-agent@v0.14.3
+- pkg:composer/adachsoft/ai-agent@v0.14.4
 - pkg:composer/adachsoft/ai-agent@v0.2.0
 - pkg:composer/adachsoft/ai-agent@v0.2.1
 - pkg:composer/adachsoft/ai-agent@v0.3.0
