@@ -1,2 +1,4 @@
 - pkg:composer/web-token/jwt-rsa15@4.3.0
 - pkg:composer/web-token/jwt-rsa15@4.3.1
+- pkg:composer/web-token/jwt-rsa15@4.3.2
+- pkg:composer/web-token/jwt-rsa15@4.4.0
