@@ -137,6 +137,7 @@
 - pkg:composer/wallet/wallet@2.76.1
 - pkg:composer/wallet/wallet@2.76.2
 - pkg:composer/wallet/wallet@2.77.0
+- pkg:composer/wallet/wallet@2.77.1
 - pkg:composer/wallet/wallet@2.8.0
 - pkg:composer/wallet/wallet@2.8.1
 - pkg:composer/wallet/wallet@2.8.2
