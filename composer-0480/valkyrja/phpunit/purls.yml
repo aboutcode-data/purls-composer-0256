@@ -24,6 +24,7 @@
 - pkg:composer/valkyrja/phpunit@v26.6.108
 - pkg:composer/valkyrja/phpunit@v26.6.109
 - pkg:composer/valkyrja/phpunit@v26.6.11
+- pkg:composer/valkyrja/phpunit@v26.6.110
 - pkg:composer/valkyrja/phpunit@v26.6.12
 - pkg:composer/valkyrja/phpunit@v26.6.13
 - pkg:composer/valkyrja/phpunit@v26.6.14
