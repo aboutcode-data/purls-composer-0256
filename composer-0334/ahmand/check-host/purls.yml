@@ -1,3 +1,5 @@
 - pkg:composer/ahmand/check-host@v0.1
 - pkg:composer/ahmand/check-host@v0.2
 - pkg:composer/ahmand/check-host@v0.3
+- pkg:composer/ahmand/check-host@v0.4
+- pkg:composer/ahmand/check-host@v0.5
