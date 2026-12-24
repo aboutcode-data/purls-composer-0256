@@ -7,3 +7,5 @@
 - pkg:composer/xaron/cloud-firewall@0.1.4.3
 - pkg:composer/xaron/cloud-firewall@0.1.4.4
 - pkg:composer/xaron/cloud-firewall@0.1.4.6
+- pkg:composer/xaron/cloud-firewall@v2.0.0
+- pkg:composer/xaron/cloud-firewall@v2.0.1
