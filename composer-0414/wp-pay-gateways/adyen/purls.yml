@@ -54,3 +54,4 @@
 - pkg:composer/wp-pay-gateways/adyen@v5.0.0
 - pkg:composer/wp-pay-gateways/adyen@v5.0.1
 - pkg:composer/wp-pay-gateways/adyen@v5.1.0
+- pkg:composer/wp-pay-gateways/adyen@v5.1.1
