@@ -26,3 +26,4 @@
 - pkg:composer/zoker/filament-multisite@2.4.2
 - pkg:composer/zoker/filament-multisite@2.5
 - pkg:composer/zoker/filament-multisite@2.5.1
+- pkg:composer/zoker/filament-multisite@2.6.0
