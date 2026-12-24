@@ -1,4 +1,5 @@
 - pkg:composer/yudistira/satusehat-api@1.0
+- pkg:composer/yudistira/satusehat-api@2.2.5
 - pkg:composer/yudistira/satusehat-api@v1.1.0
 - pkg:composer/yudistira/satusehat-api@v1.1.1
 - pkg:composer/yudistira/satusehat-api@v1.1.2
