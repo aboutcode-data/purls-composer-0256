@@ -24,6 +24,8 @@
 - pkg:composer/agnesoft/agdb_api@v0.16.0
 - pkg:composer/agnesoft/agdb_api@v0.16.2
 - pkg:composer/agnesoft/agdb_api@v0.17.0
+- pkg:composer/agnesoft/agdb_api@v0.18.0
+- pkg:composer/agnesoft/agdb_api@v0.18.1
 - pkg:composer/agnesoft/agdb_api@v0.8.0
 - pkg:composer/agnesoft/agdb_api@v0.8.1
 - pkg:composer/agnesoft/agdb_api@v0.8.2
