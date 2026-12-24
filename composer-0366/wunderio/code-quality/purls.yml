@@ -31,3 +31,5 @@
 - pkg:composer/wunderio/code-quality@3.0.0
 - pkg:composer/wunderio/code-quality@3.0.1
 - pkg:composer/wunderio/code-quality@3.0.2
+- pkg:composer/wunderio/code-quality@3.0.3
+- pkg:composer/wunderio/code-quality@4.0.0
