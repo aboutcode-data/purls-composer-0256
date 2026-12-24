@@ -8,3 +8,4 @@
 - pkg:composer/admin9/laravel-oidc-server@v2.0.0
 - pkg:composer/admin9/laravel-oidc-server@v2.0.0-rc.1
 - pkg:composer/admin9/laravel-oidc-server@v2.0.1
+- pkg:composer/admin9/laravel-oidc-server@v2.0.2
