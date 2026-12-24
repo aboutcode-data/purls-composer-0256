@@ -41,6 +41,7 @@
 - pkg:composer/wodby/wodby-sdk-php@4.18.0
 - pkg:composer/wodby/wodby-sdk-php@4.19.0
 - pkg:composer/wodby/wodby-sdk-php@4.2.0
+- pkg:composer/wodby/wodby-sdk-php@4.20.0
 - pkg:composer/wodby/wodby-sdk-php@4.3.0
 - pkg:composer/wodby/wodby-sdk-php@4.4.0
 - pkg:composer/wodby/wodby-sdk-php@4.5.0
