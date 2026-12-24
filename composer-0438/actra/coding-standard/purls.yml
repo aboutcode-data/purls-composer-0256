@@ -50,3 +50,5 @@
 - pkg:composer/actra/coding-standard@v2.5.1
 - pkg:composer/actra/coding-standard@v2.5.2
 - pkg:composer/actra/coding-standard@v2.6.0
+- pkg:composer/actra/coding-standard@v2.7.0
+- pkg:composer/actra/coding-standard@v2.8.0
