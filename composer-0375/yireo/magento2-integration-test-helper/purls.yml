@@ -22,3 +22,4 @@
 - pkg:composer/yireo/magento2-integration-test-helper@0.0.7
 - pkg:composer/yireo/magento2-integration-test-helper@0.0.8
 - pkg:composer/yireo/magento2-integration-test-helper@0.0.9
+- pkg:composer/yireo/magento2-integration-test-helper@0.1.0
