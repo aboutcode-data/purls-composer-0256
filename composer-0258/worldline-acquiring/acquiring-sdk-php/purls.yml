@@ -8,3 +8,5 @@
 - pkg:composer/worldline-acquiring/acquiring-sdk-php@3.0.0
 - pkg:composer/worldline-acquiring/acquiring-sdk-php@3.1.0
 - pkg:composer/worldline-acquiring/acquiring-sdk-php@4.0.0
+- pkg:composer/worldline-acquiring/acquiring-sdk-php@4.1.0
+- pkg:composer/worldline-acquiring/acquiring-sdk-php@4.1.1
