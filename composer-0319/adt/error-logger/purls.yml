@@ -1,6 +1,10 @@
 - pkg:composer/adt/error-logger@3.4.4
 - pkg:composer/adt/error-logger@3.4.5
 - pkg:composer/adt/error-logger@3.4.6
+- pkg:composer/adt/error-logger@3.5.1
+- pkg:composer/adt/error-logger@3.6.0
+- pkg:composer/adt/error-logger@3.7.0
+- pkg:composer/adt/error-logger@3.8.0
 - pkg:composer/adt/error-logger@v1.0
 - pkg:composer/adt/error-logger@v1.1
 - pkg:composer/adt/error-logger@v1.2
