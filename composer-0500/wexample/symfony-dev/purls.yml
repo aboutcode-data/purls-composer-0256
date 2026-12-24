@@ -167,3 +167,4 @@
 - pkg:composer/wexample/symfony-dev@6.0.8
 - pkg:composer/wexample/symfony-dev@6.1.0
 - pkg:composer/wexample/symfony-dev@6.1.1
+- pkg:composer/wexample/symfony-dev@6.1.2

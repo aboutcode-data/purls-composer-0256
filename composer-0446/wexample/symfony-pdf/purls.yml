@@ -135,3 +135,4 @@
 - pkg:composer/wexample/symfony-pdf@1.1.4
 - pkg:composer/wexample/symfony-pdf@1.1.5
 - pkg:composer/wexample/symfony-pdf@1.1.6
+- pkg:composer/wexample/symfony-pdf@1.1.7

@@ -1,4 +1,5 @@
 - pkg:composer/wexample/symfony-media@1.0.1
+- pkg:composer/wexample/symfony-media@10.0.0
 - pkg:composer/wexample/symfony-media@2.0.0
 - pkg:composer/wexample/symfony-media@2.0.1
 - pkg:composer/wexample/symfony-media@2.0.2

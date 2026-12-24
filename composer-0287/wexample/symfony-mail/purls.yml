@@ -44,6 +44,7 @@
 - pkg:composer/wexample/symfony-mail@5.0.21
 - pkg:composer/wexample/symfony-mail@5.0.22
 - pkg:composer/wexample/symfony-mail@5.0.23
+- pkg:composer/wexample/symfony-mail@5.0.24
 - pkg:composer/wexample/symfony-mail@5.0.3
 - pkg:composer/wexample/symfony-mail@5.0.4
 - pkg:composer/wexample/symfony-mail@5.0.5

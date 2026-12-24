@@ -74,3 +74,4 @@
 - pkg:composer/wexample/symfony-remote-ds@4.0.9
 - pkg:composer/wexample/symfony-remote-ds@5.0.0
 - pkg:composer/wexample/symfony-remote-ds@5.0.1
+- pkg:composer/wexample/symfony-remote-ds@5.0.2
