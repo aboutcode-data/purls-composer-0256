@@ -39,3 +39,4 @@
 - pkg:composer/wexample/symfony-workspace@4.0.1
 - pkg:composer/wexample/symfony-workspace@5.0.0
 - pkg:composer/wexample/symfony-workspace@5.0.1
+- pkg:composer/wexample/symfony-workspace@5.0.2
