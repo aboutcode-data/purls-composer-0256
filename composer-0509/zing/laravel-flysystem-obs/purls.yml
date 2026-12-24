@@ -22,3 +22,4 @@
 - pkg:composer/zing/laravel-flysystem-obs@2.7.1
 - pkg:composer/zing/laravel-flysystem-obs@2.8.0
 - pkg:composer/zing/laravel-flysystem-obs@2.8.1
+- pkg:composer/zing/laravel-flysystem-obs@3.0.0

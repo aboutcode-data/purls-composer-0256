@@ -30,3 +30,4 @@
 - pkg:composer/zing/laravel-subscribe@3.3.0
 - pkg:composer/zing/laravel-subscribe@3.4.0
 - pkg:composer/zing/laravel-subscribe@3.5.0
+- pkg:composer/zing/laravel-subscribe@4.0.0
