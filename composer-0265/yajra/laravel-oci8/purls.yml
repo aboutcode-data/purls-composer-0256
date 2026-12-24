@@ -170,6 +170,12 @@
 - pkg:composer/yajra/laravel-oci8@v13.15.0
 - pkg:composer/yajra/laravel-oci8@v13.15.1
 - pkg:composer/yajra/laravel-oci8@v13.15.2
+- pkg:composer/yajra/laravel-oci8@v13.15.3
+- pkg:composer/yajra/laravel-oci8@v13.16.0
+- pkg:composer/yajra/laravel-oci8@v13.16.1
+- pkg:composer/yajra/laravel-oci8@v13.17.0
+- pkg:composer/yajra/laravel-oci8@v13.17.1
+- pkg:composer/yajra/laravel-oci8@v13.18.0
 - pkg:composer/yajra/laravel-oci8@v13.2.0
 - pkg:composer/yajra/laravel-oci8@v13.2.1
 - pkg:composer/yajra/laravel-oci8@v13.3.0
