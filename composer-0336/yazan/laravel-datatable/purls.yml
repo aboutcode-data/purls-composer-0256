@@ -8,3 +8,5 @@
 - pkg:composer/yazan/laravel-datatable@v1.0.3
 - pkg:composer/yazan/laravel-datatable@v2
 - pkg:composer/yazan/laravel-datatable@v2.0.1
+- pkg:composer/yazan/laravel-datatable@v2.1.0
+- pkg:composer/yazan/laravel-datatable@v2.2.0
