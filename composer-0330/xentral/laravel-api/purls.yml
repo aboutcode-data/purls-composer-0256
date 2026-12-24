@@ -33,6 +33,8 @@
 - pkg:composer/xentral/laravel-api@0.21.2
 - pkg:composer/xentral/laravel-api@0.22.0
 - pkg:composer/xentral/laravel-api@0.22.1
+- pkg:composer/xentral/laravel-api@0.22.2
+- pkg:composer/xentral/laravel-api@0.22.3
 - pkg:composer/xentral/laravel-api@0.3.1
 - pkg:composer/xentral/laravel-api@0.3.2
 - pkg:composer/xentral/laravel-api@0.3.3
