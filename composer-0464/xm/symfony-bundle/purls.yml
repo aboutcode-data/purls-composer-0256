@@ -298,3 +298,10 @@
 - pkg:composer/xm/symfony-bundle@v2.2.3
 - pkg:composer/xm/symfony-bundle@v2.2.4
 - pkg:composer/xm/symfony-bundle@v2.2.5
+- pkg:composer/xm/symfony-bundle@v2.2.6
+- pkg:composer/xm/symfony-bundle@v2.2.7
+- pkg:composer/xm/symfony-bundle@v2.2.8
+- pkg:composer/xm/symfony-bundle@v2.2.9
+- pkg:composer/xm/symfony-bundle@v2.3.0
+- pkg:composer/xm/symfony-bundle@v2.3.1
+- pkg:composer/xm/symfony-bundle@v2.3.2
