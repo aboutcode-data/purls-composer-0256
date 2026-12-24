@@ -52,6 +52,15 @@
 - pkg:composer/ycloudyusa/yusaopeny@11.4.0.0-rc3
 - pkg:composer/ycloudyusa/yusaopeny@11.4.0.0-rc4
 - pkg:composer/ycloudyusa/yusaopeny@11.4.0.0-rc5
+- pkg:composer/ycloudyusa/yusaopeny@11.4.0.1
+- pkg:composer/ycloudyusa/yusaopeny@11.4.0.2
+- pkg:composer/ycloudyusa/yusaopeny@11.4.0.3
+- pkg:composer/ycloudyusa/yusaopeny@11.5.0.0
+- pkg:composer/ycloudyusa/yusaopeny@11.5.0.0-rc1
+- pkg:composer/ycloudyusa/yusaopeny@11.5.0.0-rc2
+- pkg:composer/ycloudyusa/yusaopeny@11.5.0.1
+- pkg:composer/ycloudyusa/yusaopeny@12.0.0.0-alpha1
+- pkg:composer/ycloudyusa/yusaopeny@12.0.0.0-alpha2
 - pkg:composer/ycloudyusa/yusaopeny@8.0.1
 - pkg:composer/ycloudyusa/yusaopeny@8.0.2
 - pkg:composer/ycloudyusa/yusaopeny@8.0.3
