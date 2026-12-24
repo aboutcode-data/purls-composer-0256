@@ -8,3 +8,5 @@
 - pkg:composer/ably/laravel-broadcaster@v1.0.7
 - pkg:composer/ably/laravel-broadcaster@v1.0.8
 - pkg:composer/ably/laravel-broadcaster@v1.1.0
+- pkg:composer/ably/laravel-broadcaster@v1.1.1
+- pkg:composer/ably/laravel-broadcaster@v2.0.0
