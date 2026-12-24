@@ -20,3 +20,6 @@
 - pkg:composer/acato/openkaarten-base@0.3.4
 - pkg:composer/acato/openkaarten-base@0.3.5
 - pkg:composer/acato/openkaarten-base@0.3.6
+- pkg:composer/acato/openkaarten-base@0.4.0
+- pkg:composer/acato/openkaarten-base@0.4.2
+- pkg:composer/acato/openkaarten-base@v0.4.1
