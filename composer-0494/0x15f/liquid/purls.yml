@@ -1,2 +1,4 @@
 - pkg:composer/0x15f/liquid@v0.1.0
 - pkg:composer/0x15f/liquid@v0.2.0
+- pkg:composer/0x15f/liquid@v0.2.1
+- pkg:composer/0x15f/liquid@v0.2.2
