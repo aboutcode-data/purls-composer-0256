@@ -2230,6 +2230,18 @@
 - pkg:composer/aws/aws-sdk-php@3.411.0
 - pkg:composer/aws/aws-sdk-php@3.411.1
 - pkg:composer/aws/aws-sdk-php@3.412.0
+- pkg:composer/aws/aws-sdk-php@3.412.1
+- pkg:composer/aws/aws-sdk-php@3.413.0
+- pkg:composer/aws/aws-sdk-php@3.413.1
+- pkg:composer/aws/aws-sdk-php@3.413.2
+- pkg:composer/aws/aws-sdk-php@3.414.0
+- pkg:composer/aws/aws-sdk-php@3.415.0
+- pkg:composer/aws/aws-sdk-php@3.415.1
+- pkg:composer/aws/aws-sdk-php@3.415.2
+- pkg:composer/aws/aws-sdk-php@3.415.3
+- pkg:composer/aws/aws-sdk-php@3.415.4
+- pkg:composer/aws/aws-sdk-php@3.415.5
+- pkg:composer/aws/aws-sdk-php@3.415.6
 - pkg:composer/aws/aws-sdk-php@3.42.0
 - pkg:composer/aws/aws-sdk-php@3.43.0
 - pkg:composer/aws/aws-sdk-php@3.44.0
@@ -2573,3 +2585,5 @@
 - pkg:composer/aws/aws-sdk-php@3.99.2
 - pkg:composer/aws/aws-sdk-php@3.99.3
 - pkg:composer/aws/aws-sdk-php@3.99.4
+- pkg:composer/aws/aws-sdk-php@4.0.0-alpha.1
+- pkg:composer/aws/aws-sdk-php@4.0.0-alpha.2
