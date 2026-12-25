@@ -6,6 +6,9 @@
 - pkg:composer/automattic/jetpack-post-list@v0.10.12
 - pkg:composer/automattic/jetpack-post-list@v0.10.13
 - pkg:composer/automattic/jetpack-post-list@v0.10.14
+- pkg:composer/automattic/jetpack-post-list@v0.10.15
+- pkg:composer/automattic/jetpack-post-list@v0.10.16
+- pkg:composer/automattic/jetpack-post-list@v0.10.17
 - pkg:composer/automattic/jetpack-post-list@v0.10.2
 - pkg:composer/automattic/jetpack-post-list@v0.10.3
 - pkg:composer/automattic/jetpack-post-list@v0.10.4
