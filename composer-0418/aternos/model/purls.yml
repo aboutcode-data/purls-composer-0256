@@ -43,3 +43,5 @@
 - pkg:composer/aternos/model@v5.4.1
 - pkg:composer/aternos/model@v5.4.2
 - pkg:composer/aternos/model@v5.4.3
+- pkg:composer/aternos/model@v5.5.0
+- pkg:composer/aternos/model@v6.0.0
