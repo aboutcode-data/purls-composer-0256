@@ -52,6 +52,8 @@
 - pkg:composer/antchain/ato@1.20.24
 - pkg:composer/antchain/ato@1.20.4
 - pkg:composer/antchain/ato@1.20.6
+- pkg:composer/antchain/ato@1.20.65
+- pkg:composer/antchain/ato@1.20.67
 - pkg:composer/antchain/ato@1.20.7
 - pkg:composer/antchain/ato@1.7.13
 - pkg:composer/antchain/ato@1.7.14
