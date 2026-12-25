@@ -1,3 +1,4 @@
 - pkg:composer/wpcerber/wp-cerber@10.0.0
 - pkg:composer/wpcerber/wp-cerber@10.1.0
 - pkg:composer/wpcerber/wp-cerber@10.3.0.1
+- pkg:composer/wpcerber/wp-cerber@10.4.0
