@@ -17,6 +17,9 @@
 - pkg:composer/axn/tool-kit-for-laravel@10.3.2
 - pkg:composer/axn/tool-kit-for-laravel@11.0.0
 - pkg:composer/axn/tool-kit-for-laravel@11.1.0
+- pkg:composer/axn/tool-kit-for-laravel@11.10.0
+- pkg:composer/axn/tool-kit-for-laravel@11.10.1
+- pkg:composer/axn/tool-kit-for-laravel@11.11.0
 - pkg:composer/axn/tool-kit-for-laravel@11.2.0
 - pkg:composer/axn/tool-kit-for-laravel@11.2.1
 - pkg:composer/axn/tool-kit-for-laravel@11.3.0
