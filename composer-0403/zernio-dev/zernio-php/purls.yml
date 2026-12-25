@@ -3027,7 +3027,13 @@
 - pkg:composer/zernio-dev/zernio-php@0.1.705
 - pkg:composer/zernio-dev/zernio-php@0.1.706
 - pkg:composer/zernio-dev/zernio-php@0.1.707
+- pkg:composer/zernio-dev/zernio-php@0.1.708
+- pkg:composer/zernio-dev/zernio-php@0.1.709
 - pkg:composer/zernio-dev/zernio-php@0.1.71
+- pkg:composer/zernio-dev/zernio-php@0.1.710
+- pkg:composer/zernio-dev/zernio-php@0.1.711
+- pkg:composer/zernio-dev/zernio-php@0.1.712
+- pkg:composer/zernio-dev/zernio-php@0.1.713
 - pkg:composer/zernio-dev/zernio-php@0.1.72
 - pkg:composer/zernio-dev/zernio-php@0.1.73
 - pkg:composer/zernio-dev/zernio-php@0.1.74
