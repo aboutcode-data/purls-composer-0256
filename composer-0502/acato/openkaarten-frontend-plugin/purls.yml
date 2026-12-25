@@ -20,3 +20,4 @@
 - pkg:composer/acato/openkaarten-frontend-plugin@v0.4.6
 - pkg:composer/acato/openkaarten-frontend-plugin@v0.4.7
 - pkg:composer/acato/openkaarten-frontend-plugin@v0.4.8
+- pkg:composer/acato/openkaarten-frontend-plugin@v0.5.0
