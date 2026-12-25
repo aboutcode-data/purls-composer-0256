@@ -47,5 +47,6 @@
 - pkg:composer/bambora/module-payment-magento2@3.2.0
 - pkg:composer/bambora/module-payment-magento2@4.0.0
 - pkg:composer/bambora/module-payment-magento2@4.1.0
+- pkg:composer/bambora/module-payment-magento2@5.0.0
 - pkg:composer/bambora/module-payment-magento2@v0.1.0
 - pkg:composer/bambora/module-payment-magento2@v1.0.0
