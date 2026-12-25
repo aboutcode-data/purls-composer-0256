@@ -23,3 +23,5 @@
 - pkg:composer/automattic/jetpack-backup-helper-script-manager@v0.3.9
 - pkg:composer/automattic/jetpack-backup-helper-script-manager@v0.4.0
 - pkg:composer/automattic/jetpack-backup-helper-script-manager@v0.4.1
+- pkg:composer/automattic/jetpack-backup-helper-script-manager@v0.4.2
+- pkg:composer/automattic/jetpack-backup-helper-script-manager@v0.4.3
