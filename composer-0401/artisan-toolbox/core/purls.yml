@@ -8,3 +8,5 @@
 - pkg:composer/artisan-toolbox/core@1.4.2
 - pkg:composer/artisan-toolbox/core@1.5.0
 - pkg:composer/artisan-toolbox/core@1.6.0
+- pkg:composer/artisan-toolbox/core@1.6.1
+- pkg:composer/artisan-toolbox/core@1.7.0

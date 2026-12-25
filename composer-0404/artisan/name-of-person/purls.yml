@@ -4,3 +4,9 @@
 - pkg:composer/artisan/name-of-person@2.0.0
 - pkg:composer/artisan/name-of-person@2.0.1
 - pkg:composer/artisan/name-of-person@2.1.0
+- pkg:composer/artisan/name-of-person@3.0.0
+- pkg:composer/artisan/name-of-person@3.0.1
+- pkg:composer/artisan/name-of-person@3.0.2
+- pkg:composer/artisan/name-of-person@3.1.0
+- pkg:composer/artisan/name-of-person@3.2.0
+- pkg:composer/artisan/name-of-person@4.0.0
