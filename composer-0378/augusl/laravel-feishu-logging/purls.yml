@@ -4,5 +4,8 @@
 - pkg:composer/augusl/laravel-feishu-logging@v1.3
 - pkg:composer/augusl/laravel-feishu-logging@v1.4
 - pkg:composer/augusl/laravel-feishu-logging@v1.5
+- pkg:composer/augusl/laravel-feishu-logging@v1.6
+- pkg:composer/augusl/laravel-feishu-logging@v1.6.1
+- pkg:composer/augusl/laravel-feishu-logging@v1.6.2
 - pkg:composer/augusl/laravel-feishu-logging@v2.0
 - pkg:composer/augusl/laravel-feishu-logging@v2.1
