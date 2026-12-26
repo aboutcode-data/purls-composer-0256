@@ -16,3 +16,5 @@
 - pkg:composer/cmelda/json-ld@v2.5.4
 - pkg:composer/cmelda/json-ld@v2.6.0
 - pkg:composer/cmelda/json-ld@v2.7.0
+- pkg:composer/cmelda/json-ld@v2.8.1
+- pkg:composer/cmelda/json-ld@v2.8.2
