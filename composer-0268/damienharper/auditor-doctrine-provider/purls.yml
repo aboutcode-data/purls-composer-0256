@@ -6,3 +6,8 @@
 - pkg:composer/damienharper/auditor-doctrine-provider@1.4.0
 - pkg:composer/damienharper/auditor-doctrine-provider@2.0.0
 - pkg:composer/damienharper/auditor-doctrine-provider@2.0.1
+- pkg:composer/damienharper/auditor-doctrine-provider@2.1.0
+- pkg:composer/damienharper/auditor-doctrine-provider@2.1.1
+- pkg:composer/damienharper/auditor-doctrine-provider@2.2.0
+- pkg:composer/damienharper/auditor-doctrine-provider@2.2.1
+- pkg:composer/damienharper/auditor-doctrine-provider@2.3.0
