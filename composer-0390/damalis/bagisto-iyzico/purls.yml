@@ -8,3 +8,6 @@
 - pkg:composer/damalis/bagisto-iyzico@v2.6.1
 - pkg:composer/damalis/bagisto-iyzico@v3.6.1
 - pkg:composer/damalis/bagisto-iyzico@v3.7.1
+- pkg:composer/damalis/bagisto-iyzico@v3.8.1
+- pkg:composer/damalis/bagisto-iyzico@v3.9.1
+- pkg:composer/damalis/bagisto-iyzico@v3.9.2
