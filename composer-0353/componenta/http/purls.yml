@@ -1,2 +1,4 @@
 - pkg:composer/componenta/http@v1.0.0
 - pkg:composer/componenta/http@v2.0.0
+- pkg:composer/componenta/http@v2.2.0
+- pkg:composer/componenta/http@v2.2.1

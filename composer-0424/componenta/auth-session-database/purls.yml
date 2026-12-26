@@ -1,2 +1,3 @@
 - pkg:composer/componenta/auth-session-database@v1.0.0
 - pkg:composer/componenta/auth-session-database@v2.0.0
+- pkg:composer/componenta/auth-session-database@v2.1.0
