@@ -36,6 +36,8 @@
 - pkg:composer/allnetru/laravel-sharding@v0.6.11
 - pkg:composer/allnetru/laravel-sharding@v0.6.12
 - pkg:composer/allnetru/laravel-sharding@v0.6.13
+- pkg:composer/allnetru/laravel-sharding@v0.6.14
+- pkg:composer/allnetru/laravel-sharding@v0.6.15
 - pkg:composer/allnetru/laravel-sharding@v0.6.2
 - pkg:composer/allnetru/laravel-sharding@v0.6.3
 - pkg:composer/allnetru/laravel-sharding@v0.6.4
