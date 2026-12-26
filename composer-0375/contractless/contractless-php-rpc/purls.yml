@@ -3,3 +3,4 @@
 - pkg:composer/contractless/contractless-php-rpc@v0.3.0
 - pkg:composer/contractless/contractless-php-rpc@v0.4.0
 - pkg:composer/contractless/contractless-php-rpc@v1.0.0
+- pkg:composer/contractless/contractless-php-rpc@v1.1.0
