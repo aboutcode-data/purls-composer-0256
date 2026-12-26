@@ -1,4 +1,6 @@
 - pkg:composer/datlechin/flarum-passkey@v1.0.0
 - pkg:composer/datlechin/flarum-passkey@v1.0.1
 - pkg:composer/datlechin/flarum-passkey@v1.1.0
+- pkg:composer/datlechin/flarum-passkey@v1.2.0
 - pkg:composer/datlechin/flarum-passkey@v2.0.0
+- pkg:composer/datlechin/flarum-passkey@v2.1.0
