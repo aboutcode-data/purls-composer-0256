@@ -19,3 +19,5 @@
 - pkg:composer/composer/class-map-generator@1.7.3
 - pkg:composer/composer/class-map-generator@1.8.0
 - pkg:composer/composer/class-map-generator@1.9.0
+- pkg:composer/composer/class-map-generator@1.9.1
+- pkg:composer/composer/class-map-generator@1.9.2
