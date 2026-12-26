@@ -39,3 +39,4 @@
 - pkg:composer/bigbridge/product-import@1.8.0
 - pkg:composer/bigbridge/product-import@1.8.1
 - pkg:composer/bigbridge/product-import@1.8.2
+- pkg:composer/bigbridge/product-import@1.9.0
