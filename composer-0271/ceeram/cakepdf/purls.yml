@@ -19,3 +19,16 @@
 - pkg:composer/ceeram/cakepdf@3.5.0
 - pkg:composer/ceeram/cakepdf@3.5.1
 - pkg:composer/ceeram/cakepdf@3.5.2
+- pkg:composer/ceeram/cakepdf@3.5.3
+- pkg:composer/ceeram/cakepdf@4.0.0
+- pkg:composer/ceeram/cakepdf@4.0.0-RC
+- pkg:composer/ceeram/cakepdf@4.0.0-RC2
+- pkg:composer/ceeram/cakepdf@4.0.0-beta
+- pkg:composer/ceeram/cakepdf@4.1.0
+- pkg:composer/ceeram/cakepdf@4.1.1
+- pkg:composer/ceeram/cakepdf@4.1.2
+- pkg:composer/ceeram/cakepdf@5.0.0
+- pkg:composer/ceeram/cakepdf@5.1.0
+- pkg:composer/ceeram/cakepdf@5.2.0
+- pkg:composer/ceeram/cakepdf@5.3.0
+- pkg:composer/ceeram/cakepdf@5.4.0
