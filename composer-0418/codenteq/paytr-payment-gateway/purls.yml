@@ -1,1 +1,2 @@
 - pkg:composer/codenteq/paytr-payment-gateway@v1.0.0
+- pkg:composer/codenteq/paytr-payment-gateway@v1.1.0
