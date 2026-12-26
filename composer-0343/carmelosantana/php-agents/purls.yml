@@ -38,6 +38,10 @@
 - pkg:composer/carmelosantana/php-agents@v0.24.0
 - pkg:composer/carmelosantana/php-agents@v0.24.1
 - pkg:composer/carmelosantana/php-agents@v0.24.2
+- pkg:composer/carmelosantana/php-agents@v0.24.3
+- pkg:composer/carmelosantana/php-agents@v0.24.4
+- pkg:composer/carmelosantana/php-agents@v0.25.0
+- pkg:composer/carmelosantana/php-agents@v0.26.0
 - pkg:composer/carmelosantana/php-agents@v0.3.0
 - pkg:composer/carmelosantana/php-agents@v0.4.0
 - pkg:composer/carmelosantana/php-agents@v0.5.0
