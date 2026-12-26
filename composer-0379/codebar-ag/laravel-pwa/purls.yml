@@ -11,3 +11,5 @@
 - pkg:composer/codebar-ag/laravel-pwa@v12.7.0
 - pkg:composer/codebar-ag/laravel-pwa@v12.8.0
 - pkg:composer/codebar-ag/laravel-pwa@v12.9.0
+- pkg:composer/codebar-ag/laravel-pwa@v14.0.0
+- pkg:composer/codebar-ag/laravel-pwa@v14.1.0
