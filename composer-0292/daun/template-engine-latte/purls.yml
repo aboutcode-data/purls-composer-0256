@@ -11,3 +11,5 @@
 - pkg:composer/daun/template-engine-latte@v2.0.1
 - pkg:composer/daun/template-engine-latte@v2.1.0
 - pkg:composer/daun/template-engine-latte@v2.2.0
+- pkg:composer/daun/template-engine-latte@v2.3.0
+- pkg:composer/daun/template-engine-latte@v2.3.1
