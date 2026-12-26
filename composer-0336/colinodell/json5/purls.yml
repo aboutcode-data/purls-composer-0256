@@ -11,3 +11,5 @@
 - pkg:composer/colinodell/json5@v2.2.2
 - pkg:composer/colinodell/json5@v2.3.0
 - pkg:composer/colinodell/json5@v3.0.0
+- pkg:composer/colinodell/json5@v3.1.0
+- pkg:composer/colinodell/json5@v3.1.1
