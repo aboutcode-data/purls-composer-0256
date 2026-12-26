@@ -13,3 +13,4 @@
 - pkg:composer/coinpay/laravel-integration@v0.5.1
 - pkg:composer/coinpay/laravel-integration@v0.5.2
 - pkg:composer/coinpay/laravel-integration@v0.5.3
+- pkg:composer/coinpay/laravel-integration@v0.6.0
