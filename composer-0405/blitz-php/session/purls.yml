@@ -13,3 +13,4 @@
 - pkg:composer/blitz-php/session@1.4.2
 - pkg:composer/blitz-php/session@1.5.0
 - pkg:composer/blitz-php/session@1.5.1
+- pkg:composer/blitz-php/session@1.6.0
