@@ -244,3 +244,6 @@
 - pkg:composer/chameleon-system/chameleon-base@8.0.93
 - pkg:composer/chameleon-system/chameleon-base@8.0.94
 - pkg:composer/chameleon-system/chameleon-base@8.0.95
+- pkg:composer/chameleon-system/chameleon-base@8.0.96
+- pkg:composer/chameleon-system/chameleon-base@8.0.97
+- pkg:composer/chameleon-system/chameleon-base@8.0.98
