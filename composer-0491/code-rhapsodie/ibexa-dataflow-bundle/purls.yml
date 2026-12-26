@@ -22,3 +22,4 @@
 - pkg:composer/code-rhapsodie/ibexa-dataflow-bundle@v6.7.1
 - pkg:composer/code-rhapsodie/ibexa-dataflow-bundle@v7.0.0
 - pkg:composer/code-rhapsodie/ibexa-dataflow-bundle@v7.1.0
+- pkg:composer/code-rhapsodie/ibexa-dataflow-bundle@v7.2.0
