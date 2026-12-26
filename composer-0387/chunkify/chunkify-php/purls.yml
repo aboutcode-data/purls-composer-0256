@@ -8,3 +8,5 @@
 - pkg:composer/chunkify/chunkify-php@v1.0.1
 - pkg:composer/chunkify/chunkify-php@v1.0.2
 - pkg:composer/chunkify/chunkify-php@v1.0.3
+- pkg:composer/chunkify/chunkify-php@v1.1.0
+- pkg:composer/chunkify/chunkify-php@v1.1.1
