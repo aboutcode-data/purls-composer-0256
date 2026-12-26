@@ -24,3 +24,5 @@
 - pkg:composer/bluebranch/chatbot@1.8.6
 - pkg:composer/bluebranch/chatbot@1.9.0
 - pkg:composer/bluebranch/chatbot@1.9.1
+- pkg:composer/bluebranch/chatbot@1.9.2
+- pkg:composer/bluebranch/chatbot@1.9.3
