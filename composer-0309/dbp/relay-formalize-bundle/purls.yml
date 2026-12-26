@@ -96,6 +96,8 @@
 - pkg:composer/dbp/relay-formalize-bundle@v0.5.42
 - pkg:composer/dbp/relay-formalize-bundle@v0.5.43
 - pkg:composer/dbp/relay-formalize-bundle@v0.5.44
+- pkg:composer/dbp/relay-formalize-bundle@v0.5.45
+- pkg:composer/dbp/relay-formalize-bundle@v0.5.46
 - pkg:composer/dbp/relay-formalize-bundle@v0.5.5
 - pkg:composer/dbp/relay-formalize-bundle@v0.5.6
 - pkg:composer/dbp/relay-formalize-bundle@v0.5.7
