@@ -3,3 +3,4 @@
 - pkg:composer/cirrusidentity/simplesamlphp-module-ratelimit@v2.0.0-alpha.1
 - pkg:composer/cirrusidentity/simplesamlphp-module-ratelimit@v3.0.0
 - pkg:composer/cirrusidentity/simplesamlphp-module-ratelimit@v3.0.1
+- pkg:composer/cirrusidentity/simplesamlphp-module-ratelimit@v3.0.2
