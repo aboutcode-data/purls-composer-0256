@@ -20,3 +20,4 @@
 - pkg:composer/cubear/cwd_saml_mapping@v2.2.0
 - pkg:composer/cubear/cwd_saml_mapping@v2.2.1
 - pkg:composer/cubear/cwd_saml_mapping@v3.0.0
+- pkg:composer/cubear/cwd_saml_mapping@v3.1.0
