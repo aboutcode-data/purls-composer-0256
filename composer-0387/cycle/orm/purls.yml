@@ -102,6 +102,8 @@
 - pkg:composer/cycle/orm@v2.2.0
 - pkg:composer/cycle/orm@v2.2.1
 - pkg:composer/cycle/orm@v2.2.2
+- pkg:composer/cycle/orm@v2.20.0
+- pkg:composer/cycle/orm@v2.20.1
 - pkg:composer/cycle/orm@v2.3.0
 - pkg:composer/cycle/orm@v2.3.1
 - pkg:composer/cycle/orm@v2.3.2
