@@ -4,3 +4,6 @@
 - pkg:composer/componenta/reflection@v2.0.1
 - pkg:composer/componenta/reflection@v3.0.0
 - pkg:composer/componenta/reflection@v3.1.0
+- pkg:composer/componenta/reflection@v3.1.1
+- pkg:composer/componenta/reflection@v3.1.2
+- pkg:composer/componenta/reflection@v3.1.3
