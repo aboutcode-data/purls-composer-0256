@@ -16,3 +16,4 @@
 - pkg:composer/buckaroo/laravel@2.1.7
 - pkg:composer/buckaroo/laravel@2.1.8
 - pkg:composer/buckaroo/laravel@2.2.0
+- pkg:composer/buckaroo/laravel@2.2.1
