@@ -12,3 +12,5 @@
 - pkg:composer/bayfrontmedia/bones-web@v4.0.1
 - pkg:composer/bayfrontmedia/bones-web@v4.0.2
 - pkg:composer/bayfrontmedia/bones-web@v5.0.0
+- pkg:composer/bayfrontmedia/bones-web@v5.1.0
+- pkg:composer/bayfrontmedia/bones-web@v5.2.0
