@@ -9,3 +9,5 @@
 - pkg:composer/edipoelwes/laravel-rabbitmq-worker@v1.2.0
 - pkg:composer/edipoelwes/laravel-rabbitmq-worker@v1.3.0
 - pkg:composer/edipoelwes/laravel-rabbitmq-worker@v2.0.0
+- pkg:composer/edipoelwes/laravel-rabbitmq-worker@v2.1.0
+- pkg:composer/edipoelwes/laravel-rabbitmq-worker@v2.2.0

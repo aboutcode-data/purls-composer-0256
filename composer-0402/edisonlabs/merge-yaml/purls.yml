@@ -5,3 +5,4 @@
 - pkg:composer/edisonlabs/merge-yaml@2.0.0
 - pkg:composer/edisonlabs/merge-yaml@2.0.0-alpha1
 - pkg:composer/edisonlabs/merge-yaml@3.0.0-beta1
+- pkg:composer/edisonlabs/merge-yaml@4.0.0
