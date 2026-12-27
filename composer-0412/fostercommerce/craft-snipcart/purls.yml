@@ -68,6 +68,7 @@
 - pkg:composer/fostercommerce/craft-snipcart@1.6.1
 - pkg:composer/fostercommerce/craft-snipcart@1.7.0
 - pkg:composer/fostercommerce/craft-snipcart@1.7.1
+- pkg:composer/fostercommerce/craft-snipcart@1.7.2
 - pkg:composer/fostercommerce/craft-snipcart@2.0.0
 - pkg:composer/fostercommerce/craft-snipcart@2.1.0
 - pkg:composer/fostercommerce/craft-snipcart@2.1.1
@@ -102,3 +103,4 @@
 - pkg:composer/fostercommerce/craft-snipcart@3.0.9
 - pkg:composer/fostercommerce/craft-snipcart@3.1.0
 - pkg:composer/fostercommerce/craft-snipcart@3.2.0
+- pkg:composer/fostercommerce/craft-snipcart@3.2.1
