@@ -1,3 +1,4 @@
+- pkg:composer/drupal/drupack@1.0.0
 - pkg:composer/drupal/drupack@1.0.0-alpha11
 - pkg:composer/drupal/drupack@1.0.0-alpha2
 - pkg:composer/drupal/drupack@1.0.0-alpha3
@@ -39,6 +40,7 @@
 - pkg:composer/drupal/drupack@1.0.0-rc19
 - pkg:composer/drupal/drupack@1.0.0-rc2
 - pkg:composer/drupal/drupack@1.0.0-rc20
+- pkg:composer/drupal/drupack@1.0.0-rc21
 - pkg:composer/drupal/drupack@1.0.0-rc3
 - pkg:composer/drupal/drupack@1.0.0-rc4
 - pkg:composer/drupal/drupack@1.0.0-rc5
@@ -46,3 +48,7 @@
 - pkg:composer/drupal/drupack@1.0.0-rc7
 - pkg:composer/drupal/drupack@1.0.0-rc8
 - pkg:composer/drupal/drupack@1.0.0-rc9
+- pkg:composer/drupal/drupack@1.0.1
+- pkg:composer/drupal/drupack@1.0.2
+- pkg:composer/drupal/drupack@1.0.3
+- pkg:composer/drupal/drupack@1.0.4

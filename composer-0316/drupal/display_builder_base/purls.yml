@@ -9,3 +9,5 @@
 - pkg:composer/drupal/display_builder_base@1.1.4
 - pkg:composer/drupal/display_builder_base@1.1.5
 - pkg:composer/drupal/display_builder_base@1.1.6
+- pkg:composer/drupal/display_builder_base@1.1.7
+- pkg:composer/drupal/display_builder_base@2.0.0
