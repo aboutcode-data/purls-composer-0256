@@ -171,6 +171,7 @@
 - pkg:composer/flarum-lang/russian@1.59.79
 - pkg:composer/flarum-lang/russian@1.59.8
 - pkg:composer/flarum-lang/russian@1.59.80
+- pkg:composer/flarum-lang/russian@1.59.81
 - pkg:composer/flarum-lang/russian@1.59.9
 - pkg:composer/flarum-lang/russian@1.6.0
 - pkg:composer/flarum-lang/russian@1.7.0
@@ -263,4 +264,6 @@
 - pkg:composer/flarum-lang/russian@2.0.85
 - pkg:composer/flarum-lang/russian@2.0.86
 - pkg:composer/flarum-lang/russian@2.0.87
+- pkg:composer/flarum-lang/russian@2.0.88
+- pkg:composer/flarum-lang/russian@2.0.89
 - pkg:composer/flarum-lang/russian@2.0.9
