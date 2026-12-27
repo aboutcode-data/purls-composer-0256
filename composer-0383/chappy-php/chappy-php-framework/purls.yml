@@ -101,3 +101,4 @@
 - pkg:composer/chappy-php/chappy-php-framework@v4.2.4
 - pkg:composer/chappy-php/chappy-php-framework@v4.3.0
 - pkg:composer/chappy-php/chappy-php-framework@v4.4.0
+- pkg:composer/chappy-php/chappy-php-framework@v4.5.0
