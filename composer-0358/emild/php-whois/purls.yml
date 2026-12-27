@@ -40,3 +40,4 @@
 - pkg:composer/emild/php-whois@4.1.5
 - pkg:composer/emild/php-whois@4.1.6
 - pkg:composer/emild/php-whois@4.1.7
+- pkg:composer/emild/php-whois@5.0.0
