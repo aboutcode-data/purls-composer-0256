@@ -97,6 +97,9 @@
 - pkg:composer/dmstr/yii2-widgets2-module@2.1.0-rc1
 - pkg:composer/dmstr/yii2-widgets2-module@2.1.0-rc2
 - pkg:composer/dmstr/yii2-widgets2-module@2.1.0-rc3
+- pkg:composer/dmstr/yii2-widgets2-module@2.10.0
+- pkg:composer/dmstr/yii2-widgets2-module@2.10.1
+- pkg:composer/dmstr/yii2-widgets2-module@2.10.2
 - pkg:composer/dmstr/yii2-widgets2-module@2.2.0
 - pkg:composer/dmstr/yii2-widgets2-module@2.2.0-rc1
 - pkg:composer/dmstr/yii2-widgets2-module@2.2.0-rc2
@@ -124,3 +127,5 @@
 - pkg:composer/dmstr/yii2-widgets2-module@2.7.7
 - pkg:composer/dmstr/yii2-widgets2-module@2.8.0
 - pkg:composer/dmstr/yii2-widgets2-module@2.9.0
+- pkg:composer/dmstr/yii2-widgets2-module@2.9.1
+- pkg:composer/dmstr/yii2-widgets2-module@2.9.2
