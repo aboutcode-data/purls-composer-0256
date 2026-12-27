@@ -1,3 +1,4 @@
+- pkg:composer/dwnload/wp-email-download@0.10.1
 - pkg:composer/dwnload/wp-email-download@0.2.1
 - pkg:composer/dwnload/wp-email-download@0.2.3
 - pkg:composer/dwnload/wp-email-download@0.2.4
@@ -10,6 +11,7 @@
 - pkg:composer/dwnload/wp-email-download@0.5.1
 - pkg:composer/dwnload/wp-email-download@0.6
 - pkg:composer/dwnload/wp-email-download@0.6.1
+- pkg:composer/dwnload/wp-email-download@v0.10.0
 - pkg:composer/dwnload/wp-email-download@v0.2
 - pkg:composer/dwnload/wp-email-download@v0.6.2
 - pkg:composer/dwnload/wp-email-download@v0.6.3
