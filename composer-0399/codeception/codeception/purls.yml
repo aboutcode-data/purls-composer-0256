@@ -218,3 +218,4 @@
 - pkg:composer/codeception/codeception@5.3.7
 - pkg:composer/codeception/codeception@5.4.0
 - pkg:composer/codeception/codeception@6.0.0-RC1
+- pkg:composer/codeception/codeception@6.0.0-RC2
