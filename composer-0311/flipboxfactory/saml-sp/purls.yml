@@ -117,3 +117,4 @@
 - pkg:composer/flipboxfactory/saml-sp@5.2.7
 - pkg:composer/flipboxfactory/saml-sp@5.2.8
 - pkg:composer/flipboxfactory/saml-sp@5.2.9
+- pkg:composer/flipboxfactory/saml-sp@5.3.0
