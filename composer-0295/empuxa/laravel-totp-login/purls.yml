@@ -22,3 +22,5 @@
 - pkg:composer/empuxa/laravel-totp-login@v7.0.0
 - pkg:composer/empuxa/laravel-totp-login@v7.0.0-rc.1
 - pkg:composer/empuxa/laravel-totp-login@v7.1.0
+- pkg:composer/empuxa/laravel-totp-login@v7.2.0
+- pkg:composer/empuxa/laravel-totp-login@v7.2.1
