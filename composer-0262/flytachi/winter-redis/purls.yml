@@ -5,3 +5,4 @@
 - pkg:composer/flytachi/winter-redis@v1.0.4
 - pkg:composer/flytachi/winter-redis@v1.1.0
 - pkg:composer/flytachi/winter-redis@v1.2.0
+- pkg:composer/flytachi/winter-redis@v1.2.1
