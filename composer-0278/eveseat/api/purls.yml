@@ -58,3 +58,4 @@
 - pkg:composer/eveseat/api@4.9.0
 - pkg:composer/eveseat/api@5.0.0
 - pkg:composer/eveseat/api@5.0.1
+- pkg:composer/eveseat/api@5.0.2
