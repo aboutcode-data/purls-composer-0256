@@ -3,3 +3,5 @@
 - pkg:composer/fyre/framework@v1.1.0
 - pkg:composer/fyre/framework@v1.2.0
 - pkg:composer/fyre/framework@v2.0.0
+- pkg:composer/fyre/framework@v3.0.0
+- pkg:composer/fyre/framework@v4.0.0
