@@ -53,3 +53,4 @@
 - pkg:composer/bluenostrum/plugin-phpstan@2.7.0
 - pkg:composer/bluenostrum/plugin-phpstan@2.8.0
 - pkg:composer/bluenostrum/plugin-phpstan@3.0.0
+- pkg:composer/bluenostrum/plugin-phpstan@3.0.1
