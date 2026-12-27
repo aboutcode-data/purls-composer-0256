@@ -290,6 +290,12 @@
 - pkg:composer/doppar/framework@v4.1.0
 - pkg:composer/doppar/framework@v4.1.1
 - pkg:composer/doppar/framework@v4.10.0
+- pkg:composer/doppar/framework@v4.11.0
+- pkg:composer/doppar/framework@v4.11.1
+- pkg:composer/doppar/framework@v4.11.2
+- pkg:composer/doppar/framework@v4.11.3
+- pkg:composer/doppar/framework@v4.12.0
+- pkg:composer/doppar/framework@v4.13.0
 - pkg:composer/doppar/framework@v4.2.0
 - pkg:composer/doppar/framework@v4.3.0
 - pkg:composer/doppar/framework@v4.4.0
