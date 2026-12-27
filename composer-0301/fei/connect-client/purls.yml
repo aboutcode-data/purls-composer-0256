@@ -36,3 +36,4 @@
 - pkg:composer/fei/connect-client@v4.3.3
 - pkg:composer/fei/connect-client@v4.3.4
 - pkg:composer/fei/connect-client@v4.4.0
+- pkg:composer/fei/connect-client@v5.0.0
