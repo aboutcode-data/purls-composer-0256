@@ -39,6 +39,10 @@
 - pkg:composer/entropy/entropy@0.4.39
 - pkg:composer/entropy/entropy@0.4.4
 - pkg:composer/entropy/entropy@0.4.40
+- pkg:composer/entropy/entropy@0.4.41
+- pkg:composer/entropy/entropy@0.4.42
+- pkg:composer/entropy/entropy@0.4.43
+- pkg:composer/entropy/entropy@0.4.44
 - pkg:composer/entropy/entropy@0.4.5
 - pkg:composer/entropy/entropy@0.4.6
 - pkg:composer/entropy/entropy@0.4.7
