@@ -2,3 +2,4 @@
 - pkg:composer/gacela-project/gacela-env-config-reader@0.2
 - pkg:composer/gacela-project/gacela-env-config-reader@0.3
 - pkg:composer/gacela-project/gacela-env-config-reader@0.4.0
+- pkg:composer/gacela-project/gacela-env-config-reader@0.5.0
