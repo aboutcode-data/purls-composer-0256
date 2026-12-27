@@ -7,6 +7,11 @@
 - pkg:composer/friendsofmautic/bundle-skeleton@2.1.0
 - pkg:composer/friendsofmautic/bundle-skeleton@2.10.0
 - pkg:composer/friendsofmautic/bundle-skeleton@2.11.0
+- pkg:composer/friendsofmautic/bundle-skeleton@2.12.2
+- pkg:composer/friendsofmautic/bundle-skeleton@2.13.1
+- pkg:composer/friendsofmautic/bundle-skeleton@2.14.2
+- pkg:composer/friendsofmautic/bundle-skeleton@2.15.3
+- pkg:composer/friendsofmautic/bundle-skeleton@2.16.5
 - pkg:composer/friendsofmautic/bundle-skeleton@2.2.0
 - pkg:composer/friendsofmautic/bundle-skeleton@2.3.0
 - pkg:composer/friendsofmautic/bundle-skeleton@2.4.0
@@ -15,3 +20,7 @@
 - pkg:composer/friendsofmautic/bundle-skeleton@2.7.0
 - pkg:composer/friendsofmautic/bundle-skeleton@2.8.0
 - pkg:composer/friendsofmautic/bundle-skeleton@2.9.0
+- pkg:composer/friendsofmautic/bundle-skeleton@3.0.2
+- pkg:composer/friendsofmautic/bundle-skeleton@3.1.2
+- pkg:composer/friendsofmautic/bundle-skeleton@3.2.5
+- pkg:composer/friendsofmautic/bundle-skeleton@3.3.5
