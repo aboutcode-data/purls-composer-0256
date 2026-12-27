@@ -34,6 +34,8 @@
 - pkg:composer/extcode/cart@v11.1.0
 - pkg:composer/extcode/cart@v11.10.0
 - pkg:composer/extcode/cart@v11.10.1
+- pkg:composer/extcode/cart@v11.11.0
+- pkg:composer/extcode/cart@v11.11.1
 - pkg:composer/extcode/cart@v11.2.0
 - pkg:composer/extcode/cart@v11.3.0
 - pkg:composer/extcode/cart@v11.3.1
@@ -67,6 +69,8 @@
 - pkg:composer/extcode/cart@v12.1.0
 - pkg:composer/extcode/cart@v12.1.1
 - pkg:composer/extcode/cart@v12.10.0
+- pkg:composer/extcode/cart@v12.11.0
+- pkg:composer/extcode/cart@v12.11.1
 - pkg:composer/extcode/cart@v12.2.0
 - pkg:composer/extcode/cart@v12.3.0
 - pkg:composer/extcode/cart@v12.4.0
