@@ -34,6 +34,15 @@
 - pkg:composer/controleonline/integration@v1.0.109-rc.1
 - pkg:composer/controleonline/integration@v1.0.11
 - pkg:composer/controleonline/integration@v1.0.110
+- pkg:composer/controleonline/integration@v1.0.111
+- pkg:composer/controleonline/integration@v1.0.112
+- pkg:composer/controleonline/integration@v1.0.114
+- pkg:composer/controleonline/integration@v1.0.115
+- pkg:composer/controleonline/integration@v1.0.116
+- pkg:composer/controleonline/integration@v1.0.117
+- pkg:composer/controleonline/integration@v1.0.118-beta.564
+- pkg:composer/controleonline/integration@v1.0.118-beta.565
+- pkg:composer/controleonline/integration@v1.0.118-rc.1
 - pkg:composer/controleonline/integration@v1.0.13
 - pkg:composer/controleonline/integration@v1.0.14
 - pkg:composer/controleonline/integration@v1.0.15
