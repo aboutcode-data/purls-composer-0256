@@ -33,3 +33,6 @@
 - pkg:composer/easytransac/easytransac-sdk-php@v2.1.1
 - pkg:composer/easytransac/easytransac-sdk-php@v2.2.0
 - pkg:composer/easytransac/easytransac-sdk-php@v2.2.1
+- pkg:composer/easytransac/easytransac-sdk-php@v2.3.0
+- pkg:composer/easytransac/easytransac-sdk-php@v2.3.1
+- pkg:composer/easytransac/easytransac-sdk-php@v2.4.0
