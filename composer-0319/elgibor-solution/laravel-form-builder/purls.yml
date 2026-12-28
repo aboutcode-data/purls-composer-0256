@@ -53,3 +53,4 @@
 - pkg:composer/elgibor-solution/laravel-form-builder@2.2.0
 - pkg:composer/elgibor-solution/laravel-form-builder@2.2.1
 - pkg:composer/elgibor-solution/laravel-form-builder@3.0.0
+- pkg:composer/elgibor-solution/laravel-form-builder@3.0.1

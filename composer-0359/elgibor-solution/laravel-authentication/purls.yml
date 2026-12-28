@@ -30,3 +30,4 @@
 - pkg:composer/elgibor-solution/laravel-authentication@v2.2.1
 - pkg:composer/elgibor-solution/laravel-authentication@v3.0.0
 - pkg:composer/elgibor-solution/laravel-authentication@v3.1.0
+- pkg:composer/elgibor-solution/laravel-authentication@v3.2.0
