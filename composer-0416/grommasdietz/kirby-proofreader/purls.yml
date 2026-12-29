@@ -20,6 +20,9 @@
 - pkg:composer/grommasdietz/kirby-proofreader@2.0.0
 - pkg:composer/grommasdietz/kirby-proofreader@2.0.1
 - pkg:composer/grommasdietz/kirby-proofreader@2.0.2
+- pkg:composer/grommasdietz/kirby-proofreader@2.0.3
+- pkg:composer/grommasdietz/kirby-proofreader@2.0.4
+- pkg:composer/grommasdietz/kirby-proofreader@2.0.5
 - pkg:composer/grommasdietz/kirby-proofreader@v1.10.0
 - pkg:composer/grommasdietz/kirby-proofreader@v1.11.0
 - pkg:composer/grommasdietz/kirby-proofreader@v1.9.0
