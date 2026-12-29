@@ -308,6 +308,7 @@
 - pkg:composer/google/cloud@v0.354.0
 - pkg:composer/google/cloud@v0.355.0
 - pkg:composer/google/cloud@v0.356.0
+- pkg:composer/google/cloud@v0.357.0
 - pkg:composer/google/cloud@v0.36.0
 - pkg:composer/google/cloud@v0.37.0
 - pkg:composer/google/cloud@v0.38.0

@@ -100,6 +100,7 @@
 - pkg:composer/google/cloud-bigquery@v1.4.4
 - pkg:composer/google/cloud-bigquery@v1.4.5
 - pkg:composer/google/cloud-bigquery@v1.4.6
+- pkg:composer/google/cloud-bigquery@v1.40.0
 - pkg:composer/google/cloud-bigquery@v1.5.0
 - pkg:composer/google/cloud-bigquery@v1.6.0
 - pkg:composer/google/cloud-bigquery@v1.7.0
