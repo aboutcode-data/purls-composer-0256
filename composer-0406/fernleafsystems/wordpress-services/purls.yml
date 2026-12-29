@@ -222,6 +222,7 @@
 - pkg:composer/fernleafsystems/wordpress-services@3.2.5
 - pkg:composer/fernleafsystems/wordpress-services@3.2.6
 - pkg:composer/fernleafsystems/wordpress-services@3.2.7
+- pkg:composer/fernleafsystems/wordpress-services@3.20.0
 - pkg:composer/fernleafsystems/wordpress-services@3.3.0
 - pkg:composer/fernleafsystems/wordpress-services@3.3.1
 - pkg:composer/fernleafsystems/wordpress-services@3.3.10
