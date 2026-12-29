@@ -47,3 +47,4 @@
 - pkg:composer/hyperf/session@v3.2.0
 - pkg:composer/hyperf/session@v3.2.0-alpha.1
 - pkg:composer/hyperf/session@v3.2.0-alpha.3
+- pkg:composer/hyperf/session@v3.2.9
