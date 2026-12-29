@@ -86,6 +86,8 @@
 - pkg:composer/goldnead/statamic-automations@v2.45.1
 - pkg:composer/goldnead/statamic-automations@v2.45.2
 - pkg:composer/goldnead/statamic-automations@v2.45.3
+- pkg:composer/goldnead/statamic-automations@v2.45.4
+- pkg:composer/goldnead/statamic-automations@v2.46.0
 - pkg:composer/goldnead/statamic-automations@v2.5.0
 - pkg:composer/goldnead/statamic-automations@v2.6.0
 - pkg:composer/goldnead/statamic-automations@v2.6.1
