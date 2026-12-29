@@ -38,3 +38,4 @@
 - pkg:composer/google/flatbuffers@v25.12.19
 - pkg:composer/google/flatbuffers@v25.2.10
 - pkg:composer/google/flatbuffers@v25.9.23
+- pkg:composer/google/flatbuffers@v26.12.11
