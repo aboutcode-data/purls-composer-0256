@@ -2,6 +2,11 @@
 - pkg:composer/gpio/contracts@v0.10.1
 - pkg:composer/gpio/contracts@v0.10.5
 - pkg:composer/gpio/contracts@v0.11.0
+- pkg:composer/gpio/contracts@v0.12.0
+- pkg:composer/gpio/contracts@v0.12.1
+- pkg:composer/gpio/contracts@v0.12.2
+- pkg:composer/gpio/contracts@v0.12.3
+- pkg:composer/gpio/contracts@v0.12.4
 - pkg:composer/gpio/contracts@v0.6.0
 - pkg:composer/gpio/contracts@v0.7.0
 - pkg:composer/gpio/contracts@v0.8.0

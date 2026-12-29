@@ -78,6 +78,12 @@
 - pkg:composer/gp247/front@3.15.0
 - pkg:composer/gp247/front@3.16.0
 - pkg:composer/gp247/front@3.16.1
+- pkg:composer/gp247/front@3.16.2
+- pkg:composer/gp247/front@3.16.3
+- pkg:composer/gp247/front@3.17.0
+- pkg:composer/gp247/front@3.18.0
+- pkg:composer/gp247/front@3.18.1
+- pkg:composer/gp247/front@3.18.2
 - pkg:composer/gp247/front@3.2.0
 - pkg:composer/gp247/front@3.2.1
 - pkg:composer/gp247/front@3.2.2
