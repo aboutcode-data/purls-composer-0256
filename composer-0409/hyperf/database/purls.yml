@@ -219,3 +219,4 @@
 - pkg:composer/hyperf/database@v3.2.5
 - pkg:composer/hyperf/database@v3.2.6
 - pkg:composer/hyperf/database@v3.2.7
+- pkg:composer/hyperf/database@v3.2.9
