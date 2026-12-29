@@ -13,6 +13,8 @@
 - pkg:composer/drupal/mutamad_project@1.0.0-alpha20
 - pkg:composer/drupal/mutamad_project@1.0.0-alpha21
 - pkg:composer/drupal/mutamad_project@1.0.0-alpha22
+- pkg:composer/drupal/mutamad_project@1.0.0-alpha23
+- pkg:composer/drupal/mutamad_project@1.0.0-alpha24
 - pkg:composer/drupal/mutamad_project@1.0.0-alpha3
 - pkg:composer/drupal/mutamad_project@1.0.0-alpha4
 - pkg:composer/drupal/mutamad_project@1.0.0-alpha5
