@@ -153,6 +153,7 @@
 - pkg:composer/getpop/definitions@20.0.2
 - pkg:composer/getpop/definitions@21.0.0
 - pkg:composer/getpop/definitions@21.1.0
+- pkg:composer/getpop/definitions@22.0.0
 - pkg:composer/getpop/definitions@3.0.0
 - pkg:composer/getpop/definitions@4.0.0
 - pkg:composer/getpop/definitions@4.0.1

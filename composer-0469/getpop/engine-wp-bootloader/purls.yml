@@ -143,6 +143,7 @@
 - pkg:composer/getpop/engine-wp-bootloader@20.0.2
 - pkg:composer/getpop/engine-wp-bootloader@21.0.0
 - pkg:composer/getpop/engine-wp-bootloader@21.1.0
+- pkg:composer/getpop/engine-wp-bootloader@22.0.0
 - pkg:composer/getpop/engine-wp-bootloader@3.0.0
 - pkg:composer/getpop/engine-wp-bootloader@4.0.0
 - pkg:composer/getpop/engine-wp-bootloader@4.0.1
