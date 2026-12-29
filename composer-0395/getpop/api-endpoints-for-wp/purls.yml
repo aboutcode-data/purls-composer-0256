@@ -144,6 +144,7 @@
 - pkg:composer/getpop/api-endpoints-for-wp@20.0.2
 - pkg:composer/getpop/api-endpoints-for-wp@21.0.0
 - pkg:composer/getpop/api-endpoints-for-wp@21.1.0
+- pkg:composer/getpop/api-endpoints-for-wp@22.0.0
 - pkg:composer/getpop/api-endpoints-for-wp@3.0.0
 - pkg:composer/getpop/api-endpoints-for-wp@4.0.0
 - pkg:composer/getpop/api-endpoints-for-wp@4.0.1
