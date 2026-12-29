@@ -8,3 +8,6 @@
 - pkg:composer/hvatum/oauth2-openid-connect-client@v0.6.0
 - pkg:composer/hvatum/oauth2-openid-connect-client@v0.7.0
 - pkg:composer/hvatum/oauth2-openid-connect-client@v0.7.1
+- pkg:composer/hvatum/oauth2-openid-connect-client@v0.7.2
+- pkg:composer/hvatum/oauth2-openid-connect-client@v0.8.0
+- pkg:composer/hvatum/oauth2-openid-connect-client@v0.8.1
