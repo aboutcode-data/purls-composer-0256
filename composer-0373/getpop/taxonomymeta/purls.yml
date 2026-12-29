@@ -143,6 +143,7 @@
 - pkg:composer/getpop/taxonomymeta@20.0.2
 - pkg:composer/getpop/taxonomymeta@21.0.0
 - pkg:composer/getpop/taxonomymeta@21.1.0
+- pkg:composer/getpop/taxonomymeta@22.0.0
 - pkg:composer/getpop/taxonomymeta@3.0.0
 - pkg:composer/getpop/taxonomymeta@4.0.0
 - pkg:composer/getpop/taxonomymeta@4.0.1
