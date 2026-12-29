@@ -19,3 +19,5 @@
 - pkg:composer/gyselroth/micro-container@v2.3.1
 - pkg:composer/gyselroth/micro-container@v2.3.2
 - pkg:composer/gyselroth/micro-container@v2.3.3
+- pkg:composer/gyselroth/micro-container@v3.0.0
+- pkg:composer/gyselroth/micro-container@v3.0.0-beta1
