@@ -128,6 +128,7 @@
 - pkg:composer/graphql-by-pop/graphiql@20.0.2
 - pkg:composer/graphql-by-pop/graphiql@21.0.0
 - pkg:composer/graphql-by-pop/graphiql@21.1.0
+- pkg:composer/graphql-by-pop/graphiql@22.0.0
 - pkg:composer/graphql-by-pop/graphiql@3.0.0
 - pkg:composer/graphql-by-pop/graphiql@4.0.0
 - pkg:composer/graphql-by-pop/graphiql@4.0.1
