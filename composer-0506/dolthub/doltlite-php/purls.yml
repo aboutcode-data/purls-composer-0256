@@ -32,6 +32,7 @@
 - pkg:composer/dolthub/doltlite-php@0.51.19
 - pkg:composer/dolthub/doltlite-php@0.51.2
 - pkg:composer/dolthub/doltlite-php@0.51.20
+- pkg:composer/dolthub/doltlite-php@0.51.21
 - pkg:composer/dolthub/doltlite-php@0.51.3
 - pkg:composer/dolthub/doltlite-php@0.51.4
 - pkg:composer/dolthub/doltlite-php@0.51.5
