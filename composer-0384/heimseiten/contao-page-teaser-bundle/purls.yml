@@ -35,9 +35,12 @@
 - pkg:composer/heimseiten/contao-page-teaser-bundle@2.3.2
 - pkg:composer/heimseiten/contao-page-teaser-bundle@2.3.3
 - pkg:composer/heimseiten/contao-page-teaser-bundle@2.3.4
+- pkg:composer/heimseiten/contao-page-teaser-bundle@2.3.5
 - pkg:composer/heimseiten/contao-page-teaser-bundle@3.0.0
 - pkg:composer/heimseiten/contao-page-teaser-bundle@3.0.1
 - pkg:composer/heimseiten/contao-page-teaser-bundle@3.0.2
+- pkg:composer/heimseiten/contao-page-teaser-bundle@3.0.3
+- pkg:composer/heimseiten/contao-page-teaser-bundle@3.0.4
 - pkg:composer/heimseiten/contao-page-teaser-bundle@4.0.0
 - pkg:composer/heimseiten/contao-page-teaser-bundle@4.0.1
 - pkg:composer/heimseiten/contao-page-teaser-bundle@4.0.2
