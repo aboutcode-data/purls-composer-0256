@@ -30,3 +30,5 @@
 - pkg:composer/gowelle/flutterwave-php@v3.2.2
 - pkg:composer/gowelle/flutterwave-php@v3.2.3
 - pkg:composer/gowelle/flutterwave-php@v3.3.0
+- pkg:composer/gowelle/flutterwave-php@v3.4.0
+- pkg:composer/gowelle/flutterwave-php@v3.4.1
