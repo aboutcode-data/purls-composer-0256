@@ -31,3 +31,11 @@
 - pkg:composer/hgv/mss-php@v4.0.0
 - pkg:composer/hgv/mss-php@v5.0.0
 - pkg:composer/hgv/mss-php@v5.0.1
+- pkg:composer/hgv/mss-php@v6.0.0
+- pkg:composer/hgv/mss-php@v6.1.0
+- pkg:composer/hgv/mss-php@v6.2.0
+- pkg:composer/hgv/mss-php@v6.3.0
+- pkg:composer/hgv/mss-php@v6.4.0
+- pkg:composer/hgv/mss-php@v6.5.0
+- pkg:composer/hgv/mss-php@v6.5.1
+- pkg:composer/hgv/mss-php@v6.5.2
