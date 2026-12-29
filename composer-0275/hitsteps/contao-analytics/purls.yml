@@ -1,1 +1,3 @@
 - pkg:composer/hitsteps/contao-analytics@1.0.0
+- pkg:composer/hitsteps/contao-analytics@1.0.1
+- pkg:composer/hitsteps/contao-analytics@1.0.2
