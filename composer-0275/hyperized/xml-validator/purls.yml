@@ -7,3 +7,4 @@
 - pkg:composer/hyperized/xml-validator@1.4
 - pkg:composer/hyperized/xml-validator@1.4.1
 - pkg:composer/hyperized/xml-validator@2.0.0
+- pkg:composer/hyperized/xml-validator@2.1.0
