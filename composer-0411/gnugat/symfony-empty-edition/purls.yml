@@ -10,3 +10,4 @@
 - pkg:composer/gnugat/symfony-empty-edition@v7.0.0
 - pkg:composer/gnugat/symfony-empty-edition@v7.1.0
 - pkg:composer/gnugat/symfony-empty-edition@v7.2.0
+- pkg:composer/gnugat/symfony-empty-edition@v8.0.0
