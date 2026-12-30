@@ -141,3 +141,4 @@
 - pkg:composer/drupal-code-builder/drupal-code-builder@4.6.9
 - pkg:composer/drupal-code-builder/drupal-code-builder@4.7.0
 - pkg:composer/drupal-code-builder/drupal-code-builder@4.7.1
+- pkg:composer/drupal-code-builder/drupal-code-builder@4.7.2
