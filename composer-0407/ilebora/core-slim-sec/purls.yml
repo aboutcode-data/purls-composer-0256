@@ -188,3 +188,8 @@
 - pkg:composer/ilebora/core-slim-sec@v2.5.5
 - pkg:composer/ilebora/core-slim-sec@v2.5.6
 - pkg:composer/ilebora/core-slim-sec@v2.5.7
+- pkg:composer/ilebora/core-slim-sec@v2.5.8
+- pkg:composer/ilebora/core-slim-sec@v2.5.9
+- pkg:composer/ilebora/core-slim-sec@v3.0.0
+- pkg:composer/ilebora/core-slim-sec@v3.0.1
+- pkg:composer/ilebora/core-slim-sec@v3.0.2
