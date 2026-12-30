@@ -81,3 +81,4 @@
 - pkg:composer/innmind/black-box@6.9.0
 - pkg:composer/innmind/black-box@7.0.0
 - pkg:composer/innmind/black-box@7.0.1
+- pkg:composer/innmind/black-box@7.1.0
