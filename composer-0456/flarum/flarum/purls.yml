@@ -26,6 +26,7 @@
 - pkg:composer/flarum/flarum@v1.8.22
 - pkg:composer/flarum/flarum@v1.8.23
 - pkg:composer/flarum/flarum@v1.8.23.1
+- pkg:composer/flarum/flarum@v1.8.24
 - pkg:composer/flarum/flarum@v2.0.0
 - pkg:composer/flarum/flarum@v2.0.0-beta.1
 - pkg:composer/flarum/flarum@v2.0.0-beta.2
@@ -44,3 +45,4 @@
 - pkg:composer/flarum/flarum@v2.0.0-rc.8
 - pkg:composer/flarum/flarum@v2.1.0
 - pkg:composer/flarum/flarum@v2.1.1
+- pkg:composer/flarum/flarum@v2.1.2
