@@ -1,1 +1,2 @@
+- pkg:composer/halogen/feature-flags@v0.10.0
 - pkg:composer/halogen/feature-flags@v0.9.0
