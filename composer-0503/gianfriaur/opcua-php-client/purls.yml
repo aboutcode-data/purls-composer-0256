@@ -20,3 +20,4 @@
 - pkg:composer/gianfriaur/opcua-php-client@v4.5.1
 - pkg:composer/gianfriaur/opcua-php-client@v4.6.0
 - pkg:composer/gianfriaur/opcua-php-client@v4.7.0
+- pkg:composer/gianfriaur/opcua-php-client@v4.7.1
