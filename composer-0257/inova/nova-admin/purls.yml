@@ -51,7 +51,16 @@
 - pkg:composer/inova/nova-admin@v2.18.2
 - pkg:composer/inova/nova-admin@v2.18.3
 - pkg:composer/inova/nova-admin@v2.18.4
+- pkg:composer/inova/nova-admin@v2.18.5
+- pkg:composer/inova/nova-admin@v2.19.0
+- pkg:composer/inova/nova-admin@v2.19.1
+- pkg:composer/inova/nova-admin@v2.19.2
 - pkg:composer/inova/nova-admin@v2.2.0
+- pkg:composer/inova/nova-admin@v2.20.0
+- pkg:composer/inova/nova-admin@v2.21.0
+- pkg:composer/inova/nova-admin@v2.22.0
+- pkg:composer/inova/nova-admin@v2.22.1
+- pkg:composer/inova/nova-admin@v2.22.2
 - pkg:composer/inova/nova-admin@v2.3.0
 - pkg:composer/inova/nova-admin@v2.4.0
 - pkg:composer/inova/nova-admin@v2.4.1
