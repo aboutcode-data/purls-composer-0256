@@ -5,6 +5,7 @@
 - pkg:composer/hightman/httpclient@v1.12
 - pkg:composer/hightman/httpclient@v1.13
 - pkg:composer/hightman/httpclient@v1.14
+- pkg:composer/hightman/httpclient@v1.15
 - pkg:composer/hightman/httpclient@v1.2
 - pkg:composer/hightman/httpclient@v1.3
 - pkg:composer/hightman/httpclient@v1.4
