@@ -93,3 +93,5 @@
 - pkg:composer/krsque/php-ext-protobuf-stubs@36.0.0
 - pkg:composer/krsque/php-ext-protobuf-stubs@36.1.0
 - pkg:composer/krsque/php-ext-protobuf-stubs@36.2.0
+- pkg:composer/krsque/php-ext-protobuf-stubs@37.0.0
+- pkg:composer/krsque/php-ext-protobuf-stubs@37.1.0
