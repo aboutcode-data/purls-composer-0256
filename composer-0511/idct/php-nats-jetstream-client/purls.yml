@@ -132,6 +132,12 @@
 - pkg:composer/idct/php-nats-jetstream-client@v2.52.21
 - pkg:composer/idct/php-nats-jetstream-client@v2.52.22
 - pkg:composer/idct/php-nats-jetstream-client@v2.52.23
+- pkg:composer/idct/php-nats-jetstream-client@v2.52.24
+- pkg:composer/idct/php-nats-jetstream-client@v2.52.25
+- pkg:composer/idct/php-nats-jetstream-client@v2.52.26
+- pkg:composer/idct/php-nats-jetstream-client@v2.52.27
+- pkg:composer/idct/php-nats-jetstream-client@v2.52.28
+- pkg:composer/idct/php-nats-jetstream-client@v2.52.29
 - pkg:composer/idct/php-nats-jetstream-client@v2.52.3
 - pkg:composer/idct/php-nats-jetstream-client@v2.52.4
 - pkg:composer/idct/php-nats-jetstream-client@v2.52.5
