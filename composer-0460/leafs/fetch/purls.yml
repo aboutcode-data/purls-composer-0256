@@ -3,3 +3,5 @@
 - pkg:composer/leafs/fetch@v0.3
 - pkg:composer/leafs/fetch@v5.0
 - pkg:composer/leafs/fetch@v5.1.0
+- pkg:composer/leafs/fetch@v5.2.0
+- pkg:composer/leafs/fetch@v5.2.1
