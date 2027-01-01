@@ -39,6 +39,8 @@
 - pkg:composer/kipchak/driver-logger@1.43
 - pkg:composer/kipchak/driver-logger@1.44
 - pkg:composer/kipchak/driver-logger@1.45
+- pkg:composer/kipchak/driver-logger@1.46
+- pkg:composer/kipchak/driver-logger@1.47
 - pkg:composer/kipchak/driver-logger@1.5
 - pkg:composer/kipchak/driver-logger@1.6
 - pkg:composer/kipchak/driver-logger@1.7

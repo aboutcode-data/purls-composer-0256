@@ -3,6 +3,8 @@
 - pkg:composer/kipchak/cli@1.10
 - pkg:composer/kipchak/cli@1.11
 - pkg:composer/kipchak/cli@1.12
+- pkg:composer/kipchak/cli@1.13
+- pkg:composer/kipchak/cli@1.14
 - pkg:composer/kipchak/cli@1.2
 - pkg:composer/kipchak/cli@1.2.1
 - pkg:composer/kipchak/cli@1.2.2
