@@ -11,3 +11,9 @@
 - pkg:composer/kinetis/mcp-protocol@v1.1.8
 - pkg:composer/kinetis/mcp-protocol@v1.1.9
 - pkg:composer/kinetis/mcp-protocol@v1.2.0
+- pkg:composer/kinetis/mcp-protocol@v1.2.1
+- pkg:composer/kinetis/mcp-protocol@v1.2.2
+- pkg:composer/kinetis/mcp-protocol@v1.2.3
+- pkg:composer/kinetis/mcp-protocol@v1.2.4
+- pkg:composer/kinetis/mcp-protocol@v1.3.0
+- pkg:composer/kinetis/mcp-protocol@v1.3.1
