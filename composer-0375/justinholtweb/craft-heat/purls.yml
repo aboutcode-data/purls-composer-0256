@@ -1,1 +1,4 @@
 - pkg:composer/justinholtweb/craft-heat@5.0.0
+- pkg:composer/justinholtweb/craft-heat@5.1.0
+- pkg:composer/justinholtweb/craft-heat@5.1.1
+- pkg:composer/justinholtweb/craft-heat@6.0.0-beta.1
