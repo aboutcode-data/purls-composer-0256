@@ -23,3 +23,7 @@
 - pkg:composer/kinetis/roadrunner-adapter@v1.4.2
 - pkg:composer/kinetis/roadrunner-adapter@v1.5.0
 - pkg:composer/kinetis/roadrunner-adapter@v1.5.1
+- pkg:composer/kinetis/roadrunner-adapter@v1.5.2
+- pkg:composer/kinetis/roadrunner-adapter@v1.5.3
+- pkg:composer/kinetis/roadrunner-adapter@v1.5.4
+- pkg:composer/kinetis/roadrunner-adapter@v1.5.5

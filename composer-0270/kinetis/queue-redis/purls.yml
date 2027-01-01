@@ -21,3 +21,7 @@
 - pkg:composer/kinetis/queue-redis@v1.8.8
 - pkg:composer/kinetis/queue-redis@v1.8.9
 - pkg:composer/kinetis/queue-redis@v1.9.0
+- pkg:composer/kinetis/queue-redis@v1.9.1
+- pkg:composer/kinetis/queue-redis@v1.9.2
+- pkg:composer/kinetis/queue-redis@v1.9.3
+- pkg:composer/kinetis/queue-redis@v1.9.4
