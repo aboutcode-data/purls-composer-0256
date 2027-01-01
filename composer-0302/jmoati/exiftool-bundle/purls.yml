@@ -39,3 +39,5 @@
 - pkg:composer/jmoati/exiftool-bundle@5.1.1
 - pkg:composer/jmoati/exiftool-bundle@5.1.2
 - pkg:composer/jmoati/exiftool-bundle@6.0.0
+- pkg:composer/jmoati/exiftool-bundle@6.1.0
+- pkg:composer/jmoati/exiftool-bundle@6.1.1
