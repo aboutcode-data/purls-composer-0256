@@ -7,6 +7,11 @@
 - pkg:composer/javierms/subadmin_toolbar@2.4.1
 - pkg:composer/javierms/subadmin_toolbar@2.5.0
 - pkg:composer/javierms/subadmin_toolbar@2.7.0
+- pkg:composer/javierms/subadmin_toolbar@2.7.1
+- pkg:composer/javierms/subadmin_toolbar@2.8.0
+- pkg:composer/javierms/subadmin_toolbar@2.9.0
+- pkg:composer/javierms/subadmin_toolbar@2.9.1
+- pkg:composer/javierms/subadmin_toolbar@2.9.2
 - pkg:composer/javierms/subadmin_toolbar@v1.1.0
 - pkg:composer/javierms/subadmin_toolbar@v2.0.0
 - pkg:composer/javierms/subadmin_toolbar@v2.1.0
