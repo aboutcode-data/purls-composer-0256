@@ -58,6 +58,8 @@
 - pkg:composer/karabinse/fabriq@5.10.3
 - pkg:composer/karabinse/fabriq@5.10.4
 - pkg:composer/karabinse/fabriq@5.10.5
+- pkg:composer/karabinse/fabriq@5.10.6
+- pkg:composer/karabinse/fabriq@5.11.0
 - pkg:composer/karabinse/fabriq@5.2.0
 - pkg:composer/karabinse/fabriq@5.3.0
 - pkg:composer/karabinse/fabriq@5.3.1
