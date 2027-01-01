@@ -226,6 +226,11 @@
 - pkg:composer/jasminecms/jasmine@3.1.7
 - pkg:composer/jasminecms/jasmine@3.1.8
 - pkg:composer/jasminecms/jasmine@3.1.9
+- pkg:composer/jasminecms/jasmine@3.10.0
+- pkg:composer/jasminecms/jasmine@3.11.0
+- pkg:composer/jasminecms/jasmine@3.11.1
+- pkg:composer/jasminecms/jasmine@3.11.2
+- pkg:composer/jasminecms/jasmine@3.12.0
 - pkg:composer/jasminecms/jasmine@3.2.0
 - pkg:composer/jasminecms/jasmine@3.3.0
 - pkg:composer/jasminecms/jasmine@3.4.0
@@ -247,3 +252,4 @@
 - pkg:composer/jasminecms/jasmine@3.8.0
 - pkg:composer/jasminecms/jasmine@3.8.1
 - pkg:composer/jasminecms/jasmine@3.8.2
+- pkg:composer/jasminecms/jasmine@3.9.0
