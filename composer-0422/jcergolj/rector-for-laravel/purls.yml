@@ -12,6 +12,7 @@
 - pkg:composer/jcergolj/rector-for-laravel@v16
 - pkg:composer/jcergolj/rector-for-laravel@v17
 - pkg:composer/jcergolj/rector-for-laravel@v18
+- pkg:composer/jcergolj/rector-for-laravel@v19
 - pkg:composer/jcergolj/rector-for-laravel@v2
 - pkg:composer/jcergolj/rector-for-laravel@v3
 - pkg:composer/jcergolj/rector-for-laravel@v4
