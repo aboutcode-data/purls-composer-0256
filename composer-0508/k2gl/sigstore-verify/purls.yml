@@ -16,3 +16,6 @@
 - pkg:composer/k2gl/sigstore-verify@1.6.0
 - pkg:composer/k2gl/sigstore-verify@1.6.1
 - pkg:composer/k2gl/sigstore-verify@1.6.2
+- pkg:composer/k2gl/sigstore-verify@1.6.3
+- pkg:composer/k2gl/sigstore-verify@1.7.0
+- pkg:composer/k2gl/sigstore-verify@1.7.1
