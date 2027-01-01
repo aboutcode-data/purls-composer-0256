@@ -31,3 +31,4 @@
 - pkg:composer/internetdata/symfony@v2.0.7
 - pkg:composer/internetdata/symfony@v2.0.8
 - pkg:composer/internetdata/symfony@v2.0.9
+- pkg:composer/internetdata/symfony@v3.0.0
