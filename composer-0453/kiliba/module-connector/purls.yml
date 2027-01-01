@@ -47,6 +47,7 @@
 - pkg:composer/kiliba/module-connector@2.8.31
 - pkg:composer/kiliba/module-connector@2.8.32
 - pkg:composer/kiliba/module-connector@2.8.33
+- pkg:composer/kiliba/module-connector@2.8.34
 - pkg:composer/kiliba/module-connector@2.8.4
 - pkg:composer/kiliba/module-connector@2.8.5
 - pkg:composer/kiliba/module-connector@2.8.6
