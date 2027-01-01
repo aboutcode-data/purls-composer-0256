@@ -9,3 +9,5 @@
 - pkg:composer/keboola/opentelemetry-bundle@0.5.0
 - pkg:composer/keboola/opentelemetry-bundle@0.6.0
 - pkg:composer/keboola/opentelemetry-bundle@0.7.0
+- pkg:composer/keboola/opentelemetry-bundle@0.7.1
+- pkg:composer/keboola/opentelemetry-bundle@0.8.0
