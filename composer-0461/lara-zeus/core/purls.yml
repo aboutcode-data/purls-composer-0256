@@ -52,6 +52,9 @@
 - pkg:composer/lara-zeus/core@5.2.1
 - pkg:composer/lara-zeus/core@5.2.2
 - pkg:composer/lara-zeus/core@5.2.3
+- pkg:composer/lara-zeus/core@5.2.4
+- pkg:composer/lara-zeus/core@5.2.5
+- pkg:composer/lara-zeus/core@5.2.6
 - pkg:composer/lara-zeus/core@v3.0.0
 - pkg:composer/lara-zeus/core@v3.0.0-beta1
 - pkg:composer/lara-zeus/core@v3.0.0-beta10
