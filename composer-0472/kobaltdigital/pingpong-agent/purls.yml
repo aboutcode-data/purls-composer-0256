@@ -5,6 +5,10 @@
 - pkg:composer/kobaltdigital/pingpong-agent@v1.12.0
 - pkg:composer/kobaltdigital/pingpong-agent@v1.12.1
 - pkg:composer/kobaltdigital/pingpong-agent@v1.12.2
+- pkg:composer/kobaltdigital/pingpong-agent@v1.13.0
+- pkg:composer/kobaltdigital/pingpong-agent@v1.14.0
+- pkg:composer/kobaltdigital/pingpong-agent@v1.15.0
+- pkg:composer/kobaltdigital/pingpong-agent@v1.16.0
 - pkg:composer/kobaltdigital/pingpong-agent@v1.2.0
 - pkg:composer/kobaltdigital/pingpong-agent@v1.3.0
 - pkg:composer/kobaltdigital/pingpong-agent@v1.4.0
