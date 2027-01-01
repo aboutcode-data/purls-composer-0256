@@ -82,3 +82,5 @@
 - pkg:composer/issuesphp/issuesphp@v1.7.9
 - pkg:composer/issuesphp/issuesphp@v1.8.0
 - pkg:composer/issuesphp/issuesphp@v1.8.1
+- pkg:composer/issuesphp/issuesphp@v1.8.2
+- pkg:composer/issuesphp/issuesphp@v1.8.3
