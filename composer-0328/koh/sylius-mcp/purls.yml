@@ -74,3 +74,8 @@
 - pkg:composer/koh/sylius-mcp@v4.5.0
 - pkg:composer/koh/sylius-mcp@v4.6.0
 - pkg:composer/koh/sylius-mcp@v4.6.1
+- pkg:composer/koh/sylius-mcp@v4.6.2
+- pkg:composer/koh/sylius-mcp@v4.6.3
+- pkg:composer/koh/sylius-mcp@v4.6.4
+- pkg:composer/koh/sylius-mcp@v4.6.5
+- pkg:composer/koh/sylius-mcp@v4.6.6
