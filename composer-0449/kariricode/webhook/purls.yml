@@ -1,3 +1,6 @@
 - pkg:composer/kariricode/webhook@v1.0.0
 - pkg:composer/kariricode/webhook@v1.0.1
 - pkg:composer/kariricode/webhook@v2.0.0
+- pkg:composer/kariricode/webhook@v3.0.0
+- pkg:composer/kariricode/webhook@v3.0.1
+- pkg:composer/kariricode/webhook@v3.1.0
