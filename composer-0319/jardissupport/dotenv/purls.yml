@@ -22,3 +22,4 @@
 - pkg:composer/jardissupport/dotenv@v1.6.1
 - pkg:composer/jardissupport/dotenv@v1.6.2
 - pkg:composer/jardissupport/dotenv@v1.6.3
+- pkg:composer/jardissupport/dotenv@v1.6.4
