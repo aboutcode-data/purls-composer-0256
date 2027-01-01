@@ -3,3 +3,6 @@
 - pkg:composer/jackardios/laravel-medialibrary@2.0.0
 - pkg:composer/jackardios/laravel-medialibrary@2.1.0
 - pkg:composer/jackardios/laravel-medialibrary@2.2.0
+- pkg:composer/jackardios/laravel-medialibrary@2.3.0
+- pkg:composer/jackardios/laravel-medialibrary@2.3.1
+- pkg:composer/jackardios/laravel-medialibrary@2.4.0
