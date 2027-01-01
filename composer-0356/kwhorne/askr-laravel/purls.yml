@@ -7,6 +7,9 @@
 - pkg:composer/kwhorne/askr-laravel@v1.13.1
 - pkg:composer/kwhorne/askr-laravel@v1.14.0
 - pkg:composer/kwhorne/askr-laravel@v1.15.0
+- pkg:composer/kwhorne/askr-laravel@v1.15.1
+- pkg:composer/kwhorne/askr-laravel@v1.15.2
+- pkg:composer/kwhorne/askr-laravel@v1.15.3
 - pkg:composer/kwhorne/askr-laravel@v1.4.0
 - pkg:composer/kwhorne/askr-laravel@v1.4.1
 - pkg:composer/kwhorne/askr-laravel@v1.4.10

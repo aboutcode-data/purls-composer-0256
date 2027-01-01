@@ -9,3 +9,5 @@
 - pkg:composer/kwtsms/laravel-kwtsms@v1.0.8
 - pkg:composer/kwtsms/laravel-kwtsms@v1.0.9
 - pkg:composer/kwtsms/laravel-kwtsms@v1.1.0
+- pkg:composer/kwtsms/laravel-kwtsms@v1.2.0
+- pkg:composer/kwtsms/laravel-kwtsms@v1.3.0
