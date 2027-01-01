@@ -33,3 +33,4 @@
 - pkg:composer/lameco/deployer-tasks@2.5.0
 - pkg:composer/lameco/deployer-tasks@2.5.1
 - pkg:composer/lameco/deployer-tasks@2.5.2
+- pkg:composer/lameco/deployer-tasks@2.6.0
