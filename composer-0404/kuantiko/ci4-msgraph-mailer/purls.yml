@@ -4,3 +4,4 @@
 - pkg:composer/kuantiko/ci4-msgraph-mailer@v1.1.0
 - pkg:composer/kuantiko/ci4-msgraph-mailer@v1.1.1
 - pkg:composer/kuantiko/ci4-msgraph-mailer@v1.1.2
+- pkg:composer/kuantiko/ci4-msgraph-mailer@v2.1.0
