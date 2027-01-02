@@ -22,8 +22,15 @@
 - pkg:composer/lunixi/php-sdk@v2.12.0
 - pkg:composer/lunixi/php-sdk@v2.13.0
 - pkg:composer/lunixi/php-sdk@v2.14.0
+- pkg:composer/lunixi/php-sdk@v2.15.0
+- pkg:composer/lunixi/php-sdk@v2.16.0
+- pkg:composer/lunixi/php-sdk@v2.17.0
+- pkg:composer/lunixi/php-sdk@v2.18.0
+- pkg:composer/lunixi/php-sdk@v2.19.0
 - pkg:composer/lunixi/php-sdk@v2.2.0
 - pkg:composer/lunixi/php-sdk@v2.2.1
+- pkg:composer/lunixi/php-sdk@v2.20.0
+- pkg:composer/lunixi/php-sdk@v2.21.0
 - pkg:composer/lunixi/php-sdk@v2.3.0
 - pkg:composer/lunixi/php-sdk@v2.4.0
 - pkg:composer/lunixi/php-sdk@v2.5.0
