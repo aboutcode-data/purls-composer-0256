@@ -60,3 +60,4 @@
 - pkg:composer/luyadev/luya-module-cms@5.1.0
 - pkg:composer/luyadev/luya-module-cms@5.1.1
 - pkg:composer/luyadev/luya-module-cms@5.1.2
+- pkg:composer/luyadev/luya-module-cms@5.1.3
