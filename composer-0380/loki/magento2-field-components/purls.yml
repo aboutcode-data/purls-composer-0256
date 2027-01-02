@@ -88,3 +88,4 @@
 - pkg:composer/loki/magento2-field-components@2.2.7
 - pkg:composer/loki/magento2-field-components@2.2.8
 - pkg:composer/loki/magento2-field-components@2.2.9
+- pkg:composer/loki/magento2-field-components@2.3.0
