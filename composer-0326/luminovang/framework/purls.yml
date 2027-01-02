@@ -121,3 +121,5 @@
 - pkg:composer/luminovang/framework@3.9.3
 - pkg:composer/luminovang/framework@3.9.4
 - pkg:composer/luminovang/framework@3.9.5
+- pkg:composer/luminovang/framework@3.9.6
+- pkg:composer/luminovang/framework@3.9.7
