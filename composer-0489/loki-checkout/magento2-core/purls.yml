@@ -99,6 +99,7 @@
 - pkg:composer/loki-checkout/magento2-core@2.1.7
 - pkg:composer/loki-checkout/magento2-core@2.1.8
 - pkg:composer/loki-checkout/magento2-core@2.1.9
+- pkg:composer/loki-checkout/magento2-core@2.10.0
 - pkg:composer/loki-checkout/magento2-core@2.2.0
 - pkg:composer/loki-checkout/magento2-core@2.2.1
 - pkg:composer/loki-checkout/magento2-core@2.2.2
@@ -165,3 +166,6 @@
 - pkg:composer/loki-checkout/magento2-core@2.9.1
 - pkg:composer/loki-checkout/magento2-core@2.9.2
 - pkg:composer/loki-checkout/magento2-core@2.9.3
+- pkg:composer/loki-checkout/magento2-core@2.9.4
+- pkg:composer/loki-checkout/magento2-core@2.9.5
+- pkg:composer/loki-checkout/magento2-core@2.9.6
