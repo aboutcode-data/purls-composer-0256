@@ -1,6 +1,7 @@
 - pkg:composer/m2epro/magento1-extension@6.10.0
 - pkg:composer/m2epro/magento1-extension@6.10.1
 - pkg:composer/m2epro/magento1-extension@6.103.0
+- pkg:composer/m2epro/magento1-extension@6.103.1
 - pkg:composer/m2epro/magento1-extension@6.12.1
 - pkg:composer/m2epro/magento1-extension@6.13.0
 - pkg:composer/m2epro/magento1-extension@6.13.1
